@@ -180,9 +180,6 @@ body.hide-quote .tei-article .ent.quote { background: none; box-shadow: none; bo
 .tei-article::after { content: ""; display: table; clear: both; }
 .tei-article h2 { margin-top: 2.2rem; }
 .tei-article section { margin-top: 0; }
-.tei-article .lead p:first-child::first-letter {
-  float: left; font-size: 3.6em; line-height: .9; padding: .05em .08em 0 0; color: var(--red);
-}
 .infobox {
   float: right; width: min(320px, 100%); margin: 0 0 1rem 1.5rem;
   background: var(--paper); border: 1px solid var(--line); border-top: 5px solid var(--red);
