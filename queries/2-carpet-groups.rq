@@ -1,0 +1,14 @@
+# Karimov's classification: how many carpets of each regional group are described
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?group (COUNT(DISTINCT ?carpet) AS ?carpets) ?wikidata
+WHERE {
+  ?g skos:inScheme <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification> ;
+     skos:broader ?top ;
+     skos:prefLabel ?group .
+  ?carpet dcterms:type ?g .
+  OPTIONAL { ?g skos:exactMatch ?wikidata FILTER(STRSTARTS(STR(?wikidata), "http://www.wikidata.org/")) }
+}
+GROUP BY ?group ?wikidata
+ORDER BY DESC(?carpets)

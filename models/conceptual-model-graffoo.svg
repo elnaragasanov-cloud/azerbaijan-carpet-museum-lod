@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1840 1520" width="1840" height="1520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="m-obj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f4e9c"/></marker>
+<marker id="m-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2e7d32"/></marker>
+<marker id="m-sub" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0 L12 6 L0 12 z" fill="#fff" stroke="#2a2320" stroke-width="1.3"/></marker>
+</defs>
+<rect width="1840" height="1520" fill="#ffffff"/>
+<g transform="translate(0 50)">
+<path d="M1300 178 L1300 100" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1359 200 L1559 200" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1329 178 C1329 108 1409 128 1369 178" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1621 222 L1293 602" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M956 200 L1241 200" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M860 170 L860 92" fill="none" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/>
+<path d="M764 200 L529 200" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M470 178 L470 92" fill="none" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/>
+<path d="M860 230 L860 398" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M913 230 Q1250 420 898 618" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M782 230 C600 300 600 900 681 909" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1564 398 L956 227" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1603 442 L1326 602" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1564 442 L922 622" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1658 398 L1712 332" fill="none" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/>
+<path d="M860 618 L860 442" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M899 442 L1190 602" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M922 640 L1145 640" fill="none" stroke="#2a2320" stroke-width="2" marker-end="url(#m-sub)"/>
+<path d="M860 662 L860 892" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M906 618 Q1200 480 1292 222" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M890 662 L1408 1030" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M332 778 L828 442" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M355 813 L694 892" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M377 536 L798 627" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M329 542 L807 892" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1207 678 L913 892" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1375 656 L1601 687" fill="none" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/>
+<path d="M1332 678 L1616 830" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1375 626 C1475 566 1475 714 1375 654" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M940 968 C970 1048 1090 1028 1060 968" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M834 968 L734 1118" fill="none" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/>
+<path d="M1039 915 L1515 874" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1314 1030 L1035 968" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1436 1030 L1277 678" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M509 1250 L963 1250" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M442 1220 L844 662" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1108 1220 L1250 678" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1237 1250 L1459 1250" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M1100 1280 L1100 1348" fill="none" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/>
+<rect x="801" y="48" width="117" height="43" rx="14" fill="#c8ecc9" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="860" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">rdfs:Literal</text>
+<rect x="411" y="178" width="117" height="43" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="470" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">edm:TimeSpan</text>
+<rect x="422" y="48" width="96" height="43" rx="14" fill="#c8ecc9" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="470" y="74" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">xsd:gYear</text>
+<rect x="1198" y="40" width="204" height="60" rx="3" fill="#fffbe0" stroke="#2a2320" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="1300" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">external concept</text>
+<text x="1300" y="83" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">Getty AAT · LCSH · Wikidata</text>
+<rect x="764" y="170" width="191" height="60" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="860" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">edm:ProvidedCHO</text>
+<text x="860" y="213" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">crm:E22_Human-Made_Object</text>
+<rect x="1241" y="178" width="117" height="43" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="1300" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">skos:Concept</text>
+<rect x="1559" y="178" width="161" height="43" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="1640" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">skos:ConceptScheme</text>
+<rect x="1642" y="288" width="176" height="43" rx="14" fill="#c8ecc9" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="1730" y="314" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">xsd:date | xsd:gYear</text>
+<rect x="761" y="398" width="197" height="43" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="860" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">crm:E78_Curated_Holding</text>
+<rect x="1559" y="398" width="161" height="43" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="1640" y="424" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">crm:E8_Acquisition</text>
+<rect x="223" y="498" width="154" height="43" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="300" y="524" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">crm:E66_Formation</text>
+<rect x="798" y="618" width="125" height="43" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="860" y="644" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">schema:Museum</text>
+<rect x="1145" y="602" width="230" height="77" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="1260" y="628" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">edm:Agent</text>
+<text x="1260" y="644" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">foaf:Person | foaf:Organization</text>
+<text x="1260" y="662" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">crm:E21_Person | crm:E74_Group</text>
+<rect x="1601" y="678" width="197" height="43" rx="14" fill="#c8ecc9" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="1700" y="704" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">rdfs:Literal | xsd:date</text>
+<rect x="245" y="778" width="110" height="43" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="300" y="804" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">crm:E9_Move</text>
+<rect x="1515" y="830" width="313" height="60" rx="3" fill="#fffbe0" stroke="#2a2320" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="1672" y="856" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">external entity</text>
+<text x="1672" y="873" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">Wikidata · VIAF · LC · GND · GeoNames · ULAN</text>
+<rect x="681" y="892" width="358" height="77" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="860" y="918" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">edm:Place</text>
+<text x="860" y="934" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">crm:E53_Place</text>
+<text x="860" y="952" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">schema:City | schema:LandmarksOrHistoricalBuildings</text>
+<rect x="1258" y="1030" width="384" height="60" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="1450" y="1056" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">edm:Event</text>
+<text x="1450" y="1073" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">schema:ExhibitionEvent | crm:E7_Activity | crm:E5_Event</text>
+<rect x="665" y="1118" width="110" height="43" rx="14" fill="#c8ecc9" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="720" y="1144" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">xsd:decimal</text>
+<rect x="331" y="1220" width="178" height="60" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="420" y="1246" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">fabio:WebPage</text>
+<text x="420" y="1263" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">(the Wikipedia article)</text>
+<rect x="963" y="1220" width="275" height="60" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="1100" y="1246" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">fabio:JournalArticle | fabio:Book</text>
+<text x="1100" y="1263" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">fabio:WebPage | fabio:NewspaperArticle</text>
+<rect x="1459" y="1228" width="241" height="43" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
+<text x="1580" y="1254" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">fabio:Journal | fabio:WebSite</text>
+<rect x="1001" y="1348" width="197" height="43" rx="14" fill="#c8ecc9" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="1100" y="1374" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">rdfs:Literal | xsd:date</text>
+<rect x="1247" y="129" width="106" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1300" y="143" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">skos:exactMatch</text>
+<rect x="1412" y="190" width="94" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1459" y="204" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">skos:inScheme</text>
+<rect x="1370" y="120" width="88" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1414" y="134" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">skos:broader</text>
+<rect x="1404" y="402" width="106" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1457" y="416" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">dcterms:creator</text>
+<rect x="1054" y="190" width="88" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1098" y="204" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">dcterms:type</text>
+<rect x="758" y="121" width="205" height="19" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="1.2"/><text x="860" y="135" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="600">dcterms:title · dcterms:created</text>
+<rect x="590" y="190" width="113" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="647" y="204" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">dcterms:temporal</text>
+<rect x="404" y="125" width="131" height="19" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="1.2"/><text x="470" y="139" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="600">edm:begin · edm:end</text>
+<rect x="785" y="304" width="150" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="860" y="318" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P46i_forms_part_of</text>
+<rect x="991" y="412" width="174" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1078" y="426" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P50_has_current_keeper</text>
+<rect x="558" y="582" width="150" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="633" y="596" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:locationCreated</text>
+<rect x="1166" y="303" width="186" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1260" y="317" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P24_transferred_title_of</text>
+<rect x="1365" y="512" width="199" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1465" y="526" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P23_transferred_title_from</text>
+<rect x="1111" y="533" width="186" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1205" y="547" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P22_transferred_title_to</text>
+<rect x="1641" y="355" width="88" height="19" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="1.2"/><text x="1685" y="369" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="600">dcterms:date</text>
+<rect x="727" y="520" width="267" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="860" y="534" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P109i_is_current_or_former_curator_of</text>
+<rect x="912" y="480" width="150" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="986" y="494" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">wdt:P138 (named after)</text>
+<rect x="807" y="766" width="106" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="860" y="780" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:location</text>
+<rect x="1096" y="440" width="106" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1150" y="454" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">dcterms:subject</text>
+<rect x="1080" y="836" width="137" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1149" y="850" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">wdt:P166 · wdt:P1411</text>
+<rect x="434" y="667" width="94" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="481" y="681" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P25_moved</text>
+<rect x="336" y="826" width="242" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="457" y="840" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P26_moved_to · crm:P27_moved_from</text>
+<rect x="441" y="554" width="125" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="503" y="568" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P95_has_formed</text>
+<rect x="404" y="636" width="137" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="473" y="650" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P7_took_place_at</text>
+<rect x="1001" y="775" width="119" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1060" y="789" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:birthPlace</text>
+<rect x="1395" y="661" width="186" height="19" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="1.2"/><text x="1488" y="675" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="600">foaf:name · schema:birthDate</text>
+<rect x="1436" y="744" width="76" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1474" y="758" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">owl:sameAs</text>
+<rect x="1397" y="630" width="205" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1500" y="644" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:spouse · schema:memberOf</text>
+<rect x="957" y="1016" width="156" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1035" y="1030" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:containedInPlace</text>
+<rect x="710" y="1034" width="150" height="19" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="1.2"/><text x="784" y="1048" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="600">wgs84:lat · wgs84:long</text>
+<rect x="1239" y="884" width="76" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1277" y="898" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">owl:sameAs</text>
+<rect x="1121" y="989" width="106" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1174" y="1003" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:location</text>
+<rect x="1224" y="844" width="267" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1357" y="858" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:organizer · crm:P14_carried_out_by</text>
+<rect x="609" y="1240" width="254" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="736" y="1254" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">cito:cites · cito:includesQuotationFrom</text>
+<rect x="466" y="1026" width="217" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="575" y="1040" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">dcterms:subject · schema:mentions</text>
+<rect x="1126" y="939" width="106" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1179" y="953" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">dcterms:creator</text>
+<rect x="1308" y="1240" width="82" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1348" y="1254" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">frbr:partOf</text>
+<rect x="964" y="1304" width="273" height="19" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="1.2"/><text x="1100" y="1318" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="600">dcterms:title · dcterms:issued · prism:doi</text>
+<rect x="20" y="1330" width="400" height="125" rx="6" fill="#fafafa" stroke="#ccc"/>
+<text x="34" y="1352" font-size="13" font-weight="700">Graffoo legend</text>
+<rect x="34" y="1364" width="34" height="18" fill="#fff2a8" stroke="#2a2320"/><text x="76" y="1378" font-size="11.5">class</text>
+<rect x="140" y="1364" width="34" height="18" rx="9" fill="#c8ecc9" stroke="#2e7d32"/><text x="182" y="1378" font-size="11.5">datatype</text>
+<rect x="260" y="1364" width="34" height="18" fill="#fffbe0" stroke="#2a2320" stroke-dasharray="5 3"/><text x="302" y="1378" font-size="11.5">external resource</text>
+<line x1="34" y1="1406" x2="80" y2="1406" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/><text x="90" y="1410" font-size="11.5">object property</text>
+<line x1="220" y1="1406" x2="266" y2="1406" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/><text x="276" y="1410" font-size="11.5">datatype property</text>
+<line x1="34" y1="1434" x2="80" y2="1434" stroke="#2a2320" stroke-width="2" marker-end="url(#m-sub)"/><text x="90" y="1438" font-size="11.5">rdfs:subClassOf</text>
+<text x="220" y="1438" font-size="11.5">“A | B” = the resource has both types</text>
+</g>
+<text x="24" y="34" font-size="20" font-weight="700" fill="#9b2335">Conceptual model – Azerbaijan National Carpet Museum (Graffoo)</text>
+<text x="24" y="56" font-size="12.5" fill="#555">Prefixes: crm = CIDOC-CRM 7.1 · edm = Europeana · schema = schema.org · foaf · dcterms · skos · fabio, cito = SPAR · prism · wdt = Wikidata properties · wgs84</text>
+</svg>

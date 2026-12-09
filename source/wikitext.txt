@@ -1,0 +1,433 @@
+﻿{{Infobox museum
+| name = Azerbaijan National Carpet Museum
+| logo = 
+| image = Azərbaycan xalça muzeyi.jpg
+| image_size = 270px
+| pushpin_map = 
+| latitude = 
+| former_name = 
+| established = 1967
+| location = Mikayil Huseynov Street 28, [[Baku]], [[Azerbaijan]]
+| type = [[Museum]]
+| visitors = 
+| director = Amina Malikova
+| public_transit = {{rint|Baku |Metro|Red|M1|white}} [[Icheri Sheher (Baku Metro)|Icheri Sheher metro station]], [[Baku Funicular]].
+| website = [http://www.azcarpetmuseum.az/ www.azcarpetmuseum.az]
+| collection_size = 
+| area = 
+| coordinates = {{coord|40|21|35|N|49|50|08|E|display=inline,title}}
+}}
+
+'''Azerbaijan National Carpet Museum''' ({{langx|az|Azərbaycan Milli Xalça Muzeyi}}, formerly called the '''Azerbaijan Carpet Museum''') is a museum located in [[Baku]] that displays [[Azerbaijani carpet|Azerbaijani carpets and rugs]] with historical and modern weaving techniques and materials.<ref>{{cite web |title=History |url=https://azcarpetmuseum.az/front/en/article/134 |website=Azerbaijan National Carpet Museum |archive-url=https://web.archive.org/web/20201215191105/https://azcarpetmuseum.az/front/en/article/134 |archive-date=15 December 2020 |url-status=dead}}</ref> It has the largest collection of Azerbaijani carpets in the world.<ref name="museum">
+{{cite web
+ |url=http://www.azcarpetmuseum.az/index_eng.htm
+ |title=Azerbaijan Carpet Museum
+ |access-date=August 20, 2010
+ |date=July 1, 2010
+}}</ref> First opened on [[Neftchiler Avenue]] in 1967, it moved to a new building in the Baku seafront park in 2014.<ref>{{Cite web|url=http://azcarpetmuseum.az/front/en/article/134|title=Azerbaijan Carpet Museum|website=azcarpetmuseum.az|language=en|access-date=2017-05-07|archive-date=2020-12-15|archive-url=https://web.archive.org/web/20201215191105/https://azcarpetmuseum.az/front/en/article/134|url-status=dead}}</ref><ref>{{Cite web |last=Zeynalova |first=Farida |date=2023-12-22 |title=Azerbaijan: Why carpets need to be the focus of your next international trip |url=https://www.cnn.com/travel/azerbaijan-carpets/index.html |access-date=2024-04-23 |website=CNN |language=en}}</ref>
+
+==History==
+[[File:Juma mosque-Old City Baku Azerbaijan 19th century5.jpg|thumb|right|Former building of the museum, now the [[Juma Mosque (Baku)|Juma Mosque]]]]
+
+The museum was established in 1967 and was initially located in the [[Juma Mosque (Baku)|Juma Mosque]] in [[Icheri Sheher]]. The mosque was built in the 15th century and renovated in the 19th century. Its first exhibition was held in 1972. In 1992, after the collapse of [[USSR]], the museum was moved to the second floor of what is now the Baku Museum Center,<ref>{{Cite web|title=The Museum Center ::: General information :::|url=http://www.museumcenter.az/index/lang,en/|access-date=2021-07-05|website=www.museumcenter.az|archive-date=2021-03-14|archive-url=https://web.archive.org/web/20210314180044/http://www.museumcenter.az/index/lang,en/|url-status=dead}}</ref> a building that had originally been the Lenin museum.<ref name="baku">{{cite web| url= http://www.touristlink.com/activities/catalog/1806/index1.html| title= Baku's National Carpet Museum| access-date= August 20, 2010| archive-url= https://web.archive.org/web/20100711045703/http://www.touristlink.com/activities/catalog/1806/index1.html| archive-date= 2010-07-11| url-status= dead}}</ref> The collection was named in honour of the carpet designer [[Latif Karimov]].
+
+Plans to move the collection to a new purpose-built building began in 2010, and a new building was due to open in late 2012<ref name="New museum planned for late 2012">{{Cite web|date=2012-07-25|title=Unique carpet museum to open in Baku by year-end|url=https://www.azernews.az/culture/42752.html|access-date=2021-07-05|website=AzerNews.az|language=en}}</ref> with a visit being made by President [[Ilham Aliyev]] in September 2013.<ref>{{Cite web|date=2013-12-02|title=President Aliyev inspects carpet museum's new building (Update)|url=https://www.azernews.az/nation/62142.html|access-date=2021-07-05|website=AzerNews.az|language=en}}</ref> The museum opened on 26 August 2014, as the Azerbaijan Carpet Museum, dropping its much longer official title.<ref>{{Cite web|title=Carpet museum renamed in Azerbaijan
+|url=https://vestnikkavkaza.net/news/society/53644.html
+|access-date=2021-07-05
+|website=vestnikkavkaza.net
+|date=7 April 2014
+|language=en-EN}}</ref>
+
+=== Museum concept ===
+The main objectives of the Azerbaijan National Carpet Museum are to collect, preserve, research, demonstrate, and promote unique samples of carpet art, which is the national heritage of Azerbaijan.<ref>{{cite book
+| title = Azerbaijan National Carpet Museum.
+| publisher = Azerbaijan National Carpet Museum
+| date =2022
+| location = Baku
+| pages = 20, 23
+| language = English
+| isbn = 978-9952-8349-3-2
+| jfm =}}</ref><ref>{{cite web| last = Тагиева
+| first = Роя
+| title = Музей Ковра: Новое видение традиции, Музей – памятник – наследие
+| issue =1
+| pages = 191
+| location =
+| date =2017
+| url = https://museumstudy.ru/wp-content/uploads/2017/11/Tagieva.pdf}}
+</ref><ref>{{Cite web
+|title=Azerbaijan National Carpet Museum |url=https://azerbaijan360.az/en/what-to-see/museums/azerbaijan-national-carpet-museum/ |access-date=2025-07-07
+|website=Azerbaijan 360}}</ref>
+
+=== Creation of the Collection ===
+
+Since 1967, with the support of the country's leadership, the museum has regularly had the opportunity to expand its collection by purchasing handicraft samples from the population, folk industry, and the Azerkhalcha Scientific and Creative Production Association. It was during those years that some examples, considered masterpieces of Azerbaijani carpet art, were acquired for the museum. Thanks to the support of state officials and primarily National Leader Heydar Aliyev, a budget was allocated from the state treasury immediately after the establishment of the museum for the purchase of exhibits and the organization of expeditions to the regions. This work was led by Latif Karimov.<ref>{{cite book
+| title = Azerbaijan National Carpet Museum.
+| publisher = Azerbaijan National Carpet Museum
+| date =2022
+| location = Baku
+| pages = 23
+| language = English
+| isbn = 978-9952-8349-3-2
+| jfm =}}</ref>                                                                                                                                          
+Leading scholars of the country took part in the collection and further development of the Azerbaijan National Carpet Museum’s collections: Rasim Afandiyev, Honored Art Worker and the museum’s first director Aziz Aliyev, Doctor of Historical Sciences Hasan Guliyev, Candidate of Art History Najiba Abdullayeva, Doctors of Art History, professors Roya Taghiyeva and Kubra Aliyeva.<ref>{{cite book
+| title = Azerbaijan National Carpet Museum.
+| publisher = Azerbaijan National Carpet Museum
+| date =2017
+| location = Baku
+| pages = 29
+| language = English
+| isbn = 978-9952-8349-3-2
+| url = http://www.azcarpetmuseum.az/az/library/33?page=2
+| jfm =}}</ref><ref>{{cite web
+|url = http://www.azcarpetmuseum.az/en/collection-history
+|title = Collection history
+}}</ref>
+On the instructions of the museum management, with the help of scholars, ancient carpets, carpet products, embroidery, samples of artistic metalwork, traditional costumes, etc., were acquired from the population. The Azerbaijan National Academy of Sciences regularly provided the museum with various finds made of ceramic, bronze, and bone, as well as jewelry from ancient times. 
+Over time, the museum’s collections were also enriched with works by contemporary artists. These mainly include works by carpet artists and, later, by sculptors, ceramic artists, jewelers, and woodcarving masters.<ref>{{Cite web
+|url= https://www.kaspiy.az/drug-i-soratnik-lyatifa-kerimova
+|title= Друг и соратник Лятифа Керимова
+|first1= Наиля
+|last1= Баннаева
+|first2= Тарана
+|last2= Меликова
+}}</ref>
+
+Over the years of its activity, the museum has continuously developed and has become one of the most important fund-storages for the preservation of Azerbaijan’s national cultural heritage. As a result of numerous scientific-research expeditions carried out in various regions of Azerbaijan, the museum’s fund was enriched with the country’s tangible and intangible cultural assets. The museum vault houses more than 10,000 exhibits and includes seven collections: pile<ref name="thecarpetcollection">{{Cite web
+|last=  Soenderholm
+|first= Ivan
+|date=2024-03-13
+|title= The Carpet Collection at Azerbaijan National Carpet Museum
+|url= https://www.jozan.net/the-carpet-collection-at-azerbaijan-national-carpet-museum/
+|website= www.jozan.net
+|language=en}}</ref> and flat-woven carpets, carpet products, artistic metalwork, textiles, costumes, embroidery, ceramics, glass, wood, paper, and jewelry. The museum stores rare items dating back to the Bronze Age, the Ancient Period, and the early Middle Ages, while the majority of the collection belongs to the 17th–20th centuries.<ref>{{Cite web
+|title= Collection history
+|url= http://www.azcarpetmuseum.az/en/collection-history
+|access-date=2025-07-14
+|website=www.azcarpetmuseum }}</ref><ref>{{Cite web
+|title= AZERBAİJAN CARPET MUSEUM
+|url=https://asianartnewspaper.com/azerbaijan-carpet-museum/
+|date= 2019-03-28
+|website=www.asianartnewspaper.com
+}}</ref>
+
+In the post-independence period, the museum’s funds were enriched with valuable items gifted by the Heydar Aliyev Foundation and the Ministry of Culture of the Republic of Azerbaijan. At the same time, carpets are donated to the museum by private collectors, philanthropists, and individuals from both local and international communities. In 2013, Beverly Schiltz, the widow of Grover Schiltz, who had been a member of the Chicago Oriental Rug and Textile Society, donated two valuable Azerbaijani carpets from the collection of the deceased to the museum. One of them is the Salyan Khilasi (Shirvan, 19th century), and the other is the Ajdahali (Dragon) carpet from Karabakh, dated to the late 17th century.<ref>{{cite web| last = Тагиева
+| first = Роя
+| title = Музей Ковра: Новое видение традиции, Музей – памятник – наследие
+| issue =1
+| pages = 195
+| location =
+| date =2017
+| url = https://museumstudy.ru/wp-content/uploads/2017/11/Tagieva.pdf}}
+</ref><ref>{{cite book
+| title = Azerbaijan National Carpet Museum.
+| publisher = Azerbaijan National Carpet Museum
+| date =2022
+| location = Baku
+| pages = 126
+| language = English
+| isbn = 978-9952-8349-3-2
+| jfm =}}</ref><ref name="thecarpetcollection" /><ref>{{Cite web
+|date=2024-03-13
+|title= Two Azerbaijani carpets return home
+|url= https://irs-az.com/new/pdf/201401/1389795076481753905.pdf
+|website= irs-az.com
+|pages = 46–47
+|language=en}}</ref>
+
+In 2017, on the occasion of the 50th anniversary of the Azerbaijan National Carpet Museum, a rare 18th-century embroidery piece was purchased from a foreign auction house by the Heydar Aliyev Foundation and donated to the museum.<ref>{{Cite web
+|title= Rare Azerbaijani Embroidery. Heydar Aliyev Foundation's Gift
+|url= https://azcarpetmuseum.az/en/single/613
+|access-date=2025-07-14
+|website=www.azcarpetmuseum }}</ref><ref>{{Cite web
+|last=  Israfilbayova
+|first= Sara
+|date= 2017-12-29
+|title= 2017 fruitful for Azerbaijan Carpet Museum
+|url= https://web.archive.org/web/20250000000000*/https://www.azernews.az/culture/124822.html
+|website= www.azernews.az
+|language=en}}</ref>  In the same year, Elshad Tahirov, a U.S. citizen of Azerbaijani origin, bought the Baghchada Gullar (Flowers in the Garden) carpet of the Karabakh group at an auction and donated it to the museum.<ref>{{Cite web
+|title= Carpet Baghchada Guller
+|url= https://azcarpetmuseum.az/en/single/993
+|access-date=2025-07-15
+|website=www.azcarpetmuseum }}</ref>
+Also in 2017, for the first time in its history, the Azerbaijan National Carpet Museum acquired a Shamakhi carpet dating from the late 17th to early 18th century from the Austria Auction Company.<ref>{{cite book
+| title = Azerbaijan National Carpet Museum.
+| publisher = Azerbaijan National Carpet Museum
+| date =2022
+| location = Baku
+| pages = 104–105
+| language = English
+| isbn = 978-9952-8349-3-2
+| jfm =}}</ref><ref>{{Cite web
+|last=  Soenderholm
+|first= Ivan
+|title= The Carpet Collection at Azerbaijan National Carpet Museum
+|url= https://www.jozan.net/the-carpet-collection-at-azerbaijan-national-carpet-museum/
+|date=2024-03-13
+|access-date=2025-07-15
+|website= www.jozan.net
+|language=en}}</ref>
+
+In 2018, the Heydar Aliyev Foundation donated the Khatai and Nakhchivan carpets, dating back to the 17th century and considered among the most valuable items in the collection, to the museum.<ref>{{Cite web
+|last=  Ismayilova
+|first= Laman
+|title= Karabakh carpets highlighted at int'l conference
+|date=2021-06-02
+|url= https://www.azernews.az/culture/179618.html
+|access-date=2025-07-15
+|website= www.azernews.az
+|language=en}}</ref>
+In the same year, Italian collector Mirco Cattai donated the 19th-century Hajigayib carpet from Guba to the museum. In addition, the museum's collection was enriched with two more exhibits—the Sirt Chichi carpet from Guba and the Khila Buta carpet from Baku.<ref>{{Cite web
+|last=  Ismayilova
+|first= Laman
+|title= Year 2018: Country's significant achievements in cultural field
+|date=2019-01-04
+|url= https://www.azernews.az/culture/143488.html
+|access-date=2025-07-16
+|website= www.azernews.az
+|language=en}}</ref>
+
+In 2019, for the first time in the museum's history, two Qajar period women's jewelry pieces were purchased from the Sotheby’s Auction House.<ref>{{Cite web
+|title= Carpet museum in Baku opens its first virtual exhibition
+|date=2020-03-05
+|url= https://report.az/en/art/carpet-museum-in-baku-opens-its-first-virtual-exhibition/
+|access-date=2025-07-16
+|website= www.report.az
+|language=en}}</ref> The 19th-century Gonagkend carpet was donated to the museum by U.S. citizens Hillary-Dumas Jones and Jay Jones.<ref>{{Cite web
+|last=  Ismayilova
+|first= Laman
+|title= Country's most visited museum named
+|date=2020-01-07
+|url= https://www.azernews.az/culture/160386.html
+|access-date=2025-07-16
+|website= www.azernews.az
+|language=en}}</ref> 
+
+In 2020, Italian collector Erminio Bottini donated the Sor-sor carpet, woven in 1811 and belonging to the Shirvan group, to the Azerbaijan National Carpet Museum.<ref name="thecarpetcollection" /><ref>{{Cite web
+|last=  Ismayilova
+|first= Laman
+|title= Carpet Museum displays works of eminent artist
+|date=2021-01-18
+|url= https://www.azernews.az/culture/175146.html
+|access-date=2025-07-16
+|website= www.azernews.az
+|language=en}}</ref>
+
+In 2024, unique examples of decorative applied art were returned to the homeland and donated to the museum. Thus, Metin and Huseyn Konukchu (Turkey), Mirco Cattai (Italy), and Hojat Abasi (Germany) donated the late 19th – early 20th century Pashali kilim (Shirvan), Shikhli (Gazakh), Achma-Yumma, and Bahmanli (Karabakh) carpets from their collections to the museum.<ref>{{cite web
+|title       = Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building
+|url         = https://azcarpetmuseum.az/en/single/1543
+|access-date = 2025-07-16
+|website     = www.azcarpetmuseum.az
+|language    = en}}</ref><ref>{{Cite web
+|title= 199-year-old Karabakh carpet donated to Azerbaijan National Carpet Museum
+|date=2024-08-19
+|url= https://azertag.az/en/xeber/199_year_old_karabakh_carpet_donated_to_azerbaijan_national_carpet_museum-3141874
+|access-date=2025-07-16
+|website= www.azertag.az
+|language=en}}</ref><ref>{{Cite web
+|title= A 199-Year-Old Karabakh Carpet was Donated to the Azerbaijan National Carpet Museum
+|date=2024-08-17
+|url= https://innews.media/en/news/id-34811
+|access-date=2025-07-16
+|website= www.innews.media
+|language=en}}</ref>
+
+=== Visitors ===
+
+Today, the Azerbaijan National Carpet Museum is one of the most visited cultural institutions of Azerbaijan.<ref>{{cite web
+|url          = https://azcarpetmuseum.az/en/single/1543
+|title        = Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building
+|accessdate   = 11 July 2025
+|archive-date = 2025-01-21
+|archive-url  = https://web.archive.org/web/20250121155222/https://azcarpetmuseum.az/en/single/1543
+|url-status   = }}</ref>
+During 2016, Azerbaijan National Carpet Museum had approximately 60.000 visitors; in 2017, the number of visitors exceeded 85.000. In 2018, the number of visitors reached 110.000.<ref>{{cite web
+|url          = https://www.azernews.az/culture/143324.html
+|title        = 2018 was successful for Azerbaijan Carpet Museum
+|date         = 28 December 2018
+|accessdate   = 11 July 2025
+|archive-date = 28 December 2018
+|archive-url  = https://web.archive.org/web/20181228145603/http://www.azernews.az/culture/143324.html
+|url-status   = 
+}}</ref>
+The year of 2019 marked many significant events for Azerbaijan National Carpet Museum. Firstly, Azerbaijan National Carpet Museum had 122.143 visitors, thus breaking its own record and becoming the country’s most visited museum.<ref name="auto">{{Cite web|url=https://www.azernews.az/culture/160386.html|title=Country's most visited museum named [Photo]|date=January 7, 2020|website=Azernews.Az}}</ref><ref name="auto1">{{Cite web|url=https://www.ne-mo.org/news-events/article/museum-without-borders/|title=Museum Without Borders|date=September 19, 2023|website=NEMO - The Network of European Museum Organisations}}</ref> One of the major milestones of 2019 was the launch of inclusive initiatives at Azerbaijan National Carpet Museum. This means that the persons with disabilities can also visit the museum and explore its exposition.<ref name="auto"/><ref>{{Cite web|url=https://www.captureatrip.com/|title=Capture A Trip - Book Tours Packages, Backpacking Adventures, & International Trips|website=Capture A Trip - Book Tours Packages, Backpacking Adventures, & International Trips}}</ref> Information on the inclusive programs of ANCM has been presented to international museum organizations such as [[International Council of Museums|ICOM]] and NEMO.<ref name="auto"/> From the beginning of 2019, the employees of the Traditional Technologies Department and the Children’s Museum Department of Azerbaijan National Carpet Museum regularly conduct master-classes for the persons with disabilities.<ref name="auto2">{{Cite web|url=https://nargismagazine.az/en/articles/article-32/|title=Art by the touch: new project at Azerbaijan Carpet Museum|first=Nargis|last=Magazine|date=November 13, 2019|website=Nargis magazine &#124; Журнал Nargis}}</ref><ref>{{Cite web|url=http://www.azcarpetmuseum.az/index.php/en/single/1123|title=Azerbaijani National Carpet Museum|website=www.azcarpetmuseum.az}}</ref> All descriptive texts in the exposition are also provided in [[Braille]] for visually impaired persons. Moreover, the employees of the Traditional Technologies Department of the museum made the carpet samples, which combine the pile and flat weaving techniques. These samples allow the visually impaired persons to tactilely feel shapes of traditional carpet ornaments.<ref>{{Cite web|url=https://www.azernews.az/culture/144745.html|title=Carpet Museum launches project for people with visual disabilities|date=January 29, 2019|website=Azernews.Az}}</ref><ref>{{Cite web|url=https://untoday.org/keeping-museums-inclusive-for-people-with-disabilities/|title=Keeping museums inclusive for people with disabilities|first=Fariza|last=Ahmadova|work=UN Today |date=February 29, 2024}}</ref>
+
+In 2020, the museum presented the virtual exposition provided with the sign language interpretation for the persons with hearing impairments. Also, the visitors can have a tour guided by sign language interpreter.<ref>{{Cite web|url=https://azerbaijan360.az/en/what-to-see/museums/azerbaijan-national-carpet-museum/|title=Azerbaijan National Carpet Museum|website=Azerbaijan 360}}</ref> The museum also ensures accessibility for wheelchair users. Descriptive texts and exhibit labels are positioned for comfortable reading from a seated position. It is also easy to reach touchscreens.<ref name="auto2"/><ref name="auto1"/><ref>{{Cite web |date=7 April 2024 |title=Wheelchair-Friendly Adventures in Baku! |url=https://www.accesstravel.com/;/Story/Index/4809 |access-date=18 March 2026 |website=www.accesstravel.com}}</ref>
+
+In 2022, museums, galleries, and other cultural institutions continued their activity after restrictions related to the COVID19 pandemic. In 2022 museums had more visitors compared to 2021. In 2021, 14.398 men visited ANCM, in 2022, the number of visitors has reached 70.608.<ref>{{Cite web|url=https://azertag.az/ru/xeber/skolko_lyudei_posetilo_muzei_v_proshlom_godu-2447291|title=Сколько людей посетило музеи в прошлом году?|website=azertag.az}}</ref>
+
+===Events===
+On 16 November 2017, in celebration of the 50th anniversary of the Azerbaijan Carpet Museum and the anniversary of Latif Karimov’s birth, the exhibition New Pearls of the Collection was opened at the museum. On this occasion, a round table entitled "Textile Collections in Museums" was also held, with the participation of staff members from more than twenty regional history and local lore museums, as well as museums of the capital.<ref>{{Cite web
+|title        = Уникальный "Шамахы" и редкие снимки из регионов: Музей ковра отмечает свое 50-летие
+|date         = 2017-11-16
+|url          = https://news.day.az/culture/951295.html
+|access-date  = 2025-07-18
+|website      = www.day.az
+|language     = ru
+|archive-date = 2017-11-16
+|archive-url  = https://web.archive.org/web/20171116165035/https://news.day.az/culture/951295.html
+|url-status   = live}}</ref>
+In addition, a tour entitled "Introducing the Collections and the Conservation and Restoration Department of the Azerbaijan Carpet Museum" was organized for representatives of museums and public associations from Kazakhstan, Kyrgyzstan, and Russia.<ref>{{Cite web
+|title        = Тур «Знакомство с коллекциями и консервационно-реставрационным отделом Азербайджанского музея ковра»
+|url          = http://www.azcarpetmuseum.az/index.php/ru/single/454
+|access-date  = 2025-07-18
+|website      = www.azcarpetmuseum
+|archive-date = 2025-07-31
+|archive-url  = https://www.azcarpetmuseum.az/index.php/ru/single/454
+|url-status   = live}}</ref>
+
+By the decision of the Cabinet of Ministers of the Republic of Azerbaijan dated July 15, 2019, the Azerbaijan Carpet Museum was granted the status of National for its exceptional services in the field of protection and promotion of the carpet art of our country.<ref>{{Cite web
+|last         = Ismayilova
+|first        = Laman
+|date         = 2023-08-04
+|title        = National Carpet Museum enriches its collection with new exhibits
+|url          = https://www.azernews.az/culture/213135.html
+|access-date  = 2025-09-04
+|website      = www.azernews.az
+|language     = en
+|archive-date = 2023-08-04
+|archive-url  = https://www.azernews.az/culture/213135
+|url-status   = live}}</ref>
+
+In November 2022, an event was held dedicated to the 55th anniversary of the establishment of the Azerbaijan National Carpet Museum, the first carpet museum in the world. An artistic embroidery dating back to the early 18th century and two pairs of earrings dating to the second half of the 20th century were presented.<ref>{{Cite web
+|last         = Ismayilova
+|first        = Laman
+|date         = 2022-11-20
+|title        = National Carpet Museum enriches its collection
+|url          = https://www.azernews.az/culture/202393.html
+|access-date  = 2025-09-04
+|website      = www.azernews.az
+|language     = en
+|archive-date = 2022-11-20
+|archive-url  = https://www.azernews.az/culture/202393
+|url-status   = live}}</ref>
+ 
+In August 2024, the event Contemporary Space for an Ancient Art was held to commemorate the 10th anniversary of the museum’s new building. The event was held with the joint organization of the Ministry of Culture of the Republic of Azerbaijan and the Azerbaijan National Carpet Museum. A video project, Carpet for Me is..., created with the participation of figures of art and culture, was presented to the guests. At the event, for the first time, carpets donated by collectors from various countries were showcased—these included the Pashali kilim (Shirvan), Shikhli (Gazakh), Achma-yumma and Bahmanli (Karabakh), dating from the 19th to the early 20th century.<ref>{{Cite web
+|title        = Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building
+|date         = 2024-09-03
+|url          = https://xebertime.az/medeniyyet/5066-milli-xalcha-muzeyi-yeni-binanin-10-illik-yubileyini-qeyd-edib-fotolar.html
+|access-date  = 2025-09-05
+|website      = www.xebertime.az
+|language     = en
+|archive-date = 2024-09-08
+|archive-url  = https://xebertime.az/medeniyyet/5066-milli-xalcha-muzeyi-yeni-binanin-10-illik-yubileyini-qeyd-edib
+|url-status   = live }}</ref>
+
+On 29–30 April 2025, a tournament titled Battle of Champions was held at the Azerbaijan National Carpet Museum, jointly organized by the Azerbaijan Chess Federation, the Ministry of Youth and Sports of the Republic of Azerbaijan, and the Azerbaijan National Carpet Museum.<ref>{{Cite web
+|title= Azerbaijan to welcome chess stars at "Battle of the Champions"
+|date=2025-04-22
+|url= https://azertag.az/en/xeber/azerbaijan_to_welcome_chess_stars_at_battle_of_the_champions-3517247
+|access-date=2025-09-05
+|website= www.azertag.az
+|language= en}}</ref>
+
+=== Awards ===
+From 2017–2022 and 2022–2023, the Azerbaijan National Carpet Museum was recognized as the Best Museum of the Year and received a Certificate of Excellence from TripAdvisor, the most famous online travel platform.<ref>{{Cite web
+|last=  Ismayilova
+|first= Laman
+|date= 2018-08-29
+|title= National Carpet Museum receives Certificate of Excellence
+|url= https://www.azernews.az/culture/136836.html
+|access-date=2025-09-10
+|website= www.azernews.az
+|language=en}}</ref><ref>{{Cite web
+|last=  Ismayilova
+|first= Laman
+|date=2019-06-03
+|title= Carpet Museum receives TripAdvisor Certificate of Excellence
+|url= https://www.azernews.az/culture/151639.html
+|access-date=2025-09-10
+|website= www.azernews.az
+|language=en}}</ref><ref>{{Cite web
+|last=  Ismayilova
+|first= Laman
+|date=2020-09-18
+|title= Carpet Museum named Tripadvisor Travelers' Choice
+|url= https://www.azernews.az/culture/169061.html
+|access-date=2025-09-10
+|website= www.azernews.az
+|language=en}}</ref><ref>{{Cite web
+|last=  Ismayilova
+|first= Laman
+|date=2022-11-15
+|title= Carpet Museum named popular tourist destination
+|url= https://www.azernews.az/travel/202237.html
+|access-date=2025-09-10
+|website= www.azernews.az
+|language=en}}</ref> In 2018, the ANCM was awarded for Best Experience in the field of intangible cultural heritage databases by the International Council of Museums’ (ICOM) International Committee for Documentation (CIDOC). The Azerbaijan National Carpet Museum was also nominated for the European Museum of the Year Award (EMYA) in 2018 and received a certificate for innovation in public engagement within the museum sector.<ref>{{Cite web
+|date=
+|title= Azerbaijan National Carpet Museum
+|url= https://exhibitions.museumwnf.org/the_table_is_set/en/partner/EXTHE/az/Mus71/en
+|access-date=2025-09-10
+|website=  www.museumwnf.org
+|language=en}}</ref>
+
+In 2022, the Azerbaijan National Carpet Museum won the Umay National Prize. Moreover, a group of museum employees received Honorary Diplomas from the Ministry of Culture of the Republic of Azerbaijan for their contributions.<ref>{{Cite web
+|last=  Ismayilova
+|first= Laman
+|date=2022-10-13
+|title= Carpet Museum receives Humay National Prize
+|url= https://www.azernews.az/culture/200691.html
+|access-date=2025-09-10
+|website= www.azernews.az
+|language=en}}</ref>
+
+On August 26, 2024, the Azerbaijan National Carpet Museum held the Contemporary Space for an Ancient Art event, dedicated to the 10th anniversary of the museum’s new building. The event was organized by the Ministry of Culture of the Republic of Azerbaijan and the Azerbaijan National Carpet Museum. During the event, the museum received a Certificate of Appreciation from the Ministry of Culture of the Republic of Azerbaijan for its contribution to the preservation and promotion of carpet and folk and decorative art.<ref>{{Cite web
+|last=  Ismayilova
+|first= Laman
+|date=2024-08-27
+|title= Azerbaijan National Carpet Museum marks 10th anniversary of its operations in its new building
+|url= https://azertag.az/en/xeber/azerbaijan_national_carpet_museum_marks_10th_anniversary_of_its_operations_in_its_new_building-3152206
+|access-date=2025-09-10
+|website= www.azertag.az
+|language=en}}</ref>
+
+==Building==
+[[File:Xalça muzeyi.jpg|thumb|Side of the building]]
+The structure of the building is intended to look like a rolled carpet. Designed by Austrian architect Franz Janz, the building took over six years to construct. The previous structure, a building of historical significance, was destroyed to make way for the new building.<ref name=curbed>{{cite news |last=Doyle|first=Rachel |date= October 10, 2014|title=Azerbaijan Now Has a Carpet Museum That Looks Like a Carpet |url=https://www.curbed.com/2014/10/10/10036992/museum-that-looks-like-rolled-up-carpet-opens-in-azerbaijan |archive-url=https://web.archive.org/web/20160621034141/http://www.curbed.com/2014/10/10/10036992/museum-that-looks-like-rolled-up-carpet-opens-in-azerbaijan |url-status=dead |archive-date=June 21, 2016 |work=Curbed |access-date=October 10, 2017 }}</ref>
+
+==Collection==
+[[File:Azərbaycan xalça muzeyi 1.jpg|thumb|Items in the collection]]
+
+The collection of the museum includes over 10,000 items of ceramics, metal works of the 14th century, jewellery from the [[Bronze Age]], carpets and carpet items from the 17th-20th centuries, national garments and embroidery, and applied art works of the [[Modern Age]].<ref>{{cite web |url=https://azer.com/aiweb/categories/magazine/82_folder/82_articles/82_carpet_museum.html |title=Carpets Made to Last - A Walk Through Baku's National Carpet Museum |publisher= Azerbaijan International |access-date=August 20, 2010}}</ref> The museum organizes public lectures and study courses on carpets and applied arts. It has a bookstore selling books on Azerbaijani crafts and carpet art.<ref name="museum"/> The museum also holds a permanent collection from the [[Shusha Museum of History]], from the city of [[Shusha]]. Some of the exhibited items from the Shusha museum were part of 600 carpets moved out of the museum before Shusha was [[Battle of Shusha (1992)|captured by Armenian troops in 1992]]. They are now displayed at the museum in an exhibition titled "Burned Culture".<ref name="baku"/> In 2020, the [[Garagoyunlu carpets|Garagoyunlu carpet]] was included in the collection.<ref>{{cite web |date= |title=Kilim "Qaraqoyunlu" |url=https://azcarpetmuseum.az/az/single/1029 |accessdate=2024-06-06 |publisher= |language=}}</ref> In July 2022, the museum presented its newest exhibit, the Lampa carpet, originally woven in Shusha during the 1930s.<ref>{{Cite web |date=2022-07-05 |title=Carpet Museum to present new exhibit |url=https://www.azernews.az/culture/196380.html |access-date=2022-07-13 |website=Azernews.Az |language=en}}</ref>  
+
+==International exhibitions==
+The museum does research and public service work. Every year, state and international exhibitions are organized, and catalogues on carpets are printed by the museum. The museum has also held exhibitions in more than 30 countries, including France, Germany, England, Japan, the Netherlands. In 1998, the museum participated in a [[UNESCO]]-organized exhibition in [[Paris]] dedicated to [[Fuzûlî]] and in 1999, dedicated to the 1,300th anniversary of the ''[[Book of Dede Korkut]]'' and displayed carpets, folk applied art items, including copper jugs, mugs, buckets, and saddlebags.<ref name="baku"/>
+
+==Ideological background==
+{{see also|Historical negationism#Azerbaijan}}
+According to the peer-reviewed ''International Journal of Heritage Studies'', the basis of classification and exhibition in the carpet museum of Baku is rooted in several factors,<ref name="International">{{cite journal |last1=Mozaffari |first1=Ali |last2=Barry |first2=James |title=Heritage and territorial disputes in the Armenia–Azerbaijan conflict: a comparative analysis of the carpet museums of Baku and Shusha |journal=International Journal of Heritage Studies |date=2022 |pages=329–330 |volume=28|issue=3|doi=10.1080/13527258.2021.1993965|s2cid=240207752 |hdl=10536/DRO/DU:30158379 |hdl-access=free }}</ref> such as the geographical indicators associated with regional carpets, which reflect the development of a new type of state-sponsored national consciousness in the 1950s during the existence of the [[Azerbaijan SSR]] of the [[Soviet Union]].<ref name="International3">{{cite journal |last1=Mozaffari |first1=Ali |last2=Barry |first2=James |title=Heritage and territorial disputes in the Armenia–Azerbaijan conflict: a comparative analysis of the carpet museums of Baku and Shusha |journal=International Journal of Heritage Studies |date=2022 |page=329 |volume=28|issue=3|doi=10.1080/13527258.2021.1993965|s2cid=240207752 |hdl=10536/DRO/DU:30158379 |hdl-access=free }}</ref> During [[de-Stalinization]], the Central Committee of the [[Azerbaijan Communist Party (1920)|Azerbaijan Communist Party]] approved reforms aimed at defining and encouraging [[History of Azerbaijan|Azerbaijani history]] and [[Culture of Azerbaijan|culture]], as well as replacing [[Russian language|Russian]] with [[Azerbaijani language|Azerbaijani]] as the constituent state language of the Azerbaijan SSR.<ref name="International3"/> Much of the contemporaneous Baku Central Committee had been active in [[Iran]] in the 1940s as part of the [[Iran crisis of 1946|Soviet occupation]], and its members firmly believed that Iran's [[Azerbaijan (Iran)|Azerbaijan region]] historically belonged to their nation.<ref name="International3"/> The controversial decision to replace Russian with Azerbaijani as the official state language of the Azerbaijan SSR was also implemented partly in response to its [[South Caucasus|Transcaucasian]] rivals, the [[Armenian Soviet Socialist Republic|Armenian]] and [[Georgian Soviet Socialist Republic|Georgian SSR]]s, who had already made their own native languages official in their respective republics in 1936 after the dissolution of the [[Transcaucasian Socialist Federative Soviet Republic|Transcaucasian SFSR]].<ref name="International3"/> This period was also when the designation ''Azerbaijani'' replaced ''Turk'' in official usage.<ref name="International3"/> The issue of Karabakh was brought up again during de-Stalinization, with the [[Armenians]] of the predominantly Armenian-populated [[Nagorno-Karabakh Autonomous Oblast]] requesting unification with the Armenian SSR.<ref name="International3"/> All such cultural initiatives from the Azerbaijan SSR emerged in an environment of relative freedom of expression; a rise of nationalism in the [[Caucasus]] region; a fixation on Iran's Azerbaijan region; as well as a surge in rivalry with its Transcaucasian Soviet neighbors, especially Armenia, over "national rights and territory".<ref name="International3"/> The ''International Journal of Heritage Studies'' notes:
+
+{{blockquote|The above issues are the basis of classification and exhibition in the Carpet Museum in Baku. The implied territorial claims within the classification are put to contentious political use within the museum. These include claims over Iranian Azerbaijan, which the Azerbaijani government refers to as '[[Azerbaijan_naming_controversy#"Southern_Azerbaijan"_and_"Northern_Azerbaijan"|Southern Azerbaijan]]', and exclusive claims leaving out Armenia over territories in [[Karabakh]]. The current museum reflects Karimov's taxonomy (which, as noted, was a [[Azerbaijani nationalism|nationalist project]]) as well as his detailed classification of the historical periods of carpet production.<ref name="International"/>}}
+
+and:
+{{blockquote|Throughout the other two levels, exhibits are clustered in groups along the linear space of the exhibition. While the act of weaving is on display (using not only electronic footage and imagery, but also live demonstrations by weavers), the exhibits illustrate various applications of carpets, including in domestic life but also their utility in reflecting some historical events. Of note is a carpet depicting heroes of the [[Persian Constitutional Revolution|Iranian Constitutional Revolution]], many of whom were from Iranian Azerbaijan. Although naming them, the museum (following the official line in the Republic of [[Azerbaijan]]) remains silent on the national origin of the depicted heroes. In instances such as this, the visitor is left to the interpretation provided by official guides to understand the characters and their historical roles. The result is more often than not, affirming a [[Azerbaijani nationalism|nationalist Azerbaijani]] narrative, that makes implicit claims on territory outside of the Republic of Azerbaijan.<ref name="International2">{{cite journal |last1=Mozaffari |first1=Ali |last2=Barry |first2=James |title=Heritage and territorial disputes in the Armenia–Azerbaijan conflict: a comparative analysis of the carpet museums of Baku and Shusha |journal=International Journal of Heritage Studies |date=2022 |page=330 |volume=28|issue=3|doi=10.1080/13527258.2021.1993965|s2cid=240207752 |hdl=10536/DRO/DU:30158379 |hdl-access=free }}</ref>}}
+
+The third level of the museum, which is devoted to [[Latif Karimov]], presents and acknowledges Karimov as the "undisputed authority in the science and art of carpet weaving, thereby establishing the accuracy of the exhibitions thorough the scientific standing of Karimov".<ref name="International2"/> On the museum's second level there is a specific woven piece meant to reflect Karimov's classification and groupings of carpets, which the ''International Journal of Heritage Studies'' describes as "perhaps the most striking exhibit, in so far as territorial claims are concerned".<ref name="International2"/> On the piece, "under the banner of Azerbaijani carpet, various forms, motifs and artistic commonalities between Azerbaijan and other nations and ethnicities, including [[Iran]]ians and Armenians are claimed and appropriated."<ref name="International2"/>
+
+==See also==
+*[[Azerbaijan State Museum of Art]]
+*[[Azerbaijan State Museum of History]]
+
+== References ==
+{{Reflist}}
+
+==External links==
+* [https://artsandculture.google.com/partner/azerbaijan-carpet-museum Azerbaijan Carpet Museum at Google Cultural Institute]
+* [https://en.unesco.org/silkroad/content/azerbaijani-carpets Azerbaijani Carpets]
+* [https://www.azerbaijans.com/content_184_en.html Carpet Weaving in Azerbaijan] 
+{{Baku landmarks}}
+{{Rugs and carpets}}
+{{Textile museums}}
+
+{{authority control}}
+
+[[Category:Art museums and galleries in Baku]]
+[[Category:Azerbaijani rugs and carpets]]
+[[Category:Folk art museums and galleries]]
+[[Category:Rugs and carpets]]
+[[Category:Textile museums]]
+[[Category:Art museums and galleries established in 1967]]
+[[Category:1967 establishments in Azerbaijan]]
+[[Category:National museums of Azerbaijan]]

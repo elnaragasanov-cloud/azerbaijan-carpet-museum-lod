@@ -1,0 +1,19 @@
+# Provenance: how and when the objects entered the museum, and from whom
+PREFIX crm:     <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema:  <https://schema.org/>
+
+SELECT ?year ?object ?origin (GROUP_CONCAT(?fromName; separator=", ") AS ?from)
+WHERE {
+  ?acq a crm:E8_Acquisition ;
+       crm:P24_transferred_title_of ?o ;
+       dcterms:date ?date .
+  ?o rdfs:label ?object .
+  OPTIONAL { ?o schema:locationCreated/rdfs:label ?origin }
+  OPTIONAL { ?acq crm:P23_transferred_title_from/rdfs:label ?donor }
+  BIND (COALESCE(?donor, "—") AS ?fromName)
+  BIND (SUBSTR(STR(?date), 1, 4) AS ?year)
+}
+GROUP BY ?year ?object ?origin
+ORDER BY ?year ?object

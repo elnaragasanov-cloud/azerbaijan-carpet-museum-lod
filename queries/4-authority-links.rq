@@ -1,0 +1,18 @@
+# Reconciliation: links to external authority files, by authority
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?authority (COUNT(*) AS ?links)
+WHERE {
+  { ?s owl:sameAs ?ext } UNION { ?s skos:exactMatch ?ext }
+  BIND (
+    IF(CONTAINS(STR(?ext), "wikidata"), "Wikidata",
+    IF(CONTAINS(STR(?ext), "viaf"), "VIAF",
+    IF(CONTAINS(STR(?ext), "id.loc.gov"), "Library of Congress",
+    IF(CONTAINS(STR(?ext), "d-nb.info"), "GND",
+    IF(CONTAINS(STR(?ext), "geonames"), "GeoNames",
+    IF(CONTAINS(STR(?ext), "getty"), "Getty AAT / ULAN",
+    IF(CONTAINS(STR(?ext), "doi.org"), "DOI", "other"))))))) AS ?authority)
+}
+GROUP BY ?authority
+ORDER BY DESC(?links)

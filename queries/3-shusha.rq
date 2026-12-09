@@ -1,0 +1,11 @@
+# Everything connected to Shusha (directly, or through a place contained in it)
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?resource ?property
+WHERE {
+  BIND (<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha> AS ?shusha)
+  ?s ?p ?shusha .
+  ?s rdfs:label ?resource .
+  BIND (REPLACE(STR(?p), "^.*[/#]", "") AS ?property)
+}
+ORDER BY ?property ?resource
