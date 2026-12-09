@@ -1,0 +1,170 @@
+subject,predicate,object
+res:concept/azerbaijani-carpet,rdf:type,skos:Concept
+res:concept/azerbaijani-carpet,skos:exactMatch,http://vocab.getty.edu/aat/300244674
+res:concept/azerbaijani-carpet,skos:exactMatch,wd:Q186413
+res:concept/azerbaijani-carpet,skos:inScheme,res:scheme/karimov-classification
+res:concept/azerbaijani-carpet,skos:narrower,res:concept/grp-karabakh
+res:concept/azerbaijani-carpet,skos:prefLabel,"""Azerbaijani carpet""@en"
+res:concept/azerbaijani-carpet,skos:topConceptOf,res:scheme/karimov-classification
+res:concept/grp-karabakh,rdf:type,skos:Concept
+res:concept/grp-karabakh,skos:broader,res:concept/azerbaijani-carpet
+res:concept/grp-karabakh,skos:exactMatch,wd:Q5114646
+res:concept/grp-karabakh,skos:inScheme,res:scheme/karimov-classification
+res:concept/grp-karabakh,skos:prefLabel,"""Karabakh group""@en"
+res:concept/carpet-weaving,rdf:type,skos:Concept
+res:concept/carpet-weaving,skos:exactMatch,wd:Q4203998
+res:concept/carpet-weaving,skos:inScheme,res:scheme/subjects
+res:concept/carpet-weaving,skos:prefLabel,"""Azerbaijani carpet weaving""@en"
+res:concept/carpet-weaving,skos:topConceptOf,res:scheme/subjects
+res:person/karimov,rdf:type,crm:E21_Person
+res:person/karimov,rdf:type,edm:Agent
+res:person/karimov,rdf:type,foaf:Person
+res:person/karimov,rdfs:label,"""Latif Karimov""@en"
+res:person/karimov,foaf:gender,"""male"""
+res:person/karimov,foaf:name,"""Latif Karimov"""
+res:person/karimov,owl:sameAs,http://id.loc.gov/authorities/names/n84159852
+res:person/karimov,owl:sameAs,http://viaf.org/viaf/39812506
+res:person/karimov,owl:sameAs,https://d-nb.info/gnd/104346965
+res:person/karimov,owl:sameAs,wd:Q4219598
+res:person/karimov,schema:affiliation,res:organization/ancm
+res:person/karimov,schema:birthDate,"""1906-11-04""^^xsd:date"
+res:person/karimov,schema:birthPlace,res:place/shusha
+res:person/karimov,schema:deathDate,"""1991""^^xsd:gYear"
+res:person/karimov,schema:deathPlace,res:place/baku
+res:person/karimov,schema:jobTitle,"""carpet designer, art historian""@en"
+res:person/janz,rdf:type,crm:E21_Person
+res:person/janz,rdf:type,edm:Agent
+res:person/janz,rdf:type,foaf:Person
+res:person/janz,rdfs:label,"""Franz Janz""@en"
+res:person/janz,foaf:gender,"""male"""
+res:person/janz,foaf:name,"""Franz Janz"""
+res:person/janz,owl:sameAs,wd:Q117751882
+res:person/janz,schema:jobTitle,"""architect""@en"
+res:organization/ancm,rdf:type,crm:E74_Group
+res:organization/ancm,rdf:type,edm:Agent
+res:organization/ancm,rdf:type,foaf:Organization
+res:organization/ancm,rdf:type,schema:Museum
+res:organization/ancm,rdfs:label,"""Azerbaijan National Carpet Museum""@en"
+res:organization/ancm,crm:P109i_is_current_or_former_curator_of,res:object/ancm-collection
+res:organization/ancm,dcterms:description,"""Museum in Baku displaying Azerbaijani carpets and rugs; the first carpet museum in the world.""@en"
+res:organization/ancm,dcterms:subject,res:concept/azerbaijani-carpet
+res:organization/ancm,dcterms:subject,res:concept/carpet-weaving
+res:organization/ancm,foaf:name,"""Azerbaijan National Carpet Museum"""
+res:organization/ancm,owl:sameAs,http://id.loc.gov/authorities/names/no2013050084
+res:organization/ancm,owl:sameAs,http://viaf.org/viaf/299708668
+res:organization/ancm,owl:sameAs,wd:Q1136822
+res:organization/ancm,schema:location,res:place/new-building
+res:organization/ancm,schema:url,"""https://azcarpetmuseum.az/""^^xsd:anyURI"
+res:organization/ancm,skos:altLabel,"""Azerbaijan Carpet Museum""@en"
+res:organization/ancm,skos:altLabel,"""Azərbaycan Milli Xalça Muzeyi""@az"
+res:organization/shusha-museum,rdf:type,crm:E74_Group
+res:organization/shusha-museum,rdf:type,edm:Agent
+res:organization/shusha-museum,rdf:type,foaf:Organization
+res:organization/shusha-museum,rdf:type,schema:Museum
+res:organization/shusha-museum,rdfs:label,"""Shusha Museum of History""@en"
+res:organization/shusha-museum,crm:P109i_is_current_or_former_curator_of,res:object/shusha-carpets
+res:organization/shusha-museum,foaf:name,"""Shusha Museum of History"""
+res:organization/shusha-museum,owl:sameAs,wd:Q12130612
+res:place/baku,rdf:type,crm:E53_Place
+res:place/baku,rdf:type,edm:Place
+res:place/baku,rdf:type,schema:City
+res:place/baku,rdfs:label,"""Baku""@en"
+res:place/baku,geo:lat,"""40.3667""^^xsd:decimal"
+res:place/baku,geo:long,"""49.8352""^^xsd:decimal"
+res:place/baku,owl:sameAs,http://id.loc.gov/authorities/names/n79110308
+res:place/baku,owl:sameAs,https://d-nb.info/gnd/4080246-2
+res:place/baku,owl:sameAs,https://sws.geonames.org/587081/
+res:place/baku,owl:sameAs,wd:Q9248
+res:place/baku,skos:prefLabel,"""Baku""@en"
+res:place/juma-mosque,rdf:type,crm:E53_Place
+res:place/juma-mosque,rdf:type,edm:Place
+res:place/juma-mosque,rdf:type,schema:LandmarksOrHistoricalBuildings
+res:place/juma-mosque,rdfs:label,"""Juma Mosque""@en"
+res:place/juma-mosque,owl:sameAs,wd:Q4160569
+res:place/juma-mosque,schema:containedInPlace,res:place/baku
+res:place/juma-mosque,skos:prefLabel,"""Juma Mosque""@en"
+res:place/museum-center,rdf:type,crm:E53_Place
+res:place/museum-center,rdf:type,edm:Place
+res:place/museum-center,rdf:type,schema:LandmarksOrHistoricalBuildings
+res:place/museum-center,rdfs:label,"""Baku Museum Center""@en"
+res:place/museum-center,owl:sameAs,wd:Q14942756
+res:place/museum-center,schema:containedInPlace,res:place/baku
+res:place/museum-center,skos:altLabel,"""Lenin Museum""@en"
+res:place/museum-center,skos:prefLabel,"""Baku Museum Center""@en"
+res:place/new-building,rdf:type,crm:E53_Place
+res:place/new-building,rdf:type,edm:Place
+res:place/new-building,rdf:type,schema:LandmarksOrHistoricalBuildings
+res:place/new-building,rdfs:label,"""New building of the Azerbaijan National Carpet Museum""@en"
+res:place/new-building,dcterms:creator,res:person/janz
+res:place/new-building,geo:lat,"""40.359722""^^xsd:decimal"
+res:place/new-building,geo:long,"""49.835556""^^xsd:decimal"
+res:place/new-building,schema:address,"""Mikayil Huseynov Street 28Baku"""
+res:place/new-building,schema:containedInPlace,res:place/baku
+res:place/new-building,skos:prefLabel,"""New building of the Azerbaijan National Carpet Museum""@en"
+res:place/shusha,rdf:type,crm:E53_Place
+res:place/shusha,rdf:type,edm:Place
+res:place/shusha,rdf:type,schema:City
+res:place/shusha,rdfs:label,"""Shusha""@en"
+res:place/shusha,owl:sameAs,http://id.loc.gov/authorities/names/n87876123
+res:place/shusha,owl:sameAs,https://sws.geonames.org/147105/
+res:place/shusha,owl:sameAs,wd:Q158903
+res:place/shusha,skos:prefLabel,"""Shusha""@en"
+res:object/ancm-collection,rdf:type,crm:E78_Curated_Holding
+res:object/ancm-collection,rdfs:label,"""Collection of the Azerbaijan National Carpet Museum""@en"
+res:object/ancm-collection,dcterms:description,"""More than 10,000 exhibits in seven collections: pile and flat-woven carpets, carpet products, artistic metalwork, textiles, costumes, embroidery, ceramics, glass, wood, paper and jewellery, from the Bronze Age to the 20th century.""@en"
+res:object/ancm-collection,dcterms:title,"""Collection of the Azerbaijan National Carpet Museum""@en"
+res:object/ancm-collection,wdt:P138,res:person/karimov
+res:object/shusha-carpets,rdf:type,crm:E78_Curated_Holding
+res:object/shusha-carpets,rdfs:label,"""Carpets of the Shusha Museum of History""@en"
+res:object/shusha-carpets,crm:P50_has_current_keeper,res:organization/ancm
+res:object/shusha-carpets,dcterms:description,"""About 600 carpets moved out of the Shusha Museum of History in 1992.""@en"
+res:object/shusha-carpets,dcterms:title,"""Carpets of the Shusha Museum of History""@en"
+res:object/ajdahali,rdf:type,crm:E22_Human-Made_Object
+res:object/ajdahali,rdf:type,edm:ProvidedCHO
+res:object/ajdahali,rdfs:label,"""Ajdahali (Dragon) carpet""@en"
+res:object/ajdahali,crm:P46i_forms_part_of,res:object/ancm-collection
+res:object/ajdahali,crm:P50_has_current_keeper,res:organization/ancm
+res:object/ajdahali,dcterms:created,"""late 17th century""@en"
+res:object/ajdahali,dcterms:temporal,res:timespan/ajdahali
+res:object/ajdahali,dcterms:title,"""Ajdahali (Dragon) carpet""@en"
+res:object/ajdahali,dcterms:type,res:concept/azerbaijani-carpet
+res:object/ajdahali,dcterms:type,res:concept/grp-karabakh
+res:object/ajdahali,schema:locationCreated,"[ rdf:type schema:Place ; schema:name ""Karabakh""@en ]"
+res:object/lampa,rdf:type,crm:E22_Human-Made_Object
+res:object/lampa,rdf:type,edm:ProvidedCHO
+res:object/lampa,rdfs:label,"""Lampa carpet""@en"
+res:object/lampa,crm:P46i_forms_part_of,res:object/ancm-collection
+res:object/lampa,crm:P50_has_current_keeper,res:organization/ancm
+res:object/lampa,dcterms:created,"""1930s""@en"
+res:object/lampa,dcterms:temporal,res:timespan/lampa
+res:object/lampa,dcterms:title,"""Lampa carpet""@en"
+res:object/lampa,dcterms:type,res:concept/azerbaijani-carpet
+res:object/lampa,schema:locationCreated,res:place/shusha
+res:event/ev-foundation,rdf:type,crm:E66_Formation
+res:event/ev-foundation,rdf:type,edm:Event
+res:event/ev-foundation,rdfs:label,"""Foundation of the Azerbaijan Carpet Museum""@en"
+res:event/ev-foundation,crm:P7_took_place_at,res:place/juma-mosque
+res:event/ev-foundation,crm:P95_has_formed,res:organization/ancm
+res:event/ev-foundation,dcterms:date,"""1967""^^xsd:gYear"
+res:event/ev-move-1992,rdf:type,crm:E9_Move
+res:event/ev-move-1992,rdf:type,edm:Event
+res:event/ev-move-1992,rdfs:label,"""Relocation of the collection to the Baku Museum Center""@en"
+res:event/ev-move-1992,crm:P25_moved,res:object/ancm-collection
+res:event/ev-move-1992,crm:P26_moved_to,res:place/museum-center
+res:event/ev-move-1992,crm:P27_moved_from,res:place/juma-mosque
+res:event/ev-move-1992,dcterms:date,"""1992""^^xsd:gYear"
+res:event/ev-opening-2014,rdf:type,crm:E9_Move
+res:event/ev-opening-2014,rdf:type,edm:Event
+res:event/ev-opening-2014,rdfs:label,"""Opening of the new building on the Baku seafront""@en"
+res:event/ev-opening-2014,crm:P25_moved,res:object/ancm-collection
+res:event/ev-opening-2014,crm:P26_moved_to,res:place/new-building
+res:event/ev-opening-2014,crm:P27_moved_from,res:place/museum-center
+res:event/ev-opening-2014,dcterms:date,"""2014-08-26""^^xsd:date"
+res:event/ev-shusha-evacuation,rdf:type,crm:E9_Move
+res:event/ev-shusha-evacuation,rdf:type,edm:Event
+res:event/ev-shusha-evacuation,rdfs:label,"""Removal of 600 carpets from the Shusha Museum of History""@en"
+res:event/ev-shusha-evacuation,crm:P14_carried_out_by,res:organization/shusha-museum
+res:event/ev-shusha-evacuation,crm:P25_moved,res:object/shusha-carpets
+res:event/ev-shusha-evacuation,crm:P26_moved_to,res:place/baku
+res:event/ev-shusha-evacuation,crm:P27_moved_from,res:place/shusha
+res:event/ev-shusha-evacuation,dcterms:date,"""1992""^^xsd:gYear"

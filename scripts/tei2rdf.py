@@ -125,9 +125,9 @@ class TeiToRdf:
         self.doc = etree.parse(str(tei_path))
         self.g = Graph()
         for p, ns in [("crm", CRM), ("schema", SCHEMA), ("edm", EDM), ("wd", WD), ("wdt", WDT), ("fabio", FABIO),
-                      ("cito", CITO), ("prism", PRISM), ("wgs", WGS), ("foaf", FOAF), ("dcterms", DCTERMS),
+                      ("cito", CITO), ("prism", PRISM), ("geo", WGS), ("foaf", FOAF), ("dcterms", DCTERMS),
                       ("skos", SKOS), ("owl", OWL), ("res", RES)]:
-            self.g.bind(p, ns)
+            self.g.bind(p, ns, override=True, replace=True)
         self.prefixes = {pd.get("ident"): pd.get("replacementPattern").replace("$1", "")
                          for pd in self.doc.iterfind(".//t:prefixDef", namespaces=NS)}
         self.ids = {el.get(XML_ID): el for el in self.doc.iter() if isinstance(el.tag, str) and el.get(XML_ID)}

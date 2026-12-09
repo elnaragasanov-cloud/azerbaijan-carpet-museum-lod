@@ -1,0 +1,9 @@
+subject,predicate,object
+res:place/shusha,rdf:type,crm:E53_Place
+res:place/shusha,rdf:type,edm:Place
+res:place/shusha,rdf:type,schema:City
+res:place/shusha,rdfs:label,"""Shusha""@en"
+res:place/shusha,owl:sameAs,http://id.loc.gov/authorities/names/n87876123
+res:place/shusha,owl:sameAs,https://sws.geonames.org/147105/
+res:place/shusha,owl:sameAs,wd:Q158903
+res:place/shusha,skos:prefLabel,"""Shusha""@en"

@@ -1,0 +1,6 @@
+subject,predicate,object
+res:object/ancm-collection,rdf:type,crm:E78_Curated_Holding
+res:object/ancm-collection,rdfs:label,"""Collection of the Azerbaijan National Carpet Museum""@en"
+res:object/ancm-collection,dcterms:description,"""More than 10,000 exhibits in seven collections: pile and flat-woven carpets, carpet products, artistic metalwork, textiles, costumes, embroidery, ceramics, glass, wood, paper and jewellery, from the Bronze Age to the 20th century.""@en"
+res:object/ancm-collection,dcterms:title,"""Collection of the Azerbaijan National Carpet Museum""@en"
+res:object/ancm-collection,wdt:P138,res:person/karimov

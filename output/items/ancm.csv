@@ -1,0 +1,18 @@
+subject,predicate,object
+res:organization/ancm,rdf:type,crm:E74_Group
+res:organization/ancm,rdf:type,edm:Agent
+res:organization/ancm,rdf:type,foaf:Organization
+res:organization/ancm,rdf:type,schema:Museum
+res:organization/ancm,rdfs:label,"""Azerbaijan National Carpet Museum""@en"
+res:organization/ancm,crm:P109i_is_current_or_former_curator_of,res:object/ancm-collection
+res:organization/ancm,dcterms:description,"""Museum in Baku displaying Azerbaijani carpets and rugs; the first carpet museum in the world.""@en"
+res:organization/ancm,dcterms:subject,res:concept/azerbaijani-carpet
+res:organization/ancm,dcterms:subject,res:concept/carpet-weaving
+res:organization/ancm,foaf:name,"""Azerbaijan National Carpet Museum"""
+res:organization/ancm,owl:sameAs,http://id.loc.gov/authorities/names/no2013050084
+res:organization/ancm,owl:sameAs,http://viaf.org/viaf/299708668
+res:organization/ancm,owl:sameAs,wd:Q1136822
+res:organization/ancm,schema:location,res:place/new-building
+res:organization/ancm,schema:url,"""https://azcarpetmuseum.az/""^^xsd:anyURI"
+res:organization/ancm,skos:altLabel,"""Azerbaijan Carpet Museum""@en"
+res:organization/ancm,skos:altLabel,"""Azərbaycan Milli Xalça Muzeyi""@az"

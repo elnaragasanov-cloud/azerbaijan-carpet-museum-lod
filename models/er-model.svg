@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1540 990" width="1540" height="990" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1540" height="990" fill="#fbf6ec"/>
+<text x="24" y="40" font-size="20" font-weight="700" fill="#6e1a2c">E/R model – Azerbaijan National Carpet Museum</text>
+<text x="24" y="62" font-size="12.5" fill="#6e5a55">Chen notation: rectangles are entities, diamonds relationships; 1 / N / M are the cardinalities; PK = primary key</text>
+<path d="M640 150 L340 150" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M860 150 L1160 150" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M750 420 L750 210" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M230 230 L230 420" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M640 490 L340 490" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M1270 230 L1270 420" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M860 490 L1160 490" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M1180 230 L840 420" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M1380 160 L1460 160 L1460 960 L230 960 L230 560" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M750 760 L750 560" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M860 800 L930 800 L930 190 L860 190" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M640 830 L330 560" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<path d="M1160 820 L840 560" fill="none" stroke="#2b1a1d" stroke-width="1.5"/>
+<rect x="120.0" y="90" width="220" height="142" rx="6" fill="#fff" stroke="#6e1a2c" stroke-width="1.8"/>
+<path d="M120.0 96 a6 6 0 0 1 6 -6 h208 a6 6 0 0 1 6 6 v28 h-220 z" fill="#6e1a2c"/>
+<text x="230" y="112" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing=".05em">PERSON</text>
+<text x="134.0" y="144" font-size="12.5" font-weight="700" text-decoration="underline" fill="#2b1a1d">id</text>
+<text x="328.0" y="144" text-anchor="end" font-size="10.5" fill="#6e5a55" font-family="Consolas, Menlo, monospace">PK</text>
+<text x="134.0" y="164" font-size="12.5" fill="#2b1a1d">name</text>
+<text x="134.0" y="184" font-size="12.5" fill="#2b1a1d">birth date</text>
+<text x="134.0" y="204" font-size="12.5" fill="#2b1a1d">death date</text>
+<text x="134.0" y="224" font-size="12.5" fill="#2b1a1d">occupation</text>
+<rect x="640.0" y="90" width="220" height="122" rx="6" fill="#fff" stroke="#6e1a2c" stroke-width="1.8"/>
+<path d="M640.0 96 a6 6 0 0 1 6 -6 h208 a6 6 0 0 1 6 6 v28 h-220 z" fill="#6e1a2c"/>
+<text x="750" y="112" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing=".05em">COLLECTION</text>
+<text x="654.0" y="144" font-size="12.5" font-weight="700" text-decoration="underline" fill="#2b1a1d">id</text>
+<text x="848.0" y="144" text-anchor="end" font-size="10.5" fill="#6e5a55" font-family="Consolas, Menlo, monospace">PK</text>
+<text x="654.0" y="164" font-size="12.5" fill="#2b1a1d">name</text>
+<text x="654.0" y="184" font-size="12.5" fill="#2b1a1d">description</text>
+<text x="654.0" y="204" font-size="12.5" fill="#2b1a1d">size</text>
+<rect x="1160.0" y="90" width="220" height="142" rx="6" fill="#fff" stroke="#6e1a2c" stroke-width="1.8"/>
+<path d="M1160.0 96 a6 6 0 0 1 6 -6 h208 a6 6 0 0 1 6 6 v28 h-220 z" fill="#6e1a2c"/>
+<text x="1270" y="112" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing=".05em">OBJECT</text>
+<text x="1174.0" y="144" font-size="12.5" font-weight="700" text-decoration="underline" fill="#2b1a1d">id</text>
+<text x="1368.0" y="144" text-anchor="end" font-size="10.5" fill="#6e5a55" font-family="Consolas, Menlo, monospace">PK</text>
+<text x="1174.0" y="164" font-size="12.5" fill="#2b1a1d">title</text>
+<text x="1174.0" y="184" font-size="12.5" fill="#2b1a1d">date of creation</text>
+<text x="1174.0" y="204" font-size="12.5" fill="#2b1a1d">type</text>
+<text x="1174.0" y="224" font-size="12.5" fill="#2b1a1d">description</text>
+<rect x="120.0" y="420" width="220" height="142" rx="6" fill="#fff" stroke="#6e1a2c" stroke-width="1.8"/>
+<path d="M120.0 426 a6 6 0 0 1 6 -6 h208 a6 6 0 0 1 6 6 v28 h-220 z" fill="#6e1a2c"/>
+<text x="230" y="442" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing=".05em">PLACE</text>
+<text x="134.0" y="474" font-size="12.5" font-weight="700" text-decoration="underline" fill="#2b1a1d">id</text>
+<text x="328.0" y="474" text-anchor="end" font-size="10.5" fill="#6e5a55" font-family="Consolas, Menlo, monospace">PK</text>
+<text x="134.0" y="494" font-size="12.5" fill="#2b1a1d">name</text>
+<text x="134.0" y="514" font-size="12.5" fill="#2b1a1d">type</text>
+<text x="134.0" y="534" font-size="12.5" fill="#2b1a1d">address</text>
+<text x="134.0" y="554" font-size="12.5" fill="#2b1a1d">coordinates</text>
+<rect x="640.0" y="420" width="220" height="142" rx="6" fill="#fff" stroke="#6e1a2c" stroke-width="1.8"/>
+<path d="M640.0 426 a6 6 0 0 1 6 -6 h208 a6 6 0 0 1 6 6 v28 h-220 z" fill="#6e1a2c"/>
+<text x="750" y="442" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing=".05em">MUSEUM</text>
+<text x="654.0" y="474" font-size="12.5" font-weight="700" text-decoration="underline" fill="#2b1a1d">id</text>
+<text x="848.0" y="474" text-anchor="end" font-size="10.5" fill="#6e5a55" font-family="Consolas, Menlo, monospace">PK</text>
+<text x="654.0" y="494" font-size="12.5" fill="#2b1a1d">name</text>
+<text x="654.0" y="514" font-size="12.5" fill="#2b1a1d">other names</text>
+<text x="654.0" y="534" font-size="12.5" fill="#2b1a1d">foundation date</text>
+<text x="654.0" y="554" font-size="12.5" fill="#2b1a1d">website</text>
+<rect x="1160.0" y="420" width="220" height="122" rx="6" fill="#fff" stroke="#6e1a2c" stroke-width="1.8"/>
+<path d="M1160.0 426 a6 6 0 0 1 6 -6 h208 a6 6 0 0 1 6 6 v28 h-220 z" fill="#6e1a2c"/>
+<text x="1270" y="442" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing=".05em">CONCEPT</text>
+<text x="1174.0" y="474" font-size="12.5" font-weight="700" text-decoration="underline" fill="#2b1a1d">id</text>
+<text x="1368.0" y="474" text-anchor="end" font-size="10.5" fill="#6e5a55" font-family="Consolas, Menlo, monospace">PK</text>
+<text x="1174.0" y="494" font-size="12.5" fill="#2b1a1d">label</text>
+<text x="1174.0" y="514" font-size="12.5" fill="#2b1a1d">concept scheme</text>
+<text x="1174.0" y="534" font-size="12.5" fill="#2b1a1d">broader concept</text>
+<rect x="640.0" y="760" width="220" height="122" rx="6" fill="#fff" stroke="#6e1a2c" stroke-width="1.8"/>
+<path d="M640.0 766 a6 6 0 0 1 6 -6 h208 a6 6 0 0 1 6 6 v28 h-220 z" fill="#6e1a2c"/>
+<text x="750" y="782" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing=".05em">EVENT</text>
+<text x="654.0" y="814" font-size="12.5" font-weight="700" text-decoration="underline" fill="#2b1a1d">id</text>
+<text x="848.0" y="814" text-anchor="end" font-size="10.5" fill="#6e5a55" font-family="Consolas, Menlo, monospace">PK</text>
+<text x="654.0" y="834" font-size="12.5" fill="#2b1a1d">label</text>
+<text x="654.0" y="854" font-size="12.5" fill="#2b1a1d">type</text>
+<text x="654.0" y="874" font-size="12.5" fill="#2b1a1d">date</text>
+<rect x="1160.0" y="760" width="220" height="142" rx="6" fill="#fff" stroke="#6e1a2c" stroke-width="1.8"/>
+<path d="M1160.0 766 a6 6 0 0 1 6 -6 h208 a6 6 0 0 1 6 6 v28 h-220 z" fill="#6e1a2c"/>
+<text x="1270" y="782" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing=".05em">SOURCE</text>
+<text x="1174.0" y="814" font-size="12.5" font-weight="700" text-decoration="underline" fill="#2b1a1d">id</text>
+<text x="1368.0" y="814" text-anchor="end" font-size="10.5" fill="#6e5a55" font-family="Consolas, Menlo, monospace">PK</text>
+<text x="1174.0" y="834" font-size="12.5" fill="#2b1a1d">title</text>
+<text x="1174.0" y="854" font-size="12.5" fill="#2b1a1d">author</text>
+<text x="1174.0" y="874" font-size="12.5" fill="#2b1a1d">date</text>
+<text x="1174.0" y="894" font-size="12.5" fill="#2b1a1d">URL</text>
+<polygon points="431.04,150 490,128 548.96,150 490,172" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="490" y="154" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">named after</text>
+<polygon points="961.12,150 1010,128 1058.88,150 1010,172" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="1010" y="154" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">includes</text>
+<polygon points="711.2,315 750,293 788.8,315 750,337" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="750" y="319" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">keeps</text>
+<polygon points="184.48,325 230,303 275.52,325 230,347" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="230" y="329" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">born in</text>
+<polygon points="434.4,490 490,468 545.6,490 490,512" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="490" y="494" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">located in</text>
+<polygon points="1221.12,325 1270,303 1318.88,325 1270,347" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="1270" y="329" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">has type</text>
+<polygon points="961.12,490 1010,468 1058.88,490 1010,512" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="1010" y="494" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">is about</text>
+<polygon points="951.04,325 1010,303 1068.96,325 1010,347" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="1010" y="329" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">acquired by</text>
+<line x1="1010" y1="347" x2="1010" y2="365" stroke="#6e1a2c"/>
+<ellipse cx="1010" cy="377" rx="30" ry="12" fill="#fff" stroke="#6e1a2c"/>
+<text x="1010" y="381" text-anchor="middle" font-size="11" fill="#2b1a1d">date</text>
+<polygon points="1414.48,660 1460,638 1505.52,660 1460,682" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="1460" y="664" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">made in</text>
+<polygon points="707.84,660 750,638 792.16,660 750,682" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="750" y="664" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">founds</text>
+<polygon points="891.2,255 930,233 968.8,255 930,277" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="930" y="259" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">moves</text>
+<polygon points="415.96,695 485,673 554.04,695 485,717" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="485" y="699" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">takes place at</text>
+<polygon points="947.76,690 1000,668 1052.24,690 1000,712" fill="#e8d6b8" stroke="#6e1a2c" stroke-width="1.6"/>
+<text x="1000" y="694" text-anchor="middle" font-size="12" font-style="italic" fill="#2b1a1d">describes</text>
+<text x="622" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="358" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">1</text>
+<text x="878" y="166" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">1</text>
+<text x="1142" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="761" y="407" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">1</text>
+<text x="739" y="233" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="219" y="253" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="241" y="407" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">1</text>
+<text x="622" y="484" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="358" y="506" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">1</text>
+<text x="1259" y="253" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="1281" y="407" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">M</text>
+<text x="878" y="506" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="1142" y="484" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">M</text>
+<text x="1159" y="234" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="861" y="426" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">1</text>
+<text x="1398" y="176" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="219" y="583" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">1</text>
+<text x="761" y="747" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">1</text>
+<text x="739" y="583" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">1</text>
+<text x="878" y="816" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="878" y="206" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">1</text>
+<text x="634" y="815" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="336" y="585" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">M</text>
+<text x="1153" y="805" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">N</text>
+<text x="847" y="585" text-anchor="middle" font-size="14" font-weight="700" fill="#6e1a2c">M</text>
+</svg>

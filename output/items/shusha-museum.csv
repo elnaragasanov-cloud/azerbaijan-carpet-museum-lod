@@ -1,0 +1,9 @@
+subject,predicate,object
+res:organization/shusha-museum,rdf:type,crm:E74_Group
+res:organization/shusha-museum,rdf:type,edm:Agent
+res:organization/shusha-museum,rdf:type,foaf:Organization
+res:organization/shusha-museum,rdf:type,schema:Museum
+res:organization/shusha-museum,rdfs:label,"""Shusha Museum of History""@en"
+res:organization/shusha-museum,crm:P109i_is_current_or_former_curator_of,res:object/shusha-carpets
+res:organization/shusha-museum,foaf:name,"""Shusha Museum of History"""
+res:organization/shusha-museum,owl:sameAs,wd:Q12130612

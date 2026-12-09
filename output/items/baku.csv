@@ -1,0 +1,12 @@
+subject,predicate,object
+res:place/baku,rdf:type,crm:E53_Place
+res:place/baku,rdf:type,edm:Place
+res:place/baku,rdf:type,schema:City
+res:place/baku,rdfs:label,"""Baku""@en"
+res:place/baku,geo:lat,"""40.3667""^^xsd:decimal"
+res:place/baku,geo:long,"""49.8352""^^xsd:decimal"
+res:place/baku,owl:sameAs,http://id.loc.gov/authorities/names/n79110308
+res:place/baku,owl:sameAs,https://d-nb.info/gnd/4080246-2
+res:place/baku,owl:sameAs,https://sws.geonames.org/587081/
+res:place/baku,owl:sameAs,wd:Q9248
+res:place/baku,skos:prefLabel,"""Baku""@en"

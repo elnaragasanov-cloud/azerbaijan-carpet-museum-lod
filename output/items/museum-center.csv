@@ -1,0 +1,9 @@
+subject,predicate,object
+res:place/museum-center,rdf:type,crm:E53_Place
+res:place/museum-center,rdf:type,edm:Place
+res:place/museum-center,rdf:type,schema:LandmarksOrHistoricalBuildings
+res:place/museum-center,rdfs:label,"""Baku Museum Center""@en"
+res:place/museum-center,owl:sameAs,wd:Q14942756
+res:place/museum-center,schema:containedInPlace,res:place/baku
+res:place/museum-center,skos:altLabel,"""Lenin Museum""@en"
+res:place/museum-center,skos:prefLabel,"""Baku Museum Center""@en"

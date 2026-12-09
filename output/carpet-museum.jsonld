@@ -1,76 +1,52 @@
 [
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali",
-    "@type": [
-      "http://www.europeana.eu/schemas/edm/TimeSpan"
-    ],
-    "http://www.europeana.eu/schemas/edm/begin": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
-        "@value": "1675"
-      }
-    ],
-    "http://www.europeana.eu/schemas/edm/end": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
-        "@value": "1699"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "late 17th century"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-asianartnewspaper-com",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews-az",
     "@type": [
       "http://purl.org/spar/fabio/WebSite"
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@value": "www.asianartnewspaper.com"
+        "@value": "Azernews.Az"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b15",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b45",
     "@type": [
-      "http://purl.org/spar/fabio/WebPage"
+      "http://purl.org/spar/fabio/NewspaperArticle"
     ],
     "http://purl.org/dc/terms/creator": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ivan-soenderholm"
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
       }
     ],
     "http://purl.org/dc/terms/issued": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2024-03-13"
+        "@value": "2019-06-03"
       }
     ],
     "http://purl.org/dc/terms/title": [
       {
         "@language": "en",
-        "@value": "The Carpet Collection at Azerbaijan National Carpet Museum"
+        "@value": "Carpet Museum receives TripAdvisor Certificate of Excellence"
       }
     ],
     "http://purl.org/vocab/frbr/core#partOf": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-jozan-net"
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "The Carpet Collection at Azerbaijan National Carpet Museum"
+        "@value": "Carpet Museum receives TripAdvisor Certificate of Excellence"
       }
     ],
     "https://schema.org/url": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.jozan.net/the-carpet-collection-at-azerbaijan-national-carpet-museum/"
+        "@value": "https://www.azernews.az/culture/151639.html"
       }
     ]
   },
@@ -115,342 +91,7 @@
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b24",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2020-01-07"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Country's most visited museum named"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Country's most visited museum named"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/160386.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b53",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Kilim \"Qaraqoyunlu\""
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Kilim \"Qaraqoyunlu\""
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azcarpetmuseum.az/az/single/1029"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-accesstravel-com",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "www.accesstravel.com"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews-az",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Azernews.Az"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b05",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Baku's National Carpet Museum"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Baku's National Carpet Museum"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "http://www.touristlink.com/activities/catalog/1806/index1.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Organization",
-      "http://www.europeana.eu/schemas/edm/Agent",
-      "http://www.cidoc-crm.org/cidoc-crm/E74_Group",
-      "https://schema.org/Museum"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Museum in Baku displaying Azerbaijani carpets and rugs; the first carpet museum in the world."
-      }
-    ],
-    "http://purl.org/dc/terms/subject": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet"
-      },
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P109i_is_current_or_former_curator_of": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum"
-      }
-    ],
-    "http://www.w3.org/2002/07/owl#sameAs": [
-      {
-        "@id": "http://www.wikidata.org/entity/Q1136822"
-      },
-      {
-        "@id": "http://viaf.org/viaf/299708668"
-      },
-      {
-        "@id": "http://id.loc.gov/authorities/names/no2013050084"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#altLabel": [
-      {
-        "@language": "az",
-        "@value": "Azərbaycan Milli Xalça Muzeyi"
-      },
-      {
-        "@language": "en",
-        "@value": "Azerbaijan Carpet Museum"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Azerbaijan National Carpet Museum"
-      }
-    ],
-    "https://schema.org/location": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azcarpetmuseum.az/"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b09",
-    "@type": [
-      "http://purl.org/spar/fabio/Book"
-    ],
-    "http://prismstandard.org/namespaces/basic/2.0/isbn": [
-      {
-        "@value": "978-9952-8349-3-2"
-      }
-    ],
-    "http://prismstandard.org/namespaces/basic/2.0/pageRange": [
-      {
-        "@value": "20, 23"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
-        "@value": "2022"
-      }
-    ],
-    "http://purl.org/dc/terms/publisher": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
-      }
-    ],
-    "http://purl.org/dc/terms/subject": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b20",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Carpet Baghchada Guller"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Carpet Baghchada Guller"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azcarpetmuseum.az/en/single/993"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "www.azcarpetmuseum"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-lampa",
-    "@type": [
-      "http://www.cidoc-crm.org/cidoc-crm/E8_Acquisition",
-      "http://www.europeana.eu/schemas/edm/Event"
-    ],
-    "http://purl.org/dc/terms/date": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#gYearMonth",
-        "@value": "2022-07"
-      }
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "Presented as the newest exhibit in July 2022."
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P22_transferred_title_to": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P24_transferred_title_of": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Acquisition of the Lampa carpet"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b28",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2024-08-17"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "A 199-Year-Old Karabakh Carpet was Donated to the Azerbaijan National Carpet Museum"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-innews-media"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "A 199-Year-Old Karabakh Carpet was Donated to the Azerbaijan National Carpet Museum"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://innews.media/en/news/id-34811"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-move-1992",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-shusha-evacuation",
     "@type": [
       "http://www.europeana.eu/schemas/edm/Event",
       "http://www.cidoc-crm.org/cidoc-crm/E9_Move"
@@ -461,518 +102,58 @@
         "@value": "1992"
       }
     ],
+    "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/shusha-museum"
+      }
+    ],
     "http://www.cidoc-crm.org/cidoc-crm/P25_moved": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection"
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets"
       }
     ],
     "http://www.cidoc-crm.org/cidoc-crm/P26_moved_to": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/museum-center"
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku"
       }
     ],
     "http://www.cidoc-crm.org/cidoc-crm/P27_moved_from": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/juma-mosque"
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Relocation of the collection to the Baku Museum Center"
+        "@value": "Removal of 600 carpets from the Shusha Museum of History"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b04",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "The Museum Center ::: General information :::"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumcenter"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "The Museum Center ::: General information :::"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "http://www.museumcenter.az/index/lang,en/"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b42",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2024-09-03"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-xebertime"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://xebertime.az/medeniyyet/5066-milli-xalcha-muzeyi-yeni-binanin-10-illik-yubileyini-qeyd-edib-fotolar.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b29",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2018-12-28"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "2018 was successful for Azerbaijan Carpet Museum"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "2018 was successful for Azerbaijan Carpet Museum"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/143324.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/farida-zeynalova",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/fariza-ahmadova",
     "@type": [
       "http://xmlns.com/foaf/0.1/Person"
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Farida Zeynalova"
+        "@value": "Fariza Ahmadova"
       }
     ],
     "http://xmlns.com/foaf/0.1/name": [
       {
-        "@value": "Farida Zeynalova"
+        "@value": "Fariza Ahmadova"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b26",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azcarpetmuseum.az/en/single/1543"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-jozan-net",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-international",
     "@type": [
       "http://purl.org/spar/fabio/WebSite"
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@value": "www.jozan.net"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b49",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2022-10-13"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Carpet Museum receives Humay National Prize"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Carpet Museum receives Humay National Prize"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/200691.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumcenter",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "www.museumcenter.az"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa",
-    "@type": [
-      "http://www.europeana.eu/schemas/edm/ProvidedCHO",
-      "http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"
-    ],
-    "http://purl.org/dc/terms/created": [
-      {
-        "@language": "en",
-        "@value": "1930s"
-      }
-    ],
-    "http://purl.org/dc/terms/temporal": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Lampa carpet"
-      }
-    ],
-    "http://purl.org/dc/terms/type": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Lampa carpet"
-      }
-    ],
-    "https://schema.org/locationCreated": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b41",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2022-11-20"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "National Carpet Museum enriches its collection"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "National Carpet Museum enriches its collection"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/202393.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b46",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2020-09-18"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Carpet Museum named Tripadvisor Travelers' Choice"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Carpet Museum named Tripadvisor Travelers' Choice"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/169061.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b07",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2013-12-02"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "President Aliyev inspects carpet museum's new building (Update)"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "President Aliyev inspects carpet museum's new building (Update)"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/nation/62142.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Classification of Azerbaijani carpets by regional schools, elaborated by Latif Karimov"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b38",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2017-11-16"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "ru",
-        "@value": "Уникальный \"Шамахы\" и редкие снимки из регионов: Музей ковра отмечает свое 50-летие"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-day"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "ru",
-        "@value": "Уникальный \"Шамахы\" и редкие снимки из регионов: Музей ковра отмечает свое 50-летие"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://news.day.az/culture/951295.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b25",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2021-01-18"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Carpet Museum displays works of eminent artist"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Carpet Museum displays works of eminent artist"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/175146.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection",
-    "@type": [
-      "http://www.cidoc-crm.org/cidoc-crm/E78_Curated_Holding"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "More than 10,000 exhibits in seven collections: pile and flat-woven carpets, carpet products, artistic metalwork, textiles, costumes, embroidery, ceramics, glass, wood, paper and jewellery, from the Bronze Age to the 20th century."
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Collection of the Azerbaijan National Carpet Museum"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Collection of the Azerbaijan National Carpet Museum"
-      }
-    ],
-    "http://www.wikidata.org/prop/direct/P138": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov"
+        "@value": "Azerbaijan International"
       }
     ]
   },
@@ -984,273 +165,6 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@value": "Azerbaijan National Carpet Museum"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b51",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/rachel-doyle"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2014-10-10"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan Now Has a Carpet Museum That Looks Like a Carpet"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-curbed"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan Now Has a Carpet Museum That Looks Like a Carpet"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.curbed.com/2014/10/10/10036992/museum-that-looks-like-rolled-up-carpet-opens-in-azerbaijan"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b35",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/fariza-ahmadova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2024-02-29"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Keeping museums inclusive for people with disabilities"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-un-today"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Keeping museums inclusive for people with disabilities"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://untoday.org/keeping-museums-inclusive-for-people-with-disabilities/"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b11",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-360"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azerbaijan360.az/en/what-to-see/museums/azerbaijan-national-carpet-museum/"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b06",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2012-07-25"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Unique carpet museum to open in Baku by year-end"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Unique carpet museum to open in Baku by year-end"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/42752.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/juma-mosque",
-    "@type": [
-      "http://www.europeana.eu/schemas/edm/Place",
-      "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
-      "https://schema.org/LandmarksOrHistoricalBuildings"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Juma Mosque"
-      }
-    ],
-    "http://www.w3.org/2002/07/owl#sameAs": [
-      {
-        "@id": "http://www.wikidata.org/entity/Q4160569"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Juma Mosque"
-      }
-    ],
-    "https://schema.org/containedInPlace": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building",
-    "@type": [
-      "http://www.europeana.eu/schemas/edm/Place",
-      "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
-      "https://schema.org/LandmarksOrHistoricalBuildings"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "New building of the Azerbaijan National Carpet Museum"
-      }
-    ],
-    "http://www.w3.org/2003/01/geo/wgs84_pos#lat": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
-        "@value": "40.359722"
-      }
-    ],
-    "http://www.w3.org/2003/01/geo/wgs84_pos#long": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
-        "@value": "49.835556"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "New building of the Azerbaijan National Carpet Museum"
-      }
-    ],
-    "https://schema.org/address": [
-      {
-        "@value": "Mikayil Huseynov Street 28Baku"
-      }
-    ],
-    "https://schema.org/containedInPlace": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b16",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2019-03-28"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "AZERBAİJAN CARPET MUSEUM"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-asianartnewspaper-com"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "AZERBAİJAN CARPET MUSEUM"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://asianartnewspaper.com/azerbaijan-carpet-museum/"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-un-today",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "UN Today"
       }
     ]
   },
@@ -1326,612 +240,13 @@
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha",
-    "@type": [
-      "http://www.europeana.eu/schemas/edm/Place",
-      "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
-      "https://schema.org/City"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Shusha"
-      }
-    ],
-    "http://www.w3.org/2002/07/owl#sameAs": [
-      {
-        "@id": "http://www.wikidata.org/entity/Q158903"
-      },
-      {
-        "@id": "https://sws.geonames.org/147105/"
-      },
-      {
-        "@id": "http://id.loc.gov/authorities/names/n87876123"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Shusha"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/rachel-doyle",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Person"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Rachel Doyle"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Rachel Doyle"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b31",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Capture A Trip - Book Tours Packages, Backpacking Adventures, & International Trips"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-capture-a-trip-book-tours-packages-backpacking-adventures-international-trips"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Capture A Trip - Book Tours Packages, Backpacking Adventures, & International Trips"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.captureatrip.com/"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b44",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2018-08-29"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "National Carpet Museum receives Certificate of Excellence"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "National Carpet Museum receives Certificate of Excellence"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/136836.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa",
-    "@type": [
-      "http://www.europeana.eu/schemas/edm/TimeSpan"
-    ],
-    "http://www.europeana.eu/schemas/edm/begin": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
-        "@value": "1930"
-      }
-    ],
-    "http://www.europeana.eu/schemas/edm/end": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
-        "@value": "1939"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "1930s"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
-    ],
-    "http://www.w3.org/2004/02/skos/core#exactMatch": [
-      {
-        "@id": "http://www.wikidata.org/entity/Q4203998"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijani carpet weaving"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ali-mozaffari",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Person"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Ali Mozaffari"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Ali Mozaffari"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumwnf-org",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-curbed",
     "@type": [
       "http://purl.org/spar/fabio/WebSite"
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@value": "www.museumwnf.org"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b32",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2019-11-13"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Art by the touch: new project at Azerbaijan Carpet Museum"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-nargis-magazine"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Art by the touch: new project at Azerbaijan Carpet Museum"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://nargismagazine.az/en/articles/article-32/"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects",
-    "@type": [
-      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Other subjects and concepts"
-      }
-    ],
-    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b01",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "History"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-national-carpet-museum"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "History"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azcarpetmuseum.az/front/en/article/134"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b54",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2022-07-05"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Carpet Museum to present new exhibit"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews-az"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Carpet Museum to present new exhibit"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/196380.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b21",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2021-06-02"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Karabakh carpets highlighted at int'l conference"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Karabakh carpets highlighted at int'l conference"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/179618.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-360",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Azerbaijan 360"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b37",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "ru",
-        "@value": "Сколько людей посетило музеи в прошлом году?"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "ru",
-        "@value": "Сколько людей посетило музеи в прошлом году?"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azertag.az/ru/xeber/skolko_lyudei_posetilo_muzei_v_proshlom_godu-2447291"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-shusha-evacuation",
-    "@type": [
-      "http://www.europeana.eu/schemas/edm/Event",
-      "http://www.cidoc-crm.org/cidoc-crm/E9_Move"
-    ],
-    "http://purl.org/dc/terms/date": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
-        "@value": "1992"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/shusha-museum"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P25_moved": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P26_moved_to": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P27_moved_from": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Removal of 600 carpets from the Shusha Museum of History"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b50",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2024-08-27"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum marks 10th anniversary of its operations in its new building"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum marks 10th anniversary of its operations in its new building"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azertag.az/en/xeber/azerbaijan_national_carpet_museum_marks_10th_anniversary_of_its_operations_in_its_new_building-3152206"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "AzerNews.az"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ivan-soenderholm",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Person"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Ivan Soenderholm"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Ivan Soenderholm"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Person"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Роя Тагиева"
-      },
-      {
-        "@language": "en",
-        "@value": "Наиля Баннаева"
-      },
-      {
-        "@language": "en",
-        "@value": "Тарана Меликова"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Роя Тагиева"
-      },
-      {
-        "@value": "Наиля Баннаева"
-      },
-      {
-        "@value": "Тарана Меликова"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b19",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/sara-israfilbayova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2017-12-29"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "2017 fruitful for Azerbaijan Carpet Museum"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "2017 fruitful for Azerbaijan Carpet Museum"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://web.archive.org/web/20250000000000*/https://www.azernews.az/culture/124822.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b40",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2023-08-04"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "National Carpet Museum enriches its collection with new exhibits"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "National Carpet Museum enriches its collection with new exhibits"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/213135.html"
+        "@value": "Curbed"
       }
     ]
   },
@@ -1967,6 +282,123 @@
       {
         "@language": "en",
         "@value": "Acquisition of the Ajdahali (Dragon) carpet"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b38",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2017-11-16"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ru",
+        "@value": "Уникальный \"Шамахы\" и редкие снимки из регионов: Музей ковра отмечает свое 50-летие"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-day"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "ru",
+        "@value": "Уникальный \"Шамахы\" и редкие снимки из регионов: Музей ковра отмечает свое 50-летие"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://news.day.az/culture/951295.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Person"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Роя Тагиева"
+      },
+      {
+        "@language": "en",
+        "@value": "Наиля Баннаева"
+      },
+      {
+        "@language": "en",
+        "@value": "Тарана Меликова"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Роя Тагиева"
+      },
+      {
+        "@value": "Наиля Баннаева"
+      },
+      {
+        "@value": "Тарана Меликова"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumcenter",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "www.museumcenter.az"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b41",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2022-11-20"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "National Carpet Museum enriches its collection"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "National Carpet Museum enriches its collection"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/culture/202393.html"
       }
     ]
   },
@@ -2011,7 +443,7 @@
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b47",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b21",
     "@type": [
       "http://purl.org/spar/fabio/NewspaperArticle"
     ],
@@ -2023,13 +455,13 @@
     "http://purl.org/dc/terms/issued": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2022-11-15"
+        "@value": "2021-06-02"
       }
     ],
     "http://purl.org/dc/terms/title": [
       {
         "@language": "en",
-        "@value": "Carpet Museum named popular tourist destination"
+        "@value": "Karabakh carpets highlighted at int'l conference"
       }
     ],
     "http://purl.org/vocab/frbr/core#partOf": [
@@ -2040,254 +472,138 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Carpet Museum named popular tourist destination"
+        "@value": "Karabakh carpets highlighted at int'l conference"
       }
     ],
     "https://schema.org/url": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/travel/202237.html"
+        "@value": "https://www.azernews.az/culture/179618.html"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-innews-media",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "www.innews.media"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b17",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2024-03-13"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Two Azerbaijani carpets return home"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-irs-az-com"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Two Azerbaijani carpets return home"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://irs-az.com/new/pdf/201401/1389795076481753905.pdf"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b48",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumwnf-org"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://exhibitions.museumwnf.org/the_table_is_set/en/partner/EXTHE/az/Mus71/en"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-cnn",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "CNN"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-international",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Azerbaijan International"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b36",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2024-04-07"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Wheelchair-Friendly Adventures in Baku!"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-accesstravel-com"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Wheelchair-Friendly Adventures in Baku!"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.accesstravel.com/;/Story/Index/4809"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b27",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b32",
     "@type": [
       "http://purl.org/spar/fabio/NewspaperArticle"
     ],
     "http://purl.org/dc/terms/issued": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2024-08-19"
+        "@value": "2019-11-13"
       }
     ],
     "http://purl.org/dc/terms/title": [
       {
         "@language": "en",
-        "@value": "199-year-old Karabakh carpet donated to Azerbaijan National Carpet Museum"
+        "@value": "Art by the touch: new project at Azerbaijan Carpet Museum"
       }
     ],
     "http://purl.org/vocab/frbr/core#partOf": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag"
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-nargis-magazine"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "199-year-old Karabakh carpet donated to Azerbaijan National Carpet Museum"
+        "@value": "Art by the touch: new project at Azerbaijan Carpet Museum"
       }
     ],
     "https://schema.org/url": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azertag.az/en/xeber/199_year_old_karabakh_carpet_donated_to_azerbaijan_national_carpet_museum-3141874"
+        "@value": "https://nargismagazine.az/en/articles/article-32/"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b09",
     "@type": [
-      "http://www.w3.org/2004/02/skos/core#Concept"
+      "http://purl.org/spar/fabio/Book"
     ],
-    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+    "http://prismstandard.org/namespaces/basic/2.0/isbn": [
       {
-        "@id": "http://www.wikidata.org/entity/Q186413"
-      },
-      {
-        "@id": "http://vocab.getty.edu/aat/300244674"
+        "@value": "978-9952-8349-3-2"
       }
     ],
-    "http://www.w3.org/2004/02/skos/core#inScheme": [
+    "http://prismstandard.org/namespaces/basic/2.0/pageRange": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification"
+        "@value": "20, 23"
       }
     ],
-    "http://www.w3.org/2004/02/skos/core#narrower": [
+    "http://purl.org/dc/terms/issued": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/grp-karabakh"
+        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
+        "@value": "2022"
       }
     ],
-    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+    "http://purl.org/dc/terms/publisher": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
+      }
+    ],
+    "http://purl.org/dc/terms/subject": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
       {
         "@language": "en",
-        "@value": "Azerbaijani carpet"
+        "@value": "Azerbaijan National Carpet Museum"
       }
     ],
-    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+    "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification"
+        "@language": "en",
+        "@value": "Azerbaijan National Carpet Museum"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-report",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b16",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2019-03-28"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "AZERBAİJAN CARPET MUSEUM"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-asianartnewspaper-com"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "AZERBAİJAN CARPET MUSEUM"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://asianartnewspaper.com/azerbaijan-carpet-museum/"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumwnf-org",
     "@type": [
       "http://purl.org/spar/fabio/WebSite"
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@value": "www.report.az"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/fariza-ahmadova",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Person"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Fariza Ahmadova"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Fariza Ahmadova"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-capture-a-trip-book-tours-packages-backpacking-adventures-international-trips",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "Capture A Trip - Book Tours Packages, Backpacking Adventures, & International Trips"
+        "@value": "www.museumwnf.org"
       }
     ]
   },
@@ -2354,163 +670,228 @@
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b23",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm",
     "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
+      "http://xmlns.com/foaf/0.1/Organization",
+      "http://www.europeana.eu/schemas/edm/Agent",
+      "http://www.cidoc-crm.org/cidoc-crm/E74_Group",
+      "https://schema.org/Museum"
     ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2020-03-05"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
+    "http://purl.org/dc/terms/description": [
       {
         "@language": "en",
-        "@value": "Carpet museum in Baku opens its first virtual exhibition"
+        "@value": "Museum in Baku displaying Azerbaijani carpets and rugs; the first carpet museum in the world."
       }
     ],
-    "http://purl.org/vocab/frbr/core#partOf": [
+    "http://purl.org/dc/terms/subject": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-report"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet"
+      },
       {
-        "@language": "en",
-        "@value": "Carpet museum in Baku opens its first virtual exhibition"
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving"
       }
     ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://report.az/en/art/carpet-museum-in-baku-opens-its-first-virtual-exhibition/"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-opening-2014",
-    "@type": [
-      "http://www.europeana.eu/schemas/edm/Event",
-      "http://www.cidoc-crm.org/cidoc-crm/E9_Move"
-    ],
-    "http://purl.org/dc/terms/date": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2014-08-26"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P25_moved": [
+    "http://www.cidoc-crm.org/cidoc-crm/P109i_is_current_or_former_curator_of": [
       {
         "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection"
       }
     ],
-    "http://www.cidoc-crm.org/cidoc-crm/P26_moved_to": [
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan National Carpet Museum"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#sameAs": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q1136822"
+      },
+      {
+        "@id": "http://viaf.org/viaf/299708668"
+      },
+      {
+        "@id": "http://id.loc.gov/authorities/names/no2013050084"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#altLabel": [
+      {
+        "@language": "az",
+        "@value": "Azərbaycan Milli Xalça Muzeyi"
+      },
+      {
+        "@language": "en",
+        "@value": "Azerbaijan Carpet Museum"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Azerbaijan National Carpet Museum"
+      }
+    ],
+    "https://schema.org/location": [
       {
         "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building"
       }
     ],
-    "http://www.cidoc-crm.org/cidoc-crm/P27_moved_from": [
+    "https://schema.org/url": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/museum-center"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Opening of the new building on the Baku seafront"
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://azcarpetmuseum.az/"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-curbed",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-vestnikkavkaza-net",
     "@type": [
       "http://purl.org/spar/fabio/WebSite"
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@value": "Curbed"
+        "@value": "vestnikkavkaza.net"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-xebertime",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "www.xebertime.az"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b02",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b35",
     "@type": [
       "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/fariza-ahmadova"
+      }
     ],
     "http://purl.org/dc/terms/issued": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2010-07-01"
+        "@value": "2024-02-29"
       }
     ],
     "http://purl.org/dc/terms/title": [
       {
         "@language": "en",
-        "@value": "Azerbaijan Carpet Museum"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan Carpet Museum"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "http://www.azcarpetmuseum.az/index_eng.htm"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-nemo-the-network-of-european-museum-organisations",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "NEMO - The Network of European Museum Organisations"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b33",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijani National Carpet Museum"
+        "@value": "Keeping museums inclusive for people with disabilities"
       }
     ],
     "http://purl.org/vocab/frbr/core#partOf": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum"
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-un-today"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Azerbaijani National Carpet Museum"
+        "@value": "Keeping museums inclusive for people with disabilities"
       }
     ],
     "https://schema.org/url": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "http://www.azcarpetmuseum.az/index.php/en/single/1123"
+        "@value": "https://untoday.org/keeping-museums-inclusive-for-people-with-disabilities/"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building",
+    "@type": [
+      "http://www.europeana.eu/schemas/edm/Place",
+      "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
+      "https://schema.org/LandmarksOrHistoricalBuildings"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "New building of the Azerbaijan National Carpet Museum"
+      }
+    ],
+    "http://www.w3.org/2003/01/geo/wgs84_pos#lat": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "40.359722"
+      }
+    ],
+    "http://www.w3.org/2003/01/geo/wgs84_pos#long": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "49.835556"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "New building of the Azerbaijan National Carpet Museum"
+      }
+    ],
+    "https://schema.org/address": [
+      {
+        "@value": "Mikayil Huseynov Street 28Baku"
+      }
+    ],
+    "https://schema.org/containedInPlace": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ali-mozaffari",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Person"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Ali Mozaffari"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Ali Mozaffari"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b49",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2022-10-13"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Carpet Museum receives Humay National Prize"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Carpet Museum receives Humay National Prize"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/culture/200691.html"
       }
     ]
   },
@@ -2546,344 +927,6 @@
       {
         "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
         "@value": "https://museumstudy.ru/wp-content/uploads/2017/11/Tagieva.pdf"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b45",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/creator": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2019-06-03"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Carpet Museum receives TripAdvisor Certificate of Excellence"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Carpet Museum receives TripAdvisor Certificate of Excellence"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.azernews.az/culture/151639.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b08",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2014-04-07"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Carpet museum renamed in Azerbaijan"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-vestnikkavkaza-net"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Carpet museum renamed in Azerbaijan"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://vestnikkavkaza.net/news/society/53644.html"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/sara-israfilbayova",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Person"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Sara Israfilbayova"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Sara Israfilbayova"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b13",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Collection history"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Collection history"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "http://www.azcarpetmuseum.az/en/collection-history"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b43",
-    "@type": [
-      "http://purl.org/spar/fabio/NewspaperArticle"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2025-04-22"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan to welcome chess stars at \"Battle of the Champions\""
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Azerbaijan to welcome chess stars at \"Battle of the Champions\""
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azertag.az/en/xeber/azerbaijan_to_welcome_chess_stars_at_battle_of_the_champions-3517247"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Person"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Laman Ismayilova"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Laman Ismayilova"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag",
-    "@type": [
-      "http://purl.org/spar/fabio/WebSite"
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@value": "www.azertag.az"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ajdahali",
-    "@type": [
-      "http://www.europeana.eu/schemas/edm/ProvidedCHO",
-      "http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"
-    ],
-    "http://purl.org/dc/terms/created": [
-      {
-        "@language": "en",
-        "@value": "late 17th century"
-      }
-    ],
-    "http://purl.org/dc/terms/temporal": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Ajdahali (Dragon) carpet"
-      }
-    ],
-    "http://purl.org/dc/terms/type": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/grp-karabakh"
-      },
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Ajdahali (Dragon) carpet"
-      }
-    ],
-    "https://schema.org/locationCreated": [
-      {
-        "@id": "_:N3202c8ed9ff54e06a7f9988dae0a4036"
-      }
-    ]
-  },
-  {
-    "@id": "_:N3202c8ed9ff54e06a7f9988dae0a4036",
-    "@type": [
-      "https://schema.org/Place"
-    ],
-    "https://schema.org/name": [
-      {
-        "@language": "en",
-        "@value": "Karabakh"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/shusha-museum",
-    "@type": [
-      "http://xmlns.com/foaf/0.1/Organization",
-      "http://www.europeana.eu/schemas/edm/Agent",
-      "http://www.cidoc-crm.org/cidoc-crm/E74_Group",
-      "https://schema.org/Museum"
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P109i_is_current_or_former_curator_of": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Shusha Museum of History"
-      }
-    ],
-    "http://www.w3.org/2002/07/owl#sameAs": [
-      {
-        "@id": "http://www.wikidata.org/entity/Q12130612"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Shusha Museum of History"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b30",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2023-09-19"
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Museum Without Borders"
-      }
-    ],
-    "http://purl.org/vocab/frbr/core#partOf": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-nemo-the-network-of-european-museum-organisations"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Museum Without Borders"
-      }
-    ],
-    "https://schema.org/url": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://www.ne-mo.org/news-events/article/museum-without-borders/"
-      }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets",
-    "@type": [
-      "http://www.cidoc-crm.org/cidoc-crm/E78_Curated_Holding"
-    ],
-    "http://purl.org/dc/terms/description": [
-      {
-        "@language": "en",
-        "@value": "About 600 carpets moved out of the Shusha Museum of History in 1992."
-      }
-    ],
-    "http://purl.org/dc/terms/title": [
-      {
-        "@language": "en",
-        "@value": "Carpets of the Shusha Museum of History"
-      }
-    ],
-    "http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
-      }
-    ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
-      {
-        "@language": "en",
-        "@value": "Carpets of the Shusha Museum of History"
       }
     ]
   },
@@ -2924,59 +967,489 @@
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-irs-az-com",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b27",
     "@type": [
-      "http://purl.org/spar/fabio/WebSite"
+      "http://purl.org/spar/fabio/NewspaperArticle"
     ],
-    "http://www.w3.org/2000/01/rdf-schema#label": [
+    "http://purl.org/dc/terms/issued": [
       {
-        "@value": "irs-az.com"
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-08-19"
       }
-    ]
-  },
-  {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b39",
-    "@type": [
-      "http://purl.org/spar/fabio/WebPage"
     ],
     "http://purl.org/dc/terms/title": [
       {
-        "@language": "ru",
-        "@value": "Тур «Знакомство с коллекциями и консервационно-реставрационным отделом Азербайджанского музея ковра»"
+        "@language": "en",
+        "@value": "199-year-old Karabakh carpet donated to Azerbaijan National Carpet Museum"
       }
     ],
     "http://purl.org/vocab/frbr/core#partOf": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum"
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@language": "ru",
-        "@value": "Тур «Знакомство с коллекциями и консервационно-реставрационным отделом Азербайджанского музея ковра»"
+        "@language": "en",
+        "@value": "199-year-old Karabakh carpet donated to Azerbaijan National Carpet Museum"
       }
     ],
     "https://schema.org/url": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "http://www.azcarpetmuseum.az/index.php/ru/single/454"
+        "@value": "https://azertag.az/en/xeber/199_year_old_karabakh_carpet_donated_to_azerbaijan_national_carpet_museum-3141874"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/james-barry",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Other subjects and concepts"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku",
+    "@type": [
+      "http://www.europeana.eu/schemas/edm/Place",
+      "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
+      "https://schema.org/City"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Baku"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#sameAs": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q9248"
+      },
+      {
+        "@id": "https://sws.geonames.org/587081/"
+      },
+      {
+        "@id": "http://id.loc.gov/authorities/names/n79110308"
+      },
+      {
+        "@id": "https://d-nb.info/gnd/4080246-2"
+      }
+    ],
+    "http://www.w3.org/2003/01/geo/wgs84_pos#lat": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "40.3667"
+      }
+    ],
+    "http://www.w3.org/2003/01/geo/wgs84_pos#long": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
+        "@value": "49.8352"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Baku"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-move-1992",
+    "@type": [
+      "http://www.europeana.eu/schemas/edm/Event",
+      "http://www.cidoc-crm.org/cidoc-crm/E9_Move"
+    ],
+    "http://purl.org/dc/terms/date": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
+        "@value": "1992"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P25_moved": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P26_moved_to": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/museum-center"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P27_moved_from": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/juma-mosque"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Relocation of the collection to the Baku Museum Center"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b30",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2023-09-19"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Museum Without Borders"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-nemo-the-network-of-european-museum-organisations"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Museum Without Borders"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.ne-mo.org/news-events/article/museum-without-borders/"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b06",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2012-07-25"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Unique carpet museum to open in Baku by year-end"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Unique carpet museum to open in Baku by year-end"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/culture/42752.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q186413"
+      },
+      {
+        "@id": "http://vocab.getty.edu/aat/300244674"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#narrower": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/grp-karabakh"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijani carpet"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b37",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ru",
+        "@value": "Сколько людей посетило музеи в прошлом году?"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "ru",
+        "@value": "Сколько людей посетило музеи в прошлом году?"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://azertag.az/ru/xeber/skolko_lyudei_posetilo_muzei_v_proshlom_godu-2447291"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b36",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-04-07"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Wheelchair-Friendly Adventures in Baku!"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-accesstravel-com"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Wheelchair-Friendly Adventures in Baku!"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.accesstravel.com/;/Story/Index/4809"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/shusha-museum",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Organization",
+      "http://www.europeana.eu/schemas/edm/Agent",
+      "http://www.cidoc-crm.org/cidoc-crm/E74_Group",
+      "https://schema.org/Museum"
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P109i_is_current_or_former_curator_of": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Shusha Museum of History"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#sameAs": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q12130612"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Shusha Museum of History"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-lampa",
+    "@type": [
+      "http://www.cidoc-crm.org/cidoc-crm/E8_Acquisition",
+      "http://www.europeana.eu/schemas/edm/Event"
+    ],
+    "http://purl.org/dc/terms/date": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#gYearMonth",
+        "@value": "2022-07"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "Presented as the newest exhibit in July 2022."
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P22_transferred_title_to": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P24_transferred_title_of": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Acquisition of the Lampa carpet"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b48",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan National Carpet Museum"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumwnf-org"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan National Carpet Museum"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://exhibitions.museumwnf.org/the_table_is_set/en/partner/EXTHE/az/Mus71/en"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-report",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "www.report.az"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ivan-soenderholm",
     "@type": [
       "http://xmlns.com/foaf/0.1/Person"
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "James Barry"
+        "@value": "Ivan Soenderholm"
       }
     ],
     "http://xmlns.com/foaf/0.1/name": [
       {
-        "@value": "James Barry"
+        "@value": "Ivan Soenderholm"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b43",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2025-04-22"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan to welcome chess stars at \"Battle of the Champions\""
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan to welcome chess stars at \"Battle of the Champions\""
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://azertag.az/en/xeber/azerbaijan_to_welcome_chess_stars_at_battle_of_the_champions-3517247"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b11",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan National Carpet Museum"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-360"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan National Carpet Museum"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://azerbaijan360.az/en/what-to-see/museums/azerbaijan-national-carpet-museum/"
       }
     ]
   },
@@ -2992,14 +1465,14 @@
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b18",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b33",
     "@type": [
       "http://purl.org/spar/fabio/WebPage"
     ],
     "http://purl.org/dc/terms/title": [
       {
         "@language": "en",
-        "@value": "Rare Azerbaijani Embroidery. Heydar Aliyev Foundation's Gift"
+        "@value": "Azerbaijani National Carpet Museum"
       }
     ],
     "http://purl.org/vocab/frbr/core#partOf": [
@@ -3010,13 +1483,337 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Rare Azerbaijani Embroidery. Heydar Aliyev Foundation's Gift"
+        "@value": "Azerbaijani National Carpet Museum"
       }
     ],
     "https://schema.org/url": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azcarpetmuseum.az/en/single/613"
+        "@value": "http://www.azcarpetmuseum.az/index.php/en/single/1123"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b31",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Capture A Trip - Book Tours Packages, Backpacking Adventures, & International Trips"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-capture-a-trip-book-tours-packages-backpacking-adventures-international-trips"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Capture A Trip - Book Tours Packages, Backpacking Adventures, & International Trips"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.captureatrip.com/"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Classification of Azerbaijani carpets by regional schools, elaborated by Latif Karimov"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b04",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "The Museum Center ::: General information :::"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumcenter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "The Museum Center ::: General information :::"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "http://www.museumcenter.az/index/lang,en/"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b07",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2013-12-02"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "President Aliyev inspects carpet museum's new building (Update)"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "President Aliyev inspects carpet museum's new building (Update)"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/nation/62142.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b17",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-03-13"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Two Azerbaijani carpets return home"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-irs-az-com"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Two Azerbaijani carpets return home"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://irs-az.com/new/pdf/201401/1389795076481753905.pdf"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b53",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Kilim \"Qaraqoyunlu\""
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Kilim \"Qaraqoyunlu\""
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://azcarpetmuseum.az/az/single/1029"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-xebertime",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "www.xebertime.az"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b40",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2023-08-04"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "National Carpet Museum enriches its collection with new exhibits"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "National Carpet Museum enriches its collection with new exhibits"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/culture/213135.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa",
+    "@type": [
+      "http://www.europeana.eu/schemas/edm/TimeSpan"
+    ],
+    "http://www.europeana.eu/schemas/edm/begin": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
+        "@value": "1930"
+      }
+    ],
+    "http://www.europeana.eu/schemas/edm/end": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
+        "@value": "1939"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "1930s"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b28",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-08-17"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "A 199-Year-Old Karabakh Carpet was Donated to the Azerbaijan National Carpet Museum"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-innews-media"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "A 199-Year-Old Karabakh Carpet was Donated to the Azerbaijan National Carpet Museum"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://innews.media/en/news/id-34811"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b50",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-08-27"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan National Carpet Museum marks 10th anniversary of its operations in its new building"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan National Carpet Museum marks 10th anniversary of its operations in its new building"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://azertag.az/en/xeber/azerbaijan_national_carpet_museum_marks_10th_anniversary_of_its_operations_in_its_new_building-3152206"
       }
     ]
   },
@@ -3056,82 +1853,82 @@
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b12",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b13",
     "@type": [
-      "http://purl.org/spar/fabio/Book"
-    ],
-    "http://prismstandard.org/namespaces/basic/2.0/isbn": [
-      {
-        "@value": "978-9952-8349-3-2"
-      }
-    ],
-    "http://prismstandard.org/namespaces/basic/2.0/pageRange": [
-      {
-        "@value": "29"
-      }
-    ],
-    "http://purl.org/dc/terms/issued": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
-        "@value": "2017"
-      }
-    ],
-    "http://purl.org/dc/terms/publisher": [
-      {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
-      }
+      "http://purl.org/spar/fabio/WebPage"
     ],
     "http://purl.org/dc/terms/title": [
       {
         "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum"
+        "@value": "Collection history"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Azerbaijan National Carpet Museum"
+        "@value": "Collection history"
       }
     ],
     "https://schema.org/url": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "http://www.azcarpetmuseum.az/az/library/33?page=2"
+        "@value": "http://www.azcarpetmuseum.az/en/collection-history"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving",
     "@type": [
-      "http://xmlns.com/foaf/0.1/Person",
-      "http://www.europeana.eu/schemas/edm/Agent",
-      "http://www.cidoc-crm.org/cidoc-crm/E21_Person"
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#exactMatch": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q4203998"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijani carpet weaving"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b39",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "ru",
+        "@value": "Тур «Знакомство с коллекциями и консервационно-реставрационным отделом Азербайджанского музея ковра»"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum"
+      }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@language": "en",
-        "@value": "Franz Janz"
+        "@language": "ru",
+        "@value": "Тур «Знакомство с коллекциями и консервационно-реставрационным отделом Азербайджанского музея ковра»"
       }
     ],
-    "http://www.w3.org/2002/07/owl#sameAs": [
+    "https://schema.org/url": [
       {
-        "@id": "http://www.wikidata.org/entity/Q117751882"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/gender": [
-      {
-        "@value": "male"
-      }
-    ],
-    "http://xmlns.com/foaf/0.1/name": [
-      {
-        "@value": "Franz Janz"
-      }
-    ],
-    "https://schema.org/jobTitle": [
-      {
-        "@language": "en",
-        "@value": "architect"
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "http://www.azcarpetmuseum.az/index.php/ru/single/454"
       }
     ]
   },
@@ -3163,6 +1960,17 @@
     ]
   },
   {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-360",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Azerbaijan 360"
+      }
+    ]
+  },
+  {
     "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-foundation",
     "@type": [
       "http://www.europeana.eu/schemas/edm/Event",
@@ -3188,6 +1996,46 @@
       {
         "@language": "en",
         "@value": "Foundation of the Azerbaijan Carpet Museum"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "www.azertag.az"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b20",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Carpet Baghchada Guller"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Carpet Baghchada Guller"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://azcarpetmuseum.az/en/single/993"
       }
     ]
   },
@@ -3461,13 +2309,929 @@
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-vestnikkavkaza-net",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/juma-mosque",
+    "@type": [
+      "http://www.europeana.eu/schemas/edm/Place",
+      "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
+      "https://schema.org/LandmarksOrHistoricalBuildings"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Juma Mosque"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#sameAs": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q4160569"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "Juma Mosque"
+      }
+    ],
+    "https://schema.org/containedInPlace": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-accesstravel-com",
     "@type": [
       "http://purl.org/spar/fabio/WebSite"
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
-        "@value": "vestnikkavkaza.net"
+        "@value": "www.accesstravel.com"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "www.azcarpetmuseum"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-un-today",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "UN Today"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-asianartnewspaper-com",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "www.asianartnewspaper.com"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b54",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2022-07-05"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Carpet Museum to present new exhibit"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews-az"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Carpet Museum to present new exhibit"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/culture/196380.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b18",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Rare Azerbaijani Embroidery. Heydar Aliyev Foundation's Gift"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Rare Azerbaijani Embroidery. Heydar Aliyev Foundation's Gift"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://azcarpetmuseum.az/en/single/613"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b08",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2014-04-07"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Carpet museum renamed in Azerbaijan"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-vestnikkavkaza-net"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Carpet museum renamed in Azerbaijan"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://vestnikkavkaza.net/news/society/53644.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets",
+    "@type": [
+      "http://www.cidoc-crm.org/cidoc-crm/E78_Curated_Holding"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "About 600 carpets moved out of the Shusha Museum of History in 1992."
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Carpets of the Shusha Museum of History"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Carpets of the Shusha Museum of History"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b46",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2020-09-18"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Carpet Museum named Tripadvisor Travelers' Choice"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Carpet Museum named Tripadvisor Travelers' Choice"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/culture/169061.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b51",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/rachel-doyle"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2014-10-10"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan Now Has a Carpet Museum That Looks Like a Carpet"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-curbed"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan Now Has a Carpet Museum That Looks Like a Carpet"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.curbed.com/2014/10/10/10036992/museum-that-looks-like-rolled-up-carpet-opens-in-azerbaijan"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Person",
+      "http://www.europeana.eu/schemas/edm/Agent",
+      "http://www.cidoc-crm.org/cidoc-crm/E21_Person"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Franz Janz"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#sameAs": [
+      {
+        "@id": "http://www.wikidata.org/entity/Q117751882"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/gender": [
+      {
+        "@value": "male"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Franz Janz"
+      }
+    ],
+    "https://schema.org/jobTitle": [
+      {
+        "@language": "en",
+        "@value": "architect"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-nemo-the-network-of-european-museum-organisations",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "NEMO - The Network of European Museum Organisations"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Person"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Laman Ismayilova"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Laman Ismayilova"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b05",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Baku's National Carpet Museum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Baku's National Carpet Museum"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "http://www.touristlink.com/activities/catalog/1806/index1.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-capture-a-trip-book-tours-packages-backpacking-adventures-international-trips",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "Capture A Trip - Book Tours Packages, Backpacking Adventures, & International Trips"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa",
+    "@type": [
+      "http://www.europeana.eu/schemas/edm/ProvidedCHO",
+      "http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"
+    ],
+    "http://purl.org/dc/terms/created": [
+      {
+        "@language": "en",
+        "@value": "1930s"
+      }
+    ],
+    "http://purl.org/dc/terms/temporal": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Lampa carpet"
+      }
+    ],
+    "http://purl.org/dc/terms/type": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Lampa carpet"
+      }
+    ],
+    "https://schema.org/locationCreated": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/farida-zeynalova",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Person"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Farida Zeynalova"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Farida Zeynalova"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b01",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "History"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-national-carpet-museum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "History"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://azcarpetmuseum.az/front/en/article/134"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-irs-az-com",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "irs-az.com"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-opening-2014",
+    "@type": [
+      "http://www.europeana.eu/schemas/edm/Event",
+      "http://www.cidoc-crm.org/cidoc-crm/E9_Move"
+    ],
+    "http://purl.org/dc/terms/date": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2014-08-26"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P25_moved": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P26_moved_to": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P27_moved_from": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/museum-center"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Opening of the new building on the Baku seafront"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b12",
+    "@type": [
+      "http://purl.org/spar/fabio/Book"
+    ],
+    "http://prismstandard.org/namespaces/basic/2.0/isbn": [
+      {
+        "@value": "978-9952-8349-3-2"
+      }
+    ],
+    "http://prismstandard.org/namespaces/basic/2.0/pageRange": [
+      {
+        "@value": "29"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
+        "@value": "2017"
+      }
+    ],
+    "http://purl.org/dc/terms/publisher": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan National Carpet Museum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan National Carpet Museum"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "http://www.azcarpetmuseum.az/az/library/33?page=2"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b29",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2018-12-28"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "2018 was successful for Azerbaijan Carpet Museum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "2018 was successful for Azerbaijan Carpet Museum"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/culture/143324.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-jozan-net",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "www.jozan.net"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b23",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2020-03-05"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Carpet museum in Baku opens its first virtual exhibition"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-report"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Carpet museum in Baku opens its first virtual exhibition"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://report.az/en/art/carpet-museum-in-baku-opens-its-first-virtual-exhibition/"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali",
+    "@type": [
+      "http://www.europeana.eu/schemas/edm/TimeSpan"
+    ],
+    "http://www.europeana.eu/schemas/edm/begin": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
+        "@value": "1675"
+      }
+    ],
+    "http://www.europeana.eu/schemas/edm/end": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#gYear",
+        "@value": "1699"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "en",
+        "@value": "late 17th century"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-innews-media",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "www.innews.media"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b52",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Carpets Made to Last - A Walk Through Baku's National Carpet Museum"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-international"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Carpets Made to Last - A Walk Through Baku's National Carpet Museum"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://azer.com/aiweb/categories/magazine/82_folder/82_articles/82_carpet_museum.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b47",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2022-11-15"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Carpet Museum named popular tourist destination"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Carpet Museum named popular tourist destination"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/travel/202237.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ajdahali",
+    "@type": [
+      "http://www.europeana.eu/schemas/edm/ProvidedCHO",
+      "http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object"
+    ],
+    "http://purl.org/dc/terms/created": [
+      {
+        "@language": "en",
+        "@value": "late 17th century"
+      }
+    ],
+    "http://purl.org/dc/terms/temporal": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Ajdahali (Dragon) carpet"
+      }
+    ],
+    "http://purl.org/dc/terms/type": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/grp-karabakh"
+      },
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection"
+      }
+    ],
+    "http://www.cidoc-crm.org/cidoc-crm/P50_has_current_keeper": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Ajdahali (Dragon) carpet"
+      }
+    ],
+    "https://schema.org/locationCreated": [
+      {
+        "@id": "_:N8a8c2fb9fc294a8c92003737983bfc8a"
+      }
+    ]
+  },
+  {
+    "@id": "_:N8a8c2fb9fc294a8c92003737983bfc8a",
+    "@type": [
+      "https://schema.org/Place"
+    ],
+    "https://schema.org/name": [
+      {
+        "@language": "en",
+        "@value": "Karabakh"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b19",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/sara-israfilbayova"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2017-12-29"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "2017 fruitful for Azerbaijan Carpet Museum"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "2017 fruitful for Azerbaijan Carpet Museum"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://web.archive.org/web/20250000000000*/https://www.azernews.az/culture/124822.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b02",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2010-07-01"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan Carpet Museum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Azerbaijan Carpet Museum"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "http://www.azcarpetmuseum.az/index_eng.htm"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/james-barry",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Person"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "James Barry"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "James Barry"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection",
+    "@type": [
+      "http://www.cidoc-crm.org/cidoc-crm/E78_Curated_Holding"
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "en",
+        "@value": "More than 10,000 exhibits in seven collections: pile and flat-woven carpets, carpet products, artistic metalwork, textiles, costumes, embroidery, ceramics, glass, wood, paper and jewellery, from the Bronze Age to the 20th century."
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Collection of the Azerbaijan National Carpet Museum"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Collection of the Azerbaijan National Carpet Museum"
+      }
+    ],
+    "http://www.wikidata.org/prop/direct/P138": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov"
       }
     ]
   },
@@ -3512,7 +3276,24 @@
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/rachel-doyle",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Person"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Rachel Doyle"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Rachel Doyle"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha",
     "@type": [
       "http://www.europeana.eu/schemas/edm/Place",
       "http://www.cidoc-crm.org/cidoc-crm/E53_Place",
@@ -3521,68 +3302,287 @@
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Baku"
+        "@value": "Shusha"
       }
     ],
     "http://www.w3.org/2002/07/owl#sameAs": [
       {
-        "@id": "http://www.wikidata.org/entity/Q9248"
+        "@id": "http://www.wikidata.org/entity/Q158903"
       },
       {
-        "@id": "https://sws.geonames.org/587081/"
+        "@id": "https://sws.geonames.org/147105/"
       },
       {
-        "@id": "http://id.loc.gov/authorities/names/n79110308"
-      },
-      {
-        "@id": "https://d-nb.info/gnd/4080246-2"
-      }
-    ],
-    "http://www.w3.org/2003/01/geo/wgs84_pos#lat": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
-        "@value": "40.3667"
-      }
-    ],
-    "http://www.w3.org/2003/01/geo/wgs84_pos#long": [
-      {
-        "@type": "http://www.w3.org/2001/XMLSchema#decimal",
-        "@value": "49.8352"
+        "@id": "http://id.loc.gov/authorities/names/n87876123"
       }
     ],
     "http://www.w3.org/2004/02/skos/core#prefLabel": [
       {
         "@language": "en",
-        "@value": "Baku"
+        "@value": "Shusha"
       }
     ]
   },
   {
-    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b52",
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b44",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2018-08-29"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "National Carpet Museum receives Certificate of Excellence"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "National Carpet Museum receives Certificate of Excellence"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/culture/136836.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/sara-israfilbayova",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Person"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Sara Israfilbayova"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/name": [
+      {
+        "@value": "Sara Israfilbayova"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b24",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2020-01-07"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Country's most visited museum named"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Country's most visited museum named"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/culture/160386.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "AzerNews.az"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b15",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ivan-soenderholm"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-03-13"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "The Carpet Collection at Azerbaijan National Carpet Museum"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-jozan-net"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "The Carpet Collection at Azerbaijan National Carpet Museum"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.jozan.net/the-carpet-collection-at-azerbaijan-national-carpet-museum/"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b26",
     "@type": [
       "http://purl.org/spar/fabio/WebPage"
     ],
     "http://purl.org/dc/terms/title": [
       {
         "@language": "en",
-        "@value": "Carpets Made to Last - A Walk Through Baku's National Carpet Museum"
+        "@value": "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building"
       }
     ],
     "http://purl.org/vocab/frbr/core#partOf": [
       {
-        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-international"
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum"
       }
     ],
     "http://www.w3.org/2000/01/rdf-schema#label": [
       {
         "@language": "en",
-        "@value": "Carpets Made to Last - A Walk Through Baku's National Carpet Museum"
+        "@value": "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building"
       }
     ],
     "https://schema.org/url": [
       {
         "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
-        "@value": "https://azer.com/aiweb/categories/magazine/82_folder/82_articles/82_carpet_museum.html"
+        "@value": "https://azcarpetmuseum.az/en/single/1543"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b42",
+    "@type": [
+      "http://purl.org/spar/fabio/WebPage"
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2024-09-03"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-xebertime"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://xebertime.az/medeniyyet/5066-milli-xalcha-muzeyi-yeni-binanin-10-illik-yubileyini-qeyd-edib-fotolar.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b25",
+    "@type": [
+      "http://purl.org/spar/fabio/NewspaperArticle"
+    ],
+    "http://purl.org/dc/terms/creator": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova"
+      }
+    ],
+    "http://purl.org/dc/terms/issued": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2021-01-18"
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "en",
+        "@value": "Carpet Museum displays works of eminent artist"
+      }
+    ],
+    "http://purl.org/vocab/frbr/core#partOf": [
+      {
+        "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@language": "en",
+        "@value": "Carpet Museum displays works of eminent artist"
+      }
+    ],
+    "https://schema.org/url": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#anyURI",
+        "@value": "https://www.azernews.az/culture/175146.html"
+      }
+    ]
+  },
+  {
+    "@id": "https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-cnn",
+    "@type": [
+      "http://purl.org/spar/fabio/WebSite"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#label": [
+      {
+        "@value": "CNN"
       }
     ]
   }

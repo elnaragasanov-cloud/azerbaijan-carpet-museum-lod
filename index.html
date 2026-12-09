@@ -3,31 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Azerbaijan National Carpet Museum – a LODLAM project</title>
-  <meta name="description" content="Structured Linked Open Data about the Azerbaijan National Carpet Museum, created from its Wikipedia page: theoretical and conceptual models, TEI encoding, XSLT and RDF transformations.">
+  <title>Azerbaijan National Carpet Museum – Linked Open Data Project</title>
+  <meta name="description" content="Linked Open Data project on the Azerbaijan National Carpet Museum in Baku: models, TEI encoding and RDF dataset created from its Wikipedia page.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top">Azerbaijan National Carpet Museum <span>· LOD project</span></a>
-    <nav>
-      <a href="#domain">Domain</a>
-      <a href="#theoretical">Theoretical model</a>
-      <a href="#conceptual">Conceptual model</a>
-      <a href="#tei">TEI</a>
-      <a href="#html">HTML</a>
-      <a href="#rdf">RDF</a>
-      <a href="#files">Files</a>
+    <a class="brand" href="index.html">Azerbaijan National Carpet Museum <span>· LOD project</span></a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="knowledge-organization.html">Knowledge Organization</a>
+      <a href="knowledge-representation.html">Knowledge Representation</a>
+      <a href="contacts.html">Contacts</a>
     </nav>
   </header>
-
   <section class="cover cover-building" id="cover">
     <div class="cover-text">
-      <p class="kicker">Information Science and Cultural Heritage · a.y. 2025–2026 · University of Bologna</p>
-      <h1>Azerbaijan National Carpet Museum<br>as Linked Open Data</h1>
-      <p class="lede">A LODLAM project that starts from the English Wikipedia page of the
-        <i lang="az">Azərbaycan Milli Xalça Muzeyi</i> in Baku, the first carpet museum in the world, and turns it into
-        structured data: a knowledge model, a TEI edition of the text reconciled with authority files, an HTML view and an RDF dataset.</p>
+      <p class="kicker">Linked Open Data Project — Information Science &amp; Cultural Heritage</p>
+      <h1>Azerbaijan National Carpet Museum</h1>
       <a class="scroll-down" href="#collection-photo" aria-label="Scroll down to the collection">↓</a>
     </div>
     <figure>
@@ -42,368 +35,123 @@
     <div class="cover-text">
       <p>More than <b>10,000 objects</b> and the largest collection of Azerbaijani carpets in the world,
         kept since 2014 in a building shaped like a rolled carpet.</p>
-      <a class="scroll-down" href="#top" aria-label="Scroll down to the project">↓</a>
+      <a class="scroll-down" href="#about" aria-label="Scroll down to the project">↓</a>
     </div>
   </section>
 
-  <main class="wrap" id="top">
-    <section class="hero">
-      <p class="meta">Elnara Gasanova · Course by Prof. Marilena Daquino and Prof. Francesca Tomasi · Source:
-        <a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum">en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum</a> (revision 1378031691)</p>
+  <main class="wrap">
+    <section id="about">
+      <p class="section-kicker">01 — Study of the domain</p>
+      <h2>About the project</h2>
+      <div class="about">
+        <div>
+          <p class="lede">The <strong>Azerbaijan National Carpet Museum</strong> (<i lang="az">Azərbaycan Milli Xalça Muzeyi</i>) is a museum in
+            Baku devoted to Azerbaijani carpets and rugs. It was founded in <strong>1967</strong> in the Juma Mosque of the Old City and is the
+            <strong>first carpet museum in the world</strong>.</p>
+          <p>In 1992 the collection moved to the former Lenin Museum, and since 2014 it has been housed in a new building on the Baku seafront,
+            designed by the Austrian architect Franz Janz to look like a rolled carpet. The collection is named after Latif Karimov, the carpet designer
+            and scholar who classified Azerbaijani carpets into regional groups.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>1967</dt><dd>year of foundation</dd></div>
+          <div><dt>1st</dt><dd>carpet museum in the world</dd></div>
+          <div><dt>10,000+</dt><dd>objects in the collection</dd></div>
+          <div><dt>2014</dt><dd>opening of the “rolled carpet” building</dd></div>
+        </dl>
+      </div>
+
+      <h3 id="description">Project description</h3>
+      <p>This project explores the semantic representation of the Azerbaijan National Carpet Museum and of its collection through Semantic Web
+        technologies and Digital Humanities methodologies. Starting from the English
+        <a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum">Wikipedia page</a> of the museum, it models the people, organisations, places,
+        cultural objects, events and concepts that tell the story of the museum, in order to formalise their historical and cultural relations.</p>
+      <p>The workflow follows the steps of a Linked Open Data project: the study of the domain and the selection of the entities; a theoretical model
+        in natural language; an E/R model and a conceptual model that reuses existing ontologies (CIDOC-CRM, the Europeana Data Model, schema.org,
+        FOAF, Dublin Core, SKOS and the SPAR ontologies); the analysis and alignment of the metadata standards; the production of the URIs and the
+        description of each item. The text of the Wikipedia page is encoded in XML/TEI, with the entities annotated and reconciled with authority files
+        (Wikidata, VIAF, Library of Congress, GND, GeoNames and Getty AAT), and is then transformed into an HTML page with XSLT and into RDF with Python.</p>
+      <p>The result is a small, machine-readable knowledge graph about the museum: its foundation and relocations, its collection and two of its carpets,
+        the carpets saved from the Shusha Museum of History in 1992, and Karimov's classification of Azerbaijani carpets.</p>
       <div class="actions">
-        <a class="btn" href="output/carpet-museum.html">Read the annotated text</a>
-        <a class="btn ghost" href="output/carpet-museum.ttl">Download RDF (Turtle)</a>
-        <a class="btn ghost" href="tei/carpet-museum.xml">TEI document</a>
+        <a class="btn" href="knowledge-organization.html">Knowledge Organization</a>
+        <a class="btn" href="knowledge-representation.html">Knowledge Representation</a>
+        <a class="btn ghost" href="output/carpet-museum.html">Annotated text</a>
+        <a class="btn ghost" href="output/carpet-museum.ttl">RDF dataset (Turtle)</a>
         <a class="btn ghost" href="https://github.com/elnaragasanov-cloud/azerbaijan-carpet-museum-lod">GitHub repository</a>
       </div>
-      <div class="stats">
-        <div class="stat"><b>20</b><span>core entities</span></div>
-        <div class="stat"><b>11</b><span>reconciled with authority files</span></div>
-        <div class="stat"><b>44</b><span>annotations in the text</span></div>
-        <div class="stat"><b>30</b><span>TEI relations</span></div>
-        <div class="stat"><b>698</b><span>RDF triples</span></div>
-        <div class="stat"><b>55</b><span>cited sources</span></div>
-      </div>
-      <ol class="toc">
-        <li><a href="#domain">Study of the domain: idea and entities</a></li>
-        <li><a href="#theoretical">Theoretical model</a></li>
-        <li><a href="#conceptual">Conceptual model and ontologies</a></li>
-        <li><a href="#tei">XML/TEI encoding</a></li>
-        <li><a href="#html">TEI → HTML (XSLT)</a></li>
-        <li><a href="#rdf">TEI → RDF (Python) and SPARQL</a></li>
-        <li><a href="#files">Files and reproducibility</a></li>
-      </ol>
     </section>
 
-    <!-- =============================================================== -->
-    <section id="domain">
-      <h2>1. Study of the domain</h2>
-      <div class="grid-2">
-        <div>
-          <h3>Idea</h3>
-          <p>The project focuses on a <strong>significant place</strong> of Azerbaijani cultural heritage: the
-            <a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum">Azerbaijan National Carpet Museum</a>.
-            Founded in 1967 in the Juma Mosque of Baku's Old City, moved in 1992 to the former Lenin Museum and since 2014 housed in a building shaped like a rolled carpet,
-            it keeps more than 10,000 objects and the largest collection of Azerbaijani carpets in the world.</p>
-          <p>The page is a good LODLAM case study because it connects all the main kinds of cultural-heritage entities:
-            <strong>people</strong> (the carpet designer Latif Karimov, the architect Franz Janz),
-            <strong>places</strong> (Baku, Shusha and the three seats of the museum), <strong>organisations</strong> (the museum and the Shusha Museum of History),
-            <strong>cultural objects</strong> (the collection and named carpets with their history), <strong>events</strong> (foundation and relocations),
-            <strong>concepts</strong> (Karimov's classification of carpets in regional groups) and <strong>bibliographic sources</strong>, including a
-            peer-reviewed article that is quoted at length.</p>
-        </div>
-        <div class="panel">
-          <h3 style="margin-top:0">Why it is interesting</h3>
-          <ul>
-            <li>It is a museum <em>about</em> intangible heritage: the art of carpet weaving, inscribed by UNESCO in 2010.</li>
-            <li>The history of the museum (foundation, relocations) and of its objects (acquisitions) can be modelled with CIDOC-CRM events.</li>
-            <li>The museum's way of classifying carpets is itself a knowledge-organisation system (a SKOS concept scheme).</li>
-            <li>The page also reports a critical, scholarly reading of the museum (Mozaffari &amp; Barry 2022): the encoding keeps this perspective as quotations attributed to their source.</li>
-          </ul>
-        </div>
+    <section id="selected-entities">
+      <p class="section-kicker">02 — Knowledge organization</p>
+      <h2>Selected entities</h2>
+      <p>The following <strong>20 entities</strong> have been identified as the core nodes of the knowledge graph of this project.</p>
+      <div class="entity-grid">
+        <article class="ecard org"><span class="type">Organisation</span><h3>Azerbaijan National Carpet Museum</h3>
+          <p>Museum in Baku founded in 1967: the first carpet museum in the world, with the largest collection of Azerbaijani carpets.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum">Wikipedia ↗</a><a href="knowledge-representation.html#item-ancm">Data</a></div></article>
+        <article class="ecard person"><span class="type">Person</span><h3>Latif Karimov</h3>
+          <p>Azerbaijani carpet designer and art historian (1906–1991). The collection is named after him; he classified Azerbaijani carpets into regional groups.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Latif_Karimov">Wikipedia ↗</a><a href="knowledge-representation.html#item-karimov">Data</a></div></article>
+        <article class="ecard person"><span class="type">Person</span><h3>Franz Janz</h3>
+          <p>Austrian architect who designed the new building of the museum, shaped like a rolled carpet and opened in 2014.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum#Building">Wikipedia ↗</a><a href="knowledge-representation.html#item-janz">Data</a></div></article>
+        <article class="ecard org"><span class="type">Organisation</span><h3>Shusha Museum of History</h3>
+          <p>Museum in Shusha. About 600 of its carpets were moved to Baku in 1992 and are now kept by the carpet museum.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Shusha_Museum_of_History">Wikipedia ↗</a><a href="knowledge-representation.html#item-shusha-museum">Data</a></div></article>
+        <article class="ecard place"><span class="type">Place</span><h3>Baku</h3>
+          <p>Capital of Azerbaijan and city of the museum.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Baku">Wikipedia ↗</a><a href="knowledge-representation.html#item-baku">Data</a></div></article>
+        <article class="ecard place"><span class="type">Place</span><h3>Juma Mosque</h3>
+          <p>Mosque in the Old City of Baku: the first seat of the museum, from 1967 to 1992.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Juma_Mosque,_Baku">Wikipedia ↗</a><a href="knowledge-representation.html#item-juma-mosque">Data</a></div></article>
+        <article class="ecard place"><span class="type">Place</span><h3>Baku Museum Center</h3>
+          <p>The former Lenin Museum: the second seat of the museum, from 1992 to 2014.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Museum_Center_(Baku)">Wikipedia ↗</a><a href="knowledge-representation.html#item-museum-center">Data</a></div></article>
+        <article class="ecard place"><span class="type">Place</span><h3>New building of the museum</h3>
+          <p>Building on the Baku seafront shaped like a rolled carpet: the seat of the museum since 2014.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum#Building">Wikipedia ↗</a><a href="knowledge-representation.html#item-new-building">Data</a></div></article>
+        <article class="ecard place"><span class="type">Place</span><h3>Shusha</h3>
+          <p>City in Karabakh: birthplace of Latif Karimov and place where the Lampa carpet was woven.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Shusha">Wikipedia ↗</a><a href="knowledge-representation.html#item-shusha">Data</a></div></article>
+        <article class="ecard object"><span class="type">Collection</span><h3>Collection of the museum</h3>
+          <p>More than 10,000 objects: carpets, ceramics, metalwork, jewellery and embroidery, from the Bronze Age to the 20th century.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum#Collection">Wikipedia ↗</a><a href="knowledge-representation.html#item-ancm-collection">Data</a></div></article>
+        <article class="ecard object"><span class="type">Collection</span><h3>Carpets of the Shusha museum</h3>
+          <p>About 600 carpets moved out of the Shusha Museum of History in 1992, now shown in the exhibition “Burned Culture”.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum#Collection">Wikipedia ↗</a><a href="knowledge-representation.html#item-shusha-carpets">Data</a></div></article>
+        <article class="ecard object"><span class="type">Cultural object</span><h3>Ajdahali (Dragon) carpet</h3>
+          <p>Carpet from Karabakh of the late 17th century, donated to the museum in 2013.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum#Creation_of_the_Collection">Wikipedia ↗</a><a href="knowledge-representation.html#item-ajdahali">Data</a></div></article>
+        <article class="ecard object"><span class="type">Cultural object</span><h3>Lampa carpet</h3>
+          <p>Carpet woven in Shusha in the 1930s, presented as the newest exhibit of the museum in July 2022.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum#Collection">Wikipedia ↗</a><a href="knowledge-representation.html#item-lampa">Data</a></div></article>
+        <article class="ecard event"><span class="type">Event · 1967</span><h3>Foundation of the museum</h3>
+          <p>The museum is founded in the Juma Mosque of the Old City of Baku.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum#History">Wikipedia ↗</a><a href="knowledge-representation.html#item-ev-foundation">Data</a></div></article>
+        <article class="ecard event"><span class="type">Event · 1992</span><h3>Relocation to the Museum Center</h3>
+          <p>After the collapse of the USSR the collection moves to the former Lenin Museum.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum#History">Wikipedia ↗</a><a href="knowledge-representation.html#item-ev-move-1992">Data</a></div></article>
+        <article class="ecard event"><span class="type">Event · 1992</span><h3>Removal of the Shusha carpets</h3>
+          <p>About 600 carpets of the Shusha Museum of History are brought from Shusha to Baku.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum#Collection">Wikipedia ↗</a><a href="knowledge-representation.html#item-ev-shusha-evacuation">Data</a></div></article>
+        <article class="ecard event"><span class="type">Event · 2014</span><h3>Opening of the new building</h3>
+          <p>On 26 August 2014 the museum opens in its new building on the Baku seafront.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum#History">Wikipedia ↗</a><a href="knowledge-representation.html#item-ev-opening-2014">Data</a></div></article>
+        <article class="ecard concept"><span class="type">Concept</span><h3>Azerbaijani carpet</h3>
+          <p>The main subject of the museum, and the top concept of Karimov's classification.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijani_carpet">Wikipedia ↗</a><a href="knowledge-representation.html#item-azerbaijani-carpet">Data</a></div></article>
+        <article class="ecard concept"><span class="type">Concept</span><h3>Karabakh group</h3>
+          <p>One of the regional groups of Karimov's classification; the Ajdahali carpet belongs to it.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Karabakh_carpet">Wikipedia ↗</a><a href="knowledge-representation.html#item-grp-karabakh">Data</a></div></article>
+        <article class="ecard concept"><span class="type">Concept</span><h3>Azerbaijani carpet weaving</h3>
+          <p>The tradition the museum preserves, inscribed by UNESCO as Intangible Cultural Heritage in 2010.</p>
+          <div class="links"><a href="https://en.wikipedia.org/wiki/Azerbaijani_carpet_weaving">Wikipedia ↗</a><a href="knowledge-representation.html#item-carpet-weaving">Data</a></div></article>
       </div>
-
-      <h3>Entities</h3>
-      <p>The page names more than a hundred people, institutions, places, objects and events. The project focuses on the
-        <strong>20 core entities</strong> that tell the story of the museum and of its collection: 2 people, 2 organisations, 5 places,
-        4 objects and collections, 4 events and 3 concepts. Only these are annotated in the text and described in the data; the other names
-        (donors, ministries, exhibitions, awards…) are left as plain text. The 55 sources cited by the article are kept as its bibliography.
-        The table lists the 20 entities with the authority files used for reconciliation.</p>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>#</th><th>Entity</th><th>Type</th><th>Relation with the museum</th><th>Authority files</th></tr></thead>
-          <tbody>
-            <tr><td>1</td><td><span class="ent person">Latif Karimov</span></td><td>person</td><td>the collection is named after him; author of the classification of carpets</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q4219598">Wikidata Q4219598</a> <a class="auth auth-viaf" href="https://viaf.org/viaf/39812506">VIAF 39812506</a> <a class="auth" href="https://id.loc.gov/authorities/names/n84159852">LC n84159852</a> <a class="auth" href="https://d-nb.info/gnd/104346965">GND 104346965</a></td></tr>
-            <tr><td>2</td><td><span class="ent person">Franz Janz</span></td><td>person</td><td>architect of the new building (2014)</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q117751882">Wikidata Q117751882</a></td></tr>
-            <tr><td>3</td><td><span class="ent org">Azerbaijan National Carpet Museum</span></td><td>organisation / museum</td><td>topic of the page</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q1136822">Wikidata Q1136822</a> <a class="auth auth-viaf" href="https://viaf.org/viaf/299708668">VIAF 299708668</a> <a class="auth" href="https://id.loc.gov/authorities/names/no2013050084">LC no2013050084</a></td></tr>
-            <tr><td>4</td><td><span class="ent org">Shusha Museum of History</span></td><td>organisation / museum</td><td>its 600 carpets were moved to the museum in 1992</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q12130612">Wikidata Q12130612</a></td></tr>
-            <tr><td>5</td><td><span class="ent place">Baku</span></td><td>place / city</td><td>city of the museum</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q9248">Wikidata Q9248</a> <a class="auth" href="https://www.geonames.org/587081">GeoNames 587081</a> <a class="auth" href="https://id.loc.gov/authorities/names/n79110308">LC n79110308</a> <a class="auth" href="https://d-nb.info/gnd/4080246-2">GND 4080246-2</a></td></tr>
-            <tr><td>6</td><td><span class="ent place">Juma Mosque</span></td><td>place / building</td><td>first seat of the museum (1967–1992)</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q4160569">Wikidata Q4160569</a></td></tr>
-            <tr><td>7</td><td><span class="ent place">Baku Museum Center</span></td><td>place / building</td><td>second seat (1992–2014), former Lenin Museum</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q14942756">Wikidata Q14942756</a></td></tr>
-            <tr><td>8</td><td><span class="ent place">New building of the museum</span></td><td>place / building</td><td>seat since 2014, shaped like a rolled carpet</td><td><span class="no-auth">project URI</span></td></tr>
-            <tr><td>9</td><td><span class="ent place">Shusha</span></td><td>place / city</td><td>birthplace of Karimov; origin of the Lampa carpet</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q158903">Wikidata Q158903</a> <a class="auth" href="https://www.geonames.org/147105">GeoNames 147105</a> <a class="auth" href="https://id.loc.gov/authorities/names/n87876123">LC n87876123</a></td></tr>
-            <tr><td>10</td><td><span class="ent object">Collection of the museum</span></td><td>collection</td><td>more than 10,000 objects, named after Karimov</td><td><span class="no-auth">project URI</span></td></tr>
-            <tr><td>11</td><td><span class="ent object">Carpets of the Shusha museum</span></td><td>collection</td><td>about 600 carpets, kept by the museum since 1992</td><td><span class="no-auth">project URI</span></td></tr>
-            <tr><td>12</td><td><span class="ent object">Ajdahali (Dragon) carpet</span></td><td>cultural object</td><td>Karabakh, late 17th century; donated in 2013</td><td><span class="no-auth">project URI</span></td></tr>
-            <tr><td>13</td><td><span class="ent object">Lampa carpet</span></td><td>cultural object</td><td>woven in Shusha in the 1930s; exhibited in 2022</td><td><span class="no-auth">project URI</span></td></tr>
-            <tr><td>14</td><td><span class="ent event">Foundation of the museum (1967)</span></td><td>event</td><td>the museum is founded in the Juma Mosque</td><td><span class="no-auth">project URI</span></td></tr>
-            <tr><td>15</td><td><span class="ent event">Relocation to the Museum Center (1992)</span></td><td>event</td><td>the collection moves to its second seat</td><td><span class="no-auth">project URI</span></td></tr>
-            <tr><td>16</td><td><span class="ent event">Removal of the Shusha carpets (1992)</span></td><td>event</td><td>600 carpets are brought from Shusha to Baku</td><td><span class="no-auth">project URI</span></td></tr>
-            <tr><td>17</td><td><span class="ent event">Opening of the new building (2014)</span></td><td>event</td><td>the collection moves to its present seat</td><td><span class="no-auth">project URI</span></td></tr>
-            <tr><td>18</td><td><span class="ent concept">Azerbaijani carpet</span></td><td>concept</td><td>main subject of the museum</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q186413">Wikidata Q186413</a> <a class="auth auth-aat" href="http://vocab.getty.edu/page/aat/300244674">AAT 300244674</a></td></tr>
-            <tr><td>19</td><td><span class="ent concept">Karabakh group</span></td><td>concept</td><td>a group of Karimov's classification (the Ajdahali carpet belongs to it)</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q5114646">Wikidata Q5114646</a></td></tr>
-            <tr><td>20</td><td><span class="ent concept">Azerbaijani carpet weaving</span></td><td>concept</td><td>the tradition the museum preserves (UNESCO Intangible Cultural Heritage, 2010)</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q4203998">Wikidata Q4203998</a></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- =============================================================== -->
-    <section id="theoretical">
-      <h2>2. Theoretical model</h2>
-      <p>The theoretical model describes, in natural language, how the topic of the page is related to the selected entities.
-        It is drawn as a mind map: the museum is at the centre and the entities are grouped by kind. Every entity carries the relation that links it to
-        the museum and the identifiers of the authority files where it was found. Dashed red lines mark <strong>indirect relations</strong>, which are not
-        stated in the page but come from other sources (Wikidata, UNESCO): Karimov was born in Shusha; the Old City of Baku is a World Heritage Site; Azerbaijani
-        carpet weaving is on the UNESCO list of Intangible Cultural Heritage (2010).</p>
-      <figure class="diagram">
-        <a href="models/theoretical-model.svg"><img src="models/theoretical-model.svg" alt="Mind map of the theoretical model of the Azerbaijan National Carpet Museum"></a>
-        <figcaption>Theoretical model (click to open the full-size SVG).</figcaption>
-      </figure>
-      <p>In words, the main statements of the model are:</p>
-      <ul>
-        <li>The museum <em>was founded</em> in 1967 <em>in</em> the Juma Mosque, <em>moved</em> in 1992 to the Museum Center and in 2014 to a new building <em>designed by</em> Franz Janz.</li>
-        <li>The museum <em>keeps</em> a collection, <em>named after</em> Latif Karimov, made of objects that <em>are of a type</em> (carpet, kilim, embroidery…) and <em>belong to a regional group</em> of Karimov's classification.</li>
-        <li>Each carpet <em>was made in</em> a place, at a time, and <em>was acquired</em> by the museum in a given year.</li>
-        <li>In 1992 about 600 carpets of the Shusha Museum of History <em>were moved from</em> Shusha <em>to</em> Baku, and the museum <em>keeps</em> them today.</li>
-        <li>The page <em>is described by</em> 55 sources and <em>quotes</em> a scholarly article that <em>discusses</em> Karimov's classification.</li>
-      </ul>
-    </section>
-
-    <!-- =============================================================== -->
-    <section id="conceptual">
-      <h2>3. Conceptual model</h2>
-      <p>The theoretical model was formalised by <strong>reusing existing ontologies</strong>. No new term was needed: for every relation an existing property was found.
-        Each resource can have more than one type, so that the data can be read by applications that know different vocabularies (for instance a carpet is both an
-        <code>edm:ProvidedCHO</code> for Europeana and a <code>crm:E22_Human-Made_Object</code> for CIDOC-CRM).</p>
-      <figure class="diagram">
-        <a href="models/conceptual-model-graffoo.svg"><img src="models/conceptual-model-graffoo.svg" alt="Graffoo diagram of the conceptual model"></a>
-        <figcaption>Conceptual model in <a href="https://essepuntato.it/graffoo/">Graffoo</a> notation: yellow boxes are classes, green rounded boxes datatypes, blue arrows object properties, green arrows datatype properties.</figcaption>
-      </figure>
-
-      <h3>Reused ontologies and why</h3>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Ontology</th><th>Used for</th><th>Reason</th></tr></thead>
-          <tbody>
-            <tr><td><strong>CIDOC-CRM</strong> <code>crm:</code></td><td>objects, collections, acquisitions, moves, formation of the museum</td><td>ISO standard for museum documentation (ISO 21127); it is event-based, so provenance (who gave what, when) and the relocations of the collection become explicit events. Fitting, since the museum itself received a CIDOC award.</td></tr>
-            <tr><td><strong>EDM</strong> <code>edm:</code></td><td>cultural heritage objects, agents, places, events, time spans</td><td>Europeana Data Model: makes the dataset compatible with the main European aggregator of cultural heritage.</td></tr>
-            <tr><td><strong>schema.org</strong> <code>schema:</code></td><td>museum, locations, place of creation, birth and death data</td><td>Widely used on the Web; it has specific classes and properties (<code>schema:Museum</code>, <code>schema:locationCreated</code>) missing in the other vocabularies.</td></tr>
-            <tr><td><strong>FOAF</strong> <code>foaf:</code></td><td>people and organisations, names</td><td>The standard vocabulary for agents in Linked Data.</td></tr>
-            <tr><td><strong>Dublin Core Terms</strong> <code>dcterms:</code></td><td>titles, creators, dates, subjects, types, publishers</td><td>Generic descriptive metadata, understood by every library and archive system.</td></tr>
-            <tr><td><strong>SKOS</strong> <code>skos:</code></td><td>Karimov's classification, object types, subjects; links to AAT and LCSH</td><td>A classification is a knowledge-organisation system, not a set of real objects: SKOS concept schemes with <code>skos:broader</code> express its hierarchy.</td></tr>
-            <tr><td><strong>SPAR</strong> (FaBiO, CiTO) + PRISM</td><td>the Wikipedia article and its 55 sources, citations, quotations, DOI, ISBN</td><td>Ontologies designed for bibliographic and citation data; CiTO expresses the <em>kind</em> of citation (<code>cito:cites</code>, <code>cito:includesQuotationFrom</code>).</td></tr>
-            <tr><td><strong>Wikidata properties</strong> <code>wdt:</code></td><td><code>wdt:P138</code> named after</td><td>No property of the other ontologies expresses this relation; reusing Wikidata's avoids creating a new term.</td></tr>
-            <tr><td><strong>WGS84 Geo</strong>, <strong>OWL</strong></td><td>coordinates; <code>owl:sameAs</code> to authority files</td><td>Standard ways to give coordinates and to align local URIs with external ones.</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3>From the theoretical to the conceptual model</h3>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Natural language</th><th>Ontology term</th></tr></thead>
-          <tbody>
-            <tr><td>museum</td><td><code>schema:Museum</code>, <code>foaf:Organization</code>, <code>crm:E74_Group</code>, <code>edm:Agent</code></td></tr>
-            <tr><td>carpet, embroidery, jewellery…</td><td><code>edm:ProvidedCHO</code>, <code>crm:E22_Human-Made_Object</code></td></tr>
-            <tr><td>the collection</td><td><code>crm:E78_Curated_Holding</code></td></tr>
-            <tr><td>the museum keeps / curates</td><td><code>crm:P50_has_current_keeper</code>, <code>crm:P109i_is_current_or_former_curator_of</code></td></tr>
-            <tr><td>is part of the collection</td><td><code>crm:P46i_forms_part_of</code></td></tr>
-            <tr><td>was acquired by the museum</td><td><code>crm:E8_Acquisition</code> with <code>crm:P24_transferred_title_of</code>, <code>crm:P22_transferred_title_to</code></td></tr>
-            <tr><td>was made in / at the time</td><td><code>schema:locationCreated</code>; <code>dcterms:temporal</code> → <code>edm:TimeSpan</code> (<code>edm:begin</code>, <code>edm:end</code>)</td></tr>
-            <tr><td>belongs to the Karabakh group</td><td><code>dcterms:type</code> → <code>skos:Concept</code> of the scheme <em>Karimov's classification</em></td></tr>
-            <tr><td>was founded</td><td><code>crm:E66_Formation</code>, <code>crm:P95_has_formed</code>, <code>crm:P7_took_place_at</code></td></tr>
-            <tr><td>moved from … to …</td><td><code>crm:E9_Move</code>, <code>crm:P25_moved</code>, <code>crm:P27_moved_from</code>, <code>crm:P26_moved_to</code></td></tr>
-            <tr><td>the removal was carried out by</td><td><code>crm:P14_carried_out_by</code></td></tr>
-            <tr><td>is located in / is inside</td><td><code>schema:location</code>, <code>schema:containedInPlace</code></td></tr>
-            <tr><td>designed by</td><td><code>dcterms:creator</code></td></tr>
-            <tr><td>named after</td><td><code>wdt:P138</code></td></tr>
-            <tr><td>the page cites / quotes / mentions</td><td><code>cito:cites</code>, <code>cito:includesQuotationFrom</code>, <code>schema:mentions</code></td></tr>
-            <tr><td>is the same as (authority file)</td><td><code>owl:sameAs</code> (entities), <code>skos:exactMatch</code> (concepts)</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="note">Design choice: in the TEI the acquisition of a carpet is written inside its description (<code>&lt;acquisition when="2013"&gt;</code>);
-        the Python transformation turns it into a full CIDOC-CRM acquisition event, because in CIDOC-CRM the transfer of ownership is an event, not a property of the object.</p>
-    </section>
-
-    <!-- =============================================================== -->
-    <section id="tei">
-      <h2>4. XML/TEI encoding</h2>
-      <p>The file <a href="tei/carpet-museum.xml"><code>tei/carpet-museum.xml</code></a> contains the whole text of the page (revision 1378031691) with:</p>
-      <ul>
-        <li><strong>44 annotations</strong> of the 20 core entities in the text: <code>&lt;persName&gt;</code>, <code>&lt;orgName&gt;</code>, <code>&lt;placeName&gt;</code>, <code>&lt;objectName&gt;</code>,
-          <code>&lt;rs type="event"&gt;</code>, each with a <code>@ref</code> pointing to its description; the other names are left as plain text;</li>
-        <li><strong>concepts</strong> annotated with <code>&lt;term&gt;</code> and organised in two <code>&lt;taxonomy&gt;</code> elements (Karimov's classification, subjects);</li>
-        <li><strong>textual phenomena</strong>: 55 normalised <code>&lt;date&gt;</code>s, numbers (<code>&lt;num&gt;</code>), <strong>6 quotations</strong>
-          (<code>&lt;cit&gt;</code>/<code>&lt;quote&gt;</code>) and <strong>86 citations</strong> (<code>&lt;ptr type="citation"&gt;</code>) pointing to the bibliography;</li>
-        <li>a <code>&lt;standOff&gt;</code> with <code>&lt;listPerson&gt;</code>, <code>&lt;listOrg&gt;</code>, <code>&lt;listPlace&gt;</code>, <code>&lt;listObject&gt;</code>, <code>&lt;listEvent&gt;</code> and
-          <code>&lt;listBibl&gt;</code> (55 <code>&lt;biblStruct&gt;</code>), where the entities are reconciled with <code>&lt;idno&gt;</code>s from Wikidata, VIAF, LC, GND, GeoNames and Getty AAT (11 of the 20 have an authority record);</li>
-        <li>a <code>&lt;listRelation&gt;</code> of <strong>30 relations</strong> that encodes the ontology: every <code>@ref</code> is a property of an existing vocabulary,
-          declared with <code>&lt;listPrefixDef&gt;</code> in the header.</li>
-      </ul>
-<pre><span class="c">&lt;!-- in the text --&gt;</span>
-<span class="t">&lt;p&gt;</span>…the <span class="t">&lt;objectName</span> <span class="k">ref</span>=<span class="s">"#lampa"</span><span class="t">&gt;</span>Lampa carpet<span class="t">&lt;/objectName&gt;</span>, originally woven in
-<span class="t">&lt;placeName</span> <span class="k">ref</span>=<span class="s">"#shusha"</span><span class="t">&gt;</span>Shusha<span class="t">&lt;/placeName&gt;</span> during the <span class="t">&lt;date</span> <span class="k">notBefore</span>=<span class="s">"1930"</span> <span class="k">notAfter</span>=<span class="s">"1939"</span><span class="t">&gt;</span>1930s<span class="t">&lt;/date&gt;</span>.<span class="t">&lt;ptr</span> <span class="k">type</span>=<span class="s">"citation"</span> <span class="k">target</span>=<span class="s">"#b54"</span><span class="t">/&gt;</span>
-
-<span class="c">&lt;!-- in the standOff --&gt;</span>
-<span class="t">&lt;person</span> <span class="k">xml:id</span>=<span class="s">"karimov"</span> <span class="k">sex</span>=<span class="s">"M"</span><span class="t">&gt;</span>
-  <span class="t">&lt;persName&gt;</span>Latif Karimov<span class="t">&lt;/persName&gt;</span>
-  <span class="t">&lt;birth</span> <span class="k">when</span>=<span class="s">"1906-11-04"</span><span class="t">&gt;&lt;placeName</span> <span class="k">ref</span>=<span class="s">"#shusha"</span><span class="t">&gt;</span>Shusha<span class="t">&lt;/placeName&gt;&lt;/birth&gt;</span>
-  <span class="t">&lt;idno</span> <span class="k">type</span>=<span class="s">"Wikidata"</span><span class="t">&gt;</span>Q4219598<span class="t">&lt;/idno&gt;</span>
-  <span class="t">&lt;idno</span> <span class="k">type</span>=<span class="s">"VIAF"</span><span class="t">&gt;</span>39812506<span class="t">&lt;/idno&gt;</span>
-<span class="t">&lt;/person&gt;</span>
-
-<span class="c">&lt;!-- in the listRelation --&gt;</span>
-<span class="t">&lt;relation</span> <span class="k">name</span>=<span class="s">"collection-named-after"</span> <span class="k">ref</span>=<span class="s">"wdt:P138"</span> <span class="k">active</span>=<span class="s">"#ancm-collection"</span> <span class="k">passive</span>=<span class="s">"#karimov"</span><span class="t">/&gt;</span></pre>
-      <p class="note"><strong>Validation:</strong> the document is valid against the official TEI P5 RELAX NG schema
-        <a href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng"><code>tei_all.rng</code></a> (checked with <code>lxml</code>).</p>
-      <p class="note">The bibliography was extracted from the citation templates of the Wikipedia source by a helper script
-        (<a href="scripts/helpers/build_listbibl.py">build_listbibl.py</a>) so that the 55 references are complete and consistent; ids <code>b01–b55</code> follow the order of first citation.</p>
-    </section>
-
-    <!-- =============================================================== -->
-    <section id="html">
-      <h2>5. TEI → HTML transformation</h2>
-      <div class="grid-2">
-        <div>
-          <p>The XSLT 1.0 stylesheet <a href="xslt/tei2html.xsl"><code>xslt/tei2html.xsl</code></a> is applied by the Python script
-            <a href="scripts/tei2html.py"><code>scripts/tei2html.py</code></a> (library <code>lxml</code>). It produces
-            <a href="output/carpet-museum.html"><code>output/carpet-museum.html</code></a>, which shows:</p>
-          <ul>
-            <li>the article with every annotation highlighted by type, with filters to show or hide them;</li>
-            <li>tooltips and links from each mention to its entity card;</li>
-            <li>an <strong>index of entities</strong> with links to the authority files;</li>
-            <li>the table of the <strong>encoded relations</strong>;</li>
-            <li>the numbered <strong>references</strong>, linked from the citation marks in the text.</li>
-          </ul>
-        </div>
-        <div class="panel">
-          <h3 style="margin-top:0">Try it</h3>
-          <p>Open the <a href="output/carpet-museum.html">annotated text</a> and click on a coloured name.</p>
-          <p><span class="ent person">people</span> <span class="ent org">organisations</span> <span class="ent place">places</span>
-            <span class="ent object">objects</span> <span class="ent event">events</span> <span class="ent concept">concepts</span>
-            <span class="ent date">dates</span> <q class="ent quote">quotations</q></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- =============================================================== -->
-    <section id="rdf">
-      <h2>6. TEI → RDF transformation</h2>
-      <p>The script <a href="scripts/tei2rdf.py"><code>scripts/tei2rdf.py</code></a> (library <code>rdflib</code>) reads the TEI and builds the RDF dataset for the
-        whole set of entities and relations of the ontology:</p>
-      <ul>
-        <li>each entity of the <code>&lt;standOff&gt;</code> gets a URI <code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/{type}/{xml:id}</code> and its classes;</li>
-        <li>names, dates (typed as <code>xsd:date</code>, <code>xsd:gYearMonth</code>, <code>xsd:gYear</code>), coordinates and descriptions become literals;</li>
-        <li><code>&lt;idno&gt;</code>s become <code>owl:sameAs</code> / <code>skos:exactMatch</code> links (23 links to external datasets);</li>
-        <li>each <code>&lt;relation&gt;</code> becomes one triple for every active–passive pair, with the property expanded from the TEI prefix declarations;</li>
-        <li>the acquisitions of the carpets become <code>crm:E8_Acquisition</code> events; the article cites all its sources and mentions all annotated entities.</li>
-      </ul>
-      <div class="stats">
-        <div class="stat"><b>698</b><span>triples</span></div>
-        <div class="stat"><b>116</b><span>resources</span></div>
-        <div class="stat"><b>23</b><span>external links</span></div>
-        <div class="stat"><b>20</b><span>core entities</span></div>
-      </div>
-      <div class="actions">
-        <a class="btn" href="output/carpet-museum.ttl">Turtle</a>
-        <a class="btn ghost" href="output/carpet-museum.jsonld">JSON-LD</a>
-        <a class="btn ghost" href="output/carpet-museum.rdf">RDF/XML</a>
-      </div>
-<pre><span class="t">res:object/ajdahali</span> a <span class="k">crm:E22_Human-Made_Object</span>, <span class="k">edm:ProvidedCHO</span> ;
-    <span class="k">dcterms:title</span> <span class="s">"Ajdahali (Dragon) carpet"@en</span> ;
-    <span class="k">dcterms:type</span> <span class="t">res:concept/grp-karabakh</span>, <span class="t">res:concept/azerbaijani-carpet</span> ;
-    <span class="k">dcterms:temporal</span> <span class="t">res:timespan/ajdahali</span> ;
-    <span class="k">schema:locationCreated</span> [ a <span class="k">schema:Place</span> ; <span class="k">schema:name</span> <span class="s">"Karabakh"@en</span> ] ;
-    <span class="k">crm:P46i_forms_part_of</span> <span class="t">res:object/ancm-collection</span> ;
-    <span class="k">crm:P50_has_current_keeper</span> <span class="t">res:organization/ancm</span> .
-
-<span class="t">res:event/acquisition-ajdahali</span> a <span class="k">crm:E8_Acquisition</span>, <span class="k">edm:Event</span> ;
-    <span class="k">dcterms:date</span> <span class="s">"2013"^^xsd:gYear</span> ;
-    <span class="k">crm:P24_transferred_title_of</span> <span class="t">res:object/ajdahali</span> ;
-    <span class="k">dcterms:description</span> <span class="s">"Donated by Beverly Schiltz from the collection of Grover Schiltz."@en</span> ;
-    <span class="k">crm:P22_transferred_title_to</span> <span class="t">res:organization/ancm</span> .
-
-<span class="t">res:person/karimov</span> a <span class="k">foaf:Person</span>, <span class="k">edm:Agent</span>, <span class="k">crm:E21_Person</span> ;
-    <span class="k">foaf:name</span> <span class="s">"Latif Karimov"</span> ;
-    <span class="k">schema:birthDate</span> <span class="s">"1906-11-04"^^xsd:date</span> ; <span class="k">schema:birthPlace</span> <span class="t">res:place/shusha</span> ;
-    <span class="k">owl:sameAs</span> <span class="t">wd:Q4219598</span>, <span class="t">&lt;http://viaf.org/viaf/39812506&gt;</span>, <span class="t">&lt;http://id.loc.gov/authorities/names/n84159852&gt;</span> .</pre>
-
-      <h3>Querying the data (SPARQL)</h3>
-      <p>The queries are in the <a href="https://github.com/elnaragasanov-cloud/azerbaijan-carpet-museum-lod/tree/main/queries"><code>queries/</code></a> folder and can be run with <code>py scripts/run_queries.py</code>.</p>
-
-      <p><strong>Q1 – History of the museum and of its collection</strong> (formation and moves, with dates and places):</p>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Date</th><th>Event</th><th>What</th><th>From</th><th>To / at</th></tr></thead>
-          <tbody>
-            <tr><td>1967</td><td>Foundation of the museum</td><td>Azerbaijan National Carpet Museum</td><td></td><td>Juma Mosque</td></tr>
-            <tr><td>1992</td><td>Relocation of the collection</td><td>Collection of the museum</td><td>Juma Mosque</td><td>Baku Museum Center</td></tr>
-            <tr><td>1992</td><td>Removal of 600 carpets from the Shusha Museum of History</td><td>Carpets of the Shusha museum</td><td>Shusha</td><td>Baku</td></tr>
-            <tr><td>2014-08-26</td><td>Opening of the new building</td><td>Collection of the museum</td><td>Baku Museum Center</td><td>New building</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="grid-2" style="margin-top:1.2rem">
-        <div>
-          <p><strong>Q2 – The carpets</strong> (date and place of creation, group of Karimov's classification, acquisition)</p>
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th>Carpet</th><th>Made</th><th>In</th><th>Type</th><th>Acquired</th></tr></thead>
-              <tbody>
-                <tr><td>Ajdahali (Dragon) carpet</td><td>1675–1699</td><td>Karabakh</td><td>Karabakh group</td><td>2013</td></tr>
-                <tr><td>Lampa carpet</td><td>1930–1939</td><td>Shusha</td><td>Azerbaijani carpet</td><td>2022-07</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-        <div>
-          <p><strong>Q4 – Links to authority files</strong></p>
-          <div class="table-wrap">
-            <table>
-              <thead><tr><th>Authority</th><th>Links</th></tr></thead>
-              <tbody>
-                <tr><td>Wikidata</td><td>11</td></tr>
-                <tr><td>Library of Congress</td><td>4</td></tr>
-                <tr><td>VIAF</td><td>2</td></tr>
-                <tr><td>GND</td><td>2</td></tr>
-                <tr><td>GeoNames</td><td>2</td></tr>
-                <tr><td>Getty AAT</td><td>1</td></tr>
-                <tr><td>DOI</td><td>1</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-      <p><strong>Q3 – Everything connected to Shusha</strong>: Latif Karimov (<code>schema:birthPlace</code>), the Lampa carpet (<code>schema:locationCreated</code>),
-        the removal of 600 carpets from the Shusha Museum of History (<code>crm:P27_moved_from</code>)
-        and the Wikipedia article (<code>schema:mentions</code>). The query shows how the model links people, objects and events through a place.</p>
-    </section>
-
-    <!-- =============================================================== -->
-    <section id="files">
-      <h2>7. Files and reproducibility</h2>
-      <ul class="files">
-        <li><code>source/wikitext.txt</code><span>the Wikipedia source (wikitext) of revision 1378031691</span></li>
-        <li><code>models/theoretical-model.svg</code><span>theoretical model (mind map)</span></li>
-        <li><code>models/conceptual-model-graffoo.svg</code><span>conceptual model (Graffoo)</span></li>
-        <li><code>tei/carpet-museum.xml</code><span>the TEI document</span></li>
-        <li><code>xslt/tei2html.xsl</code><span>XSLT stylesheet TEI → HTML</span></li>
-        <li><code>scripts/tei2html.py</code><span>applies the XSLT → <code>output/carpet-museum.html</code></span></li>
-        <li><code>scripts/tei2rdf.py</code><span>TEI → RDF → <code>output/carpet-museum.ttl</code>, <code>.jsonld</code>, <code>.rdf</code></span></li>
-        <li><code>queries/*.rq</code>, <code>scripts/run_queries.py</code><span>SPARQL queries on the dataset</span></li>
-        <li><code>scripts/helpers/</code><span>helpers used while building the project: bibliography extraction, reduction to the 20 core entities, diagram drawing</span></li>
-      </ul>
-      <p>To rebuild everything (Python 3 with <code>lxml</code> and <code>rdflib</code>):</p>
-<pre>pip install lxml rdflib
-python scripts/tei2html.py
-python scripts/tei2rdf.py
-python scripts/run_queries.py</pre>
-      <h3>Notes</h3>
-      <p class="note">The text of Wikipedia is reused under the <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> licence, and so is this encoding.
-        The section “Ideological background” of the page reports the interpretation of a peer-reviewed article; in the encoding it is kept as quotations
-        attributed to their source (<code>cito:includesQuotationFrom</code>), so that the data distinguish what the page states from what the article argues.
-        Entities without an authority record (the new building, the collections, the carpets and the events) are identified by the project's own URIs.</p>
-      <p class="note">Photo of the building: Presidential Press and Information Office of Azerbaijan (26 August 2014), licensed under
-        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, from
-        <a href="https://commons.wikimedia.org/wiki/File:Az%C9%99rbaycan_xal%C3%A7a_muzeyi.jpg">Wikimedia Commons</a>.</p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>Azerbaijan National Carpet Museum – a LODLAM project · Information Science and Cultural Heritage, University of Bologna, a.y. 2025–2026</p>
+    <p>Azerbaijan National Carpet Museum – Linked Open Data Project · Information Science &amp; Cultural Heritage, University of Bologna</p>
   </footer>
 </body>
 </html>

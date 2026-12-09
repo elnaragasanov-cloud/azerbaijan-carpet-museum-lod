@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
-  xmlns:edm="http://www.europeana.eu/schemas/edm/"
-  xmlns:schema="https://schema.org/"
-  xmlns:cito="http://purl.org/spar/cito/"
-  xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/"
   xmlns:crm="http://www.cidoc-crm.org/cidoc-crm/"
-  xmlns:dcterms="http://purl.org/dc/terms/"
-  xmlns:frbr="http://purl.org/vocab/frbr/core#"
-  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
-  xmlns:owl="http://www.w3.org/2002/07/owl#"
-  xmlns:wdt="http://www.wikidata.org/prop/direct/"
-  xmlns:fabio="http://purl.org/spar/fabio/"
   xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:edm="http://www.europeana.eu/schemas/edm/"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:fabio="http://purl.org/spar/fabio/"
+  xmlns:schema="https://schema.org/"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-  xmlns:wgs1="http://www.w3.org/2003/01/geo/wgs84_pos#"
+  xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/"
+  xmlns:cito="http://purl.org/spar/cito/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
+  xmlns:wdt="http://www.wikidata.org/prop/direct/"
   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:frbr="http://purl.org/vocab/frbr/core#"
 >
   <fabio:Work rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/work/wikipedia-page">
     <rdf:type rdf:resource="http://purl.org/spar/fabio/WebPage"/>
@@ -552,8 +552,8 @@
         <rdf:type rdf:resource="https://schema.org/LandmarksOrHistoricalBuildings"/>
         <rdfs:label xml:lang="en">New building of the Azerbaijan National Carpet Museum</rdfs:label>
         <skos:prefLabel xml:lang="en">New building of the Azerbaijan National Carpet Museum</skos:prefLabel>
-        <wgs1:lat rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.359722</wgs1:lat>
-        <wgs1:long rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">49.835556</wgs1:long>
+        <geo:lat rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.359722</geo:lat>
+        <geo:long rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">49.835556</geo:long>
         <schema:address>Mikayil Huseynov Street 28Baku</schema:address>
         <schema:containedInPlace rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku"/>
         <dcterms:creator rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz"/>
@@ -565,8 +565,8 @@
         <rdf:type rdf:resource="https://schema.org/City"/>
         <rdfs:label xml:lang="en">Baku</rdfs:label>
         <skos:prefLabel xml:lang="en">Baku</skos:prefLabel>
-        <wgs1:lat rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.3667</wgs1:lat>
-        <wgs1:long rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">49.8352</wgs1:long>
+        <geo:lat rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40.3667</geo:lat>
+        <geo:long rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">49.8352</geo:long>
         <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q9248"/>
         <owl:sameAs rdf:resource="https://sws.geonames.org/587081/"/>
         <owl:sameAs rdf:resource="http://id.loc.gov/authorities/names/n79110308"/>
@@ -661,7 +661,7 @@
         <dcterms:created xml:lang="en">late 17th century</dcterms:created>
         <dcterms:temporal rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali"/>
         <schema:locationCreated>
-          <schema:Place rdf:nodeID="N3202c8ed9ff54e06a7f9988dae0a4036">
+          <schema:Place rdf:nodeID="N8a8c2fb9fc294a8c92003737983bfc8a">
             <schema:name xml:lang="en">Karabakh</schema:name>
           </schema:Place>
         </schema:locationCreated>
@@ -744,14 +744,6 @@
       </skos:ConceptScheme>
     </schema:mentions>
   </fabio:Work>
-  <crm:E8_Acquisition rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-ajdahali">
-    <rdf:type rdf:resource="http://www.europeana.eu/schemas/edm/Event"/>
-    <rdfs:label xml:lang="en">Acquisition of the Ajdahali (Dragon) carpet</rdfs:label>
-    <crm:P24_transferred_title_of rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ajdahali"/>
-    <crm:P22_transferred_title_to rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"/>
-    <dcterms:description xml:lang="en">Donated by Beverly Schiltz from the collection of Grover Schiltz.</dcterms:description>
-    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2013</dcterms:date>
-  </crm:E8_Acquisition>
   <crm:E8_Acquisition rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-lampa">
     <rdf:type rdf:resource="http://www.europeana.eu/schemas/edm/Event"/>
     <rdfs:label xml:lang="en">Acquisition of the Lampa carpet</rdfs:label>
@@ -760,34 +752,14 @@
     <dcterms:description xml:lang="en">Presented as the newest exhibit in July 2022.</dcterms:description>
     <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#gYearMonth">2022-07</dcterms:date>
   </crm:E8_Acquisition>
-  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/farida-zeynalova">
-    <foaf:name>Farida Zeynalova</foaf:name>
-    <rdfs:label xml:lang="en">Farida Zeynalova</rdfs:label>
-  </foaf:Person>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-360">
-    <rdfs:label>Azerbaijan 360</rdfs:label>
-  </fabio:WebSite>
-  <skos:Concept rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving">
-    <skos:prefLabel xml:lang="en">Azerbaijani carpet weaving</skos:prefLabel>
-    <skos:inScheme>
-      <skos:ConceptScheme rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects">
-        <rdfs:label xml:lang="en">Other subjects and concepts</rdfs:label>
-        <skos:hasTopConcept rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving"/>
-      </skos:ConceptScheme>
-    </skos:inScheme>
-    <skos:topConceptOf rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects"/>
-    <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q4203998"/>
-  </skos:Concept>
-  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/sara-israfilbayova">
-    <foaf:name>Sara Israfilbayova</foaf:name>
-    <rdfs:label xml:lang="en">Sara Israfilbayova</rdfs:label>
-  </foaf:Person>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-capture-a-trip-book-tours-packages-backpacking-adventures-international-trips">
-    <rdfs:label>Capture A Trip - Book Tours Packages, Backpacking Adventures, &amp; International Trips</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-international">
-    <rdfs:label>Azerbaijan International</rdfs:label>
-  </fabio:WebSite>
+  <crm:E8_Acquisition rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-ajdahali">
+    <rdf:type rdf:resource="http://www.europeana.eu/schemas/edm/Event"/>
+    <rdfs:label xml:lang="en">Acquisition of the Ajdahali (Dragon) carpet</rdfs:label>
+    <crm:P24_transferred_title_of rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ajdahali"/>
+    <crm:P22_transferred_title_to rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"/>
+    <dcterms:description xml:lang="en">Donated by Beverly Schiltz from the collection of Grover Schiltz.</dcterms:description>
+    <dcterms:date rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">2013</dcterms:date>
+  </crm:E8_Acquisition>
   <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/">
     <foaf:name>Роя Тагиева</foaf:name>
     <foaf:name>Наиля Баннаева</foaf:name>
@@ -796,113 +768,141 @@
     <rdfs:label xml:lang="en">Наиля Баннаева</rdfs:label>
     <rdfs:label xml:lang="en">Тарана Меликова</rdfs:label>
   </foaf:Person>
-  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ivan-soenderholm">
-    <foaf:name>Ivan Soenderholm</foaf:name>
-    <rdfs:label xml:lang="en">Ivan Soenderholm</rdfs:label>
-  </foaf:Person>
-  <edm:TimeSpan rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali">
-    <skos:prefLabel xml:lang="en">late 17th century</skos:prefLabel>
-    <edm:begin rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1675</edm:begin>
-    <edm:end rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1699</edm:end>
-  </edm:TimeSpan>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-nemo-the-network-of-european-museum-organisations">
-    <rdfs:label>NEMO - The Network of European Museum Organisations</rdfs:label>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumwnf-org">
+    <rdfs:label>www.museumwnf.org</rdfs:label>
   </fabio:WebSite>
   <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-cnn">
     <rdfs:label>CNN</rdfs:label>
   </fabio:WebSite>
-  <edm:TimeSpan rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa">
-    <skos:prefLabel xml:lang="en">1930s</skos:prefLabel>
-    <edm:begin rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1930</edm:begin>
-    <edm:end rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1939</edm:end>
-  </edm:TimeSpan>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-day">
+    <rdfs:label>www.day.az</rdfs:label>
+  </fabio:WebSite>
+  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/fariza-ahmadova">
+    <foaf:name>Fariza Ahmadova</foaf:name>
+    <rdfs:label xml:lang="en">Fariza Ahmadova</rdfs:label>
+  </foaf:Person>
   <crm:E78_Curated_Holding rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection">
     <dcterms:title xml:lang="en">Collection of the Azerbaijan National Carpet Museum</dcterms:title>
     <rdfs:label xml:lang="en">Collection of the Azerbaijan National Carpet Museum</rdfs:label>
     <dcterms:description xml:lang="en">More than 10,000 exhibits in seven collections: pile and flat-woven carpets, carpet products, artistic metalwork, textiles, costumes, embroidery, ceramics, glass, wood, paper and jewellery, from the Bronze Age to the 20th century.</dcterms:description>
     <wdt:P138 rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov"/>
   </crm:E78_Curated_Holding>
-  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ali-mozaffari">
-    <foaf:name>Ali Mozaffari</foaf:name>
-    <rdfs:label xml:lang="en">Ali Mozaffari</rdfs:label>
+  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/sara-israfilbayova">
+    <foaf:name>Sara Israfilbayova</foaf:name>
+    <rdfs:label xml:lang="en">Sara Israfilbayova</rdfs:label>
   </foaf:Person>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-asianartnewspaper-com">
-    <rdfs:label>www.asianartnewspaper.com</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-accesstravel-com">
-    <rdfs:label>www.accesstravel.com</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-xebertime">
-    <rdfs:label>www.xebertime.az</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumcenter">
-    <rdfs:label>www.museumcenter.az</rdfs:label>
-  </fabio:WebSite>
+  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/farida-zeynalova">
+    <foaf:name>Farida Zeynalova</foaf:name>
+    <rdfs:label xml:lang="en">Farida Zeynalova</rdfs:label>
+  </foaf:Person>
   <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova">
     <foaf:name>Laman Ismayilova</foaf:name>
     <rdfs:label xml:lang="en">Laman Ismayilova</rdfs:label>
   </foaf:Person>
+  <skos:ConceptScheme rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects">
+    <rdfs:label xml:lang="en">Other subjects and concepts</rdfs:label>
+    <skos:hasTopConcept>
+      <skos:Concept rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving">
+        <skos:prefLabel xml:lang="en">Azerbaijani carpet weaving</skos:prefLabel>
+        <skos:inScheme rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects"/>
+        <skos:topConceptOf rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects"/>
+        <skos:exactMatch rdf:resource="http://www.wikidata.org/entity/Q4203998"/>
+      </skos:Concept>
+    </skos:hasTopConcept>
+  </skos:ConceptScheme>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews">
+    <rdfs:label>AzerNews.az</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-asianartnewspaper-com">
+    <rdfs:label>www.asianartnewspaper.com</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-jozan-net">
+    <rdfs:label>www.jozan.net</rdfs:label>
+  </fabio:WebSite>
+  <edm:TimeSpan rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa">
+    <skos:prefLabel xml:lang="en">1930s</skos:prefLabel>
+    <edm:begin rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1930</edm:begin>
+    <edm:end rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1939</edm:end>
+  </edm:TimeSpan>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-irs-az-com">
+    <rdfs:label>irs-az.com</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-capture-a-trip-book-tours-packages-backpacking-adventures-international-trips">
+    <rdfs:label>Capture A Trip - Book Tours Packages, Backpacking Adventures, &amp; International Trips</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-360">
+    <rdfs:label>Azerbaijan 360</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum">
+    <rdfs:label>www.azcarpetmuseum</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-report">
+    <rdfs:label>www.report.az</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-national-carpet-museum">
+    <rdfs:label>Azerbaijan National Carpet Museum</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-curbed">
+    <rdfs:label>Curbed</rdfs:label>
+  </fabio:WebSite>
   <crm:E78_Curated_Holding rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets">
     <dcterms:title xml:lang="en">Carpets of the Shusha Museum of History</dcterms:title>
     <rdfs:label xml:lang="en">Carpets of the Shusha Museum of History</rdfs:label>
     <dcterms:description xml:lang="en">About 600 carpets moved out of the Shusha Museum of History in 1992.</dcterms:description>
     <crm:P50_has_current_keeper rdf:resource="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm"/>
   </crm:E78_Curated_Holding>
+  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/james-barry">
+    <foaf:name>James Barry</foaf:name>
+    <rdfs:label xml:lang="en">James Barry</rdfs:label>
+  </foaf:Person>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-international">
+    <rdfs:label>Azerbaijan International</rdfs:label>
+  </fabio:WebSite>
+  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ali-mozaffari">
+    <foaf:name>Ali Mozaffari</foaf:name>
+    <rdfs:label xml:lang="en">Ali Mozaffari</rdfs:label>
+  </foaf:Person>
   <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews-az">
     <rdfs:label>Azernews.Az</rdfs:label>
   </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-accesstravel-com">
+    <rdfs:label>www.accesstravel.com</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-innews-media">
+    <rdfs:label>www.innews.media</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-nemo-the-network-of-european-museum-organisations">
+    <rdfs:label>NEMO - The Network of European Museum Organisations</rdfs:label>
+  </fabio:WebSite>
   <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-un-today">
     <rdfs:label>UN Today</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-jozan-net">
-    <rdfs:label>www.jozan.net</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-report">
-    <rdfs:label>www.report.az</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-day">
-    <rdfs:label>www.day.az</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-curbed">
-    <rdfs:label>Curbed</rdfs:label>
-  </fabio:WebSite>
-  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/fariza-ahmadova">
-    <foaf:name>Fariza Ahmadova</foaf:name>
-    <rdfs:label xml:lang="en">Fariza Ahmadova</rdfs:label>
-  </foaf:Person>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-national-carpet-museum">
-    <rdfs:label>Azerbaijan National Carpet Museum</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumwnf-org">
-    <rdfs:label>www.museumwnf.org</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag">
-    <rdfs:label>www.azertag.az</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-nargis-magazine">
-    <rdfs:label>Nargis magazine</rdfs:label>
   </fabio:WebSite>
   <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/rachel-doyle">
     <foaf:name>Rachel Doyle</foaf:name>
     <rdfs:label xml:lang="en">Rachel Doyle</rdfs:label>
   </foaf:Person>
-  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/james-barry">
-    <foaf:name>James Barry</foaf:name>
-    <rdfs:label xml:lang="en">James Barry</rdfs:label>
+  <edm:TimeSpan rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali">
+    <skos:prefLabel xml:lang="en">late 17th century</skos:prefLabel>
+    <edm:begin rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1675</edm:begin>
+    <edm:end rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1699</edm:end>
+  </edm:TimeSpan>
+  <foaf:Person rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ivan-soenderholm">
+    <foaf:name>Ivan Soenderholm</foaf:name>
+    <rdfs:label xml:lang="en">Ivan Soenderholm</rdfs:label>
   </foaf:Person>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-innews-media">
-    <rdfs:label>www.innews.media</rdfs:label>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-museumcenter">
+    <rdfs:label>www.museumcenter.az</rdfs:label>
   </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum">
-    <rdfs:label>www.azcarpetmuseum</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews">
-    <rdfs:label>AzerNews.az</rdfs:label>
-  </fabio:WebSite>
-  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-irs-az-com">
-    <rdfs:label>irs-az.com</rdfs:label>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-nargis-magazine">
+    <rdfs:label>Nargis magazine</rdfs:label>
   </fabio:WebSite>
   <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-vestnikkavkaza-net">
     <rdfs:label>vestnikkavkaza.net</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-xebertime">
+    <rdfs:label>www.xebertime.az</rdfs:label>
+  </fabio:WebSite>
+  <fabio:WebSite rdf:about="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag">
+    <rdfs:label>www.azertag.az</rdfs:label>
   </fabio:WebSite>
 </rdf:RDF>

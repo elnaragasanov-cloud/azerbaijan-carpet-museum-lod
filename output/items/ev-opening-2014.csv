@@ -1,0 +1,8 @@
+subject,predicate,object
+res:event/ev-opening-2014,rdf:type,crm:E9_Move
+res:event/ev-opening-2014,rdf:type,edm:Event
+res:event/ev-opening-2014,rdfs:label,"""Opening of the new building on the Baku seafront""@en"
+res:event/ev-opening-2014,crm:P25_moved,res:object/ancm-collection
+res:event/ev-opening-2014,crm:P26_moved_to,res:place/new-building
+res:event/ev-opening-2014,crm:P27_moved_from,res:place/museum-center
+res:event/ev-opening-2014,dcterms:date,"""2014-08-26""^^xsd:date"

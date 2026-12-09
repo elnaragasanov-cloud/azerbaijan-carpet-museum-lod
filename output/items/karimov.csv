@@ -1,0 +1,17 @@
+subject,predicate,object
+res:person/karimov,rdf:type,crm:E21_Person
+res:person/karimov,rdf:type,edm:Agent
+res:person/karimov,rdf:type,foaf:Person
+res:person/karimov,rdfs:label,"""Latif Karimov""@en"
+res:person/karimov,foaf:gender,"""male"""
+res:person/karimov,foaf:name,"""Latif Karimov"""
+res:person/karimov,owl:sameAs,http://id.loc.gov/authorities/names/n84159852
+res:person/karimov,owl:sameAs,http://viaf.org/viaf/39812506
+res:person/karimov,owl:sameAs,https://d-nb.info/gnd/104346965
+res:person/karimov,owl:sameAs,wd:Q4219598
+res:person/karimov,schema:affiliation,res:organization/ancm
+res:person/karimov,schema:birthDate,"""1906-11-04""^^xsd:date"
+res:person/karimov,schema:birthPlace,res:place/shusha
+res:person/karimov,schema:deathDate,"""1991""^^xsd:gYear"
+res:person/karimov,schema:deathPlace,res:place/baku
+res:person/karimov,schema:jobTitle,"""carpet designer, art historian""@en"

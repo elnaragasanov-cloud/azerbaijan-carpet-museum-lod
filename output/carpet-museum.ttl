@@ -5,6 +5,7 @@
 @prefix fabio: <http://purl.org/spar/fabio/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -12,7 +13,6 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wd: <http://www.wikidata.org/entity/> .
 @prefix wdt: <http://www.wikidata.org/prop/direct/> .
-@prefix wgs1: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-ajdahali> a crm:E8_Acquisition,
@@ -750,8 +750,8 @@
         schema:LandmarksOrHistoricalBuildings ;
     rdfs:label "New building of the Azerbaijan National Carpet Museum"@en ;
     dcterms:creator <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz> ;
-    wgs1:lat 40.359722 ;
-    wgs1:long 49.835556 ;
+    geo:lat 40.359722 ;
+    geo:long 49.835556 ;
     skos:prefLabel "New building of the Azerbaijan National Carpet Museum"@en ;
     schema:address "Mikayil Huseynov Street 28Baku" ;
     schema:containedInPlace <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku> .
@@ -798,8 +798,8 @@
         wd:Q9248,
         <https://d-nb.info/gnd/4080246-2>,
         <https://sws.geonames.org/587081/> ;
-    wgs1:lat 40.3667 ;
-    wgs1:long 49.8352 ;
+    geo:lat 40.3667 ;
+    geo:long 49.8352 ;
     skos:prefLabel "Baku"@en .
 
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova> a foaf:Person ;

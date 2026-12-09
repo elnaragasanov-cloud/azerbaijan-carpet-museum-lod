@@ -1,0 +1,8 @@
+subject,predicate,object
+res:place/juma-mosque,rdf:type,crm:E53_Place
+res:place/juma-mosque,rdf:type,edm:Place
+res:place/juma-mosque,rdf:type,schema:LandmarksOrHistoricalBuildings
+res:place/juma-mosque,rdfs:label,"""Juma Mosque""@en"
+res:place/juma-mosque,owl:sameAs,wd:Q4160569
+res:place/juma-mosque,schema:containedInPlace,res:place/baku
+res:place/juma-mosque,skos:prefLabel,"""Juma Mosque""@en"

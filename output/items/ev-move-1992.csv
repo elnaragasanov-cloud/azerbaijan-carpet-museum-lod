@@ -1,0 +1,8 @@
+subject,predicate,object
+res:event/ev-move-1992,rdf:type,crm:E9_Move
+res:event/ev-move-1992,rdf:type,edm:Event
+res:event/ev-move-1992,rdfs:label,"""Relocation of the collection to the Baku Museum Center""@en"
+res:event/ev-move-1992,crm:P25_moved,res:object/ancm-collection
+res:event/ev-move-1992,crm:P26_moved_to,res:place/museum-center
+res:event/ev-move-1992,crm:P27_moved_from,res:place/juma-mosque
+res:event/ev-move-1992,dcterms:date,"""1992""^^xsd:gYear"

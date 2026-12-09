@@ -1,0 +1,6 @@
+subject,predicate,object
+res:object/shusha-carpets,rdf:type,crm:E78_Curated_Holding
+res:object/shusha-carpets,rdfs:label,"""Carpets of the Shusha Museum of History""@en"
+res:object/shusha-carpets,crm:P50_has_current_keeper,res:organization/ancm
+res:object/shusha-carpets,dcterms:description,"""About 600 carpets moved out of the Shusha Museum of History in 1992.""@en"
+res:object/shusha-carpets,dcterms:title,"""Carpets of the Shusha Museum of History""@en"

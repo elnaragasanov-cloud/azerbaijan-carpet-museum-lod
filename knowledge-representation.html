@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knowledge Representation – Azerbaijan National Carpet Museum LOD project</title>
+  <meta name="description" content="E/R model, URI production, items description, TEI encoding and RDF production of the Azerbaijan National Carpet Museum LOD project.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Azerbaijan National Carpet Museum <span>· LOD project</span></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="knowledge-organization.html">Knowledge Organization</a>
+      <a href="knowledge-representation.html" aria-current="page">Knowledge Representation</a>
+      <a href="contacts.html">Contacts</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="page-head">
+      <p class="kicker">Linked Open Data Project — Knowledge Representation</p>
+      <h1>Knowledge Representation</h1>
+      <p class="lede">How the knowledge is represented as data: the E/R model, the URIs of the resources, the description of each item in RDF,
+        the TEI encoding of the Wikipedia page and its transformations into HTML and RDF.</p>
+      <ol class="toc">
+        <li><a href="#er-model">E/R model</a></li>
+        <li><a href="#uri-production">URI production</a></li>
+        <li><a href="#items-description">Items description</a></li>
+        <li><a href="#tei">TEI encoding</a></li>
+        <li><a href="#html">TEI → HTML</a></li>
+        <li><a href="#rdf">RDF production</a></li>
+        <li><a href="#files">Files</a></li>
+      </ol>
+    </div>
+
+    <section id="er-model">
+      <p class="section-kicker">01 — E/R model</p>
+      <h2>E/R model</h2>
+      <p>The entity–relationship model describes the structure of the data independently of any ontology. It has eight entities, each with its
+        attributes and a primary key (<code>id</code>, which becomes the <code>xml:id</code> in the TEI and the last part of the URI), and thirteen
+        relationships with their cardinalities. For instance, a museum <em>keeps</em> many collections (1:N), a collection <em>includes</em> many objects (1:N),
+        an object <em>has</em> many types and a type is shared by many objects (N:M). The acquisition of an object has an attribute of its own, the date:
+        this is why in the conceptual model it becomes an event (<code>crm:E8_Acquisition</code>) and not a simple property.</p>
+      <figure class="diagram">
+        <a href="models/er-model.svg"><img src="models/er-model.svg" alt="E/R model of the project: entities Person, Collection, Object, Place, Museum, Concept, Event and Source with their relationships"></a>
+        <figcaption>E/R model in Chen notation (click to open the full-size SVG).</figcaption>
+      </figure>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>E/R entity</th><th>Entities of the project</th><th>Class in the conceptual model</th></tr></thead>
+          <tbody>
+            <tr><td>MUSEUM</td><td>Azerbaijan National Carpet Museum, Shusha Museum of History</td><td><code>schema:Museum</code>, <code>crm:E74_Group</code></td></tr>
+            <tr><td>COLLECTION</td><td>Collection of the museum, carpets of the Shusha museum</td><td><code>crm:E78_Curated_Holding</code></td></tr>
+            <tr><td>OBJECT</td><td>Ajdahali carpet, Lampa carpet</td><td><code>edm:ProvidedCHO</code>, <code>crm:E22_Human-Made_Object</code></td></tr>
+            <tr><td>PERSON</td><td>Latif Karimov, Franz Janz</td><td><code>foaf:Person</code>, <code>crm:E21_Person</code></td></tr>
+            <tr><td>PLACE</td><td>Baku, Shusha, Juma Mosque, Baku Museum Center, new building</td><td><code>edm:Place</code>, <code>crm:E53_Place</code></td></tr>
+            <tr><td>EVENT</td><td>foundation (1967), relocation (1992), removal of the Shusha carpets (1992), opening of the new building (2014)</td><td><code>crm:E66_Formation</code>, <code>crm:E9_Move</code></td></tr>
+            <tr><td>CONCEPT</td><td>Azerbaijani carpet, Karabakh group, Azerbaijani carpet weaving</td><td><code>skos:Concept</code></td></tr>
+            <tr><td>SOURCE</td><td>the Wikipedia page and its 55 sources</td><td><code>fabio:WebPage</code>, <code>fabio:JournalArticle</code>…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="uri-production">
+      <p class="section-kicker">02 — URI production</p>
+      <h2>URI production</h2>
+      <p>Every resource of the dataset is identified by a URI built on one base namespace:</p>
+      <pre>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/</pre>
+      <p>The URIs follow three rules:</p>
+      <ul>
+        <li><strong>one path segment for the type</strong> of the resource: <code>person/</code>, <code>organization/</code>, <code>place/</code>, <code>object/</code>,
+          <code>event/</code>, <code>concept/</code>, <code>scheme/</code>, <code>timespan/</code>, <code>work/</code>, <code>bibl/</code>;</li>
+        <li><strong>the identifier is the <code>xml:id</code> of the entity in the TEI</strong>, written in lower case with hyphens and without dates or numbers that
+          could change (for example <code>person/karimov</code>, <code>place/juma-mosque</code>);</li>
+        <li><strong>resources created by the transformation</strong> take the identifier of the entity they depend on: the acquisition of the Lampa carpet is
+          <code>event/acquisition-lampa</code>, its period of creation <code>timespan/lampa</code>.</li>
+      </ul>
+      <p>The URIs are opaque and stable, and they are linked with <code>owl:sameAs</code> (or <code>skos:exactMatch</code> for concepts) to the URIs of the
+        same entities in Wikidata, VIAF, the Library of Congress, GND, GeoNames and Getty AAT. They identify the resources of the dataset; they are not
+        (yet) served as web pages.</p>
+<!--@URIS-START@-->
+<h4>The 20 core entities</h4>
+<div class="table-wrap"><table>
+<thead><tr><th>Entity</th><th>Type</th><th>URI</th></tr></thead>
+<tbody>
+<tr><td>Azerbaijani carpet</td><td>Concept</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet</code></td></tr>
+<tr><td>Karabakh group</td><td>Concept</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/grp-karabakh</code></td></tr>
+<tr><td>Azerbaijani carpet weaving</td><td>Concept</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving</code></td></tr>
+<tr><td>Latif Karimov</td><td>Person</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov</code></td></tr>
+<tr><td>Franz Janz</td><td>Person</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz</code></td></tr>
+<tr><td>Azerbaijan National Carpet Museum</td><td>Organisation</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm</code></td></tr>
+<tr><td>Shusha Museum of History</td><td>Organisation</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/shusha-museum</code></td></tr>
+<tr><td>Baku</td><td>Place</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku</code></td></tr>
+<tr><td>Juma Mosque</td><td>Place</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/juma-mosque</code></td></tr>
+<tr><td>Baku Museum Center</td><td>Place</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/museum-center</code></td></tr>
+<tr><td>New building of the Azerbaijan National Carpet Museum</td><td>Place</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building</code></td></tr>
+<tr><td>Shusha</td><td>Place</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha</code></td></tr>
+<tr><td>Collection of the Azerbaijan National Carpet Museum</td><td>Object</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection</code></td></tr>
+<tr><td>Carpets of the Shusha Museum of History</td><td>Object</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets</code></td></tr>
+<tr><td>Ajdahali (Dragon) carpet</td><td>Object</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ajdahali</code></td></tr>
+<tr><td>Lampa carpet</td><td>Object</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa</code></td></tr>
+<tr><td>Foundation of the Azerbaijan Carpet Museum</td><td>Event</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-foundation</code></td></tr>
+<tr><td>Relocation of the collection to the Baku Museum Center</td><td>Event</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-move-1992</code></td></tr>
+<tr><td>Opening of the new building on the Baku seafront</td><td>Event</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-opening-2014</code></td></tr>
+<tr><td>Removal of 600 carpets from the Shusha Museum of History</td><td>Event</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-shusha-evacuation</code></td></tr>
+</tbody></table></div>
+<h4>Supporting resources created by the transformation</h4>
+<div class="table-wrap"><table>
+<thead><tr><th>Resource</th><th>Type</th><th>URI</th></tr></thead>
+<tbody>
+<tr><td>Acquisition of the Ajdahali (Dragon) carpet</td><td>Acquisition (crm:E8)</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-ajdahali</code></td></tr>
+<tr><td>Acquisition of the Lampa carpet</td><td>Acquisition (crm:E8)</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-lampa</code></td></tr>
+<tr><td>Classification of Azerbaijani carpets by regional schools, elaborated by Latif Karimov</td><td>Concept scheme (skos:ConceptScheme)</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification</code></td></tr>
+<tr><td>Other subjects and concepts</td><td>Concept scheme (skos:ConceptScheme)</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects</code></td></tr>
+<tr><td>late 17th century</td><td>Time-span (edm:TimeSpan)</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali</code></td></tr>
+<tr><td>1930s</td><td>Time-span (edm:TimeSpan)</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa</code></td></tr>
+<tr><td>Azerbaijan Carpet Museum (Wikipedia article)</td><td>Source document</td><td><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/work/wikipedia-page</code></td></tr>
+</tbody></table></div>
+<!--@URIS-END@-->
+    </section>
+
+    <section id="items-description">
+      <p class="section-kicker">03 — Items description</p>
+      <h2>Items description</h2>
+      <p>The RDF triples (subject – predicate – object) that describe each of the 20 entities, as produced by the TEI → RDF transformation.
+        Each entity can be downloaded as a CSV file. <code>res:</code> stands for the base namespace of the project.</p>
+<!--@ITEMS-START@-->
+<div class="filters" role="group" aria-label="Filter by type"><button type="button" class="chip active" data-filter="all">All</button><button type="button" class="chip" data-filter="person">Person</button><button type="button" class="chip" data-filter="org">Organisation</button><button type="button" class="chip" data-filter="place">Place</button><button type="button" class="chip" data-filter="object">Object</button><button type="button" class="chip" data-filter="event">Event</button><button type="button" class="chip" data-filter="concept">Concept</button><a class="csv" href="output/items-description.csv" download>All triples (CSV)</a></div>
+<article class="item" id="item-azerbaijani-carpet" data-kind="concept">
+<header><span class="ent concept">Concept</span> <h4>Azerbaijani carpet</h4> <code>res:concept/azerbaijani-carpet</code> <a class="csv" href="output/items/azerbaijani-carpet.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:concept/azerbaijani-carpet</td><td>rdf:type</td><td><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></td></tr>
+<tr><td>res:concept/azerbaijani-carpet</td><td>skos:exactMatch</td><td><a href="http://vocab.getty.edu/aat/300244674">http://vocab.getty.edu/aat/300244674</a></td></tr>
+<tr><td>res:concept/azerbaijani-carpet</td><td>skos:exactMatch</td><td><a href="http://www.wikidata.org/entity/Q186413">wd:Q186413</a></td></tr>
+<tr><td>res:concept/azerbaijani-carpet</td><td>skos:inScheme</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification">res:scheme/karimov-classification</a></td></tr>
+<tr><td>res:concept/azerbaijani-carpet</td><td>skos:narrower</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/grp-karabakh">res:concept/grp-karabakh</a></td></tr>
+<tr><td>res:concept/azerbaijani-carpet</td><td>skos:prefLabel</td><td>&quot;Azerbaijani carpet&quot;@en</td></tr>
+<tr><td>res:concept/azerbaijani-carpet</td><td>skos:topConceptOf</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification">res:scheme/karimov-classification</a></td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-grp-karabakh" data-kind="concept">
+<header><span class="ent concept">Concept</span> <h4>Karabakh group</h4> <code>res:concept/grp-karabakh</code> <a class="csv" href="output/items/grp-karabakh.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:concept/grp-karabakh</td><td>rdf:type</td><td><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></td></tr>
+<tr><td>res:concept/grp-karabakh</td><td>skos:broader</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet">res:concept/azerbaijani-carpet</a></td></tr>
+<tr><td>res:concept/grp-karabakh</td><td>skos:exactMatch</td><td><a href="http://www.wikidata.org/entity/Q5114646">wd:Q5114646</a></td></tr>
+<tr><td>res:concept/grp-karabakh</td><td>skos:inScheme</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification">res:scheme/karimov-classification</a></td></tr>
+<tr><td>res:concept/grp-karabakh</td><td>skos:prefLabel</td><td>&quot;Karabakh group&quot;@en</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-carpet-weaving" data-kind="concept">
+<header><span class="ent concept">Concept</span> <h4>Azerbaijani carpet weaving</h4> <code>res:concept/carpet-weaving</code> <a class="csv" href="output/items/carpet-weaving.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:concept/carpet-weaving</td><td>rdf:type</td><td><a href="http://www.w3.org/2004/02/skos/core#Concept">skos:Concept</a></td></tr>
+<tr><td>res:concept/carpet-weaving</td><td>skos:exactMatch</td><td><a href="http://www.wikidata.org/entity/Q4203998">wd:Q4203998</a></td></tr>
+<tr><td>res:concept/carpet-weaving</td><td>skos:inScheme</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects">res:scheme/subjects</a></td></tr>
+<tr><td>res:concept/carpet-weaving</td><td>skos:prefLabel</td><td>&quot;Azerbaijani carpet weaving&quot;@en</td></tr>
+<tr><td>res:concept/carpet-weaving</td><td>skos:topConceptOf</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects">res:scheme/subjects</a></td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-karimov" data-kind="person">
+<header><span class="ent person">Person</span> <h4>Latif Karimov</h4> <code>res:person/karimov</code> <a class="csv" href="output/items/karimov.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:person/karimov</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E21_Person">crm:E21_Person</a></td></tr>
+<tr><td>res:person/karimov</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Agent">edm:Agent</a></td></tr>
+<tr><td>res:person/karimov</td><td>rdf:type</td><td><a href="http://xmlns.com/foaf/0.1/Person">foaf:Person</a></td></tr>
+<tr><td>res:person/karimov</td><td>rdfs:label</td><td>&quot;Latif Karimov&quot;@en</td></tr>
+<tr><td>res:person/karimov</td><td>foaf:gender</td><td>&quot;male&quot;</td></tr>
+<tr><td>res:person/karimov</td><td>foaf:name</td><td>&quot;Latif Karimov&quot;</td></tr>
+<tr><td>res:person/karimov</td><td>owl:sameAs</td><td><a href="http://id.loc.gov/authorities/names/n84159852">http://id.loc.gov/authorities/names/n84159852</a></td></tr>
+<tr><td>res:person/karimov</td><td>owl:sameAs</td><td><a href="http://viaf.org/viaf/39812506">http://viaf.org/viaf/39812506</a></td></tr>
+<tr><td>res:person/karimov</td><td>owl:sameAs</td><td><a href="https://d-nb.info/gnd/104346965">https://d-nb.info/gnd/104346965</a></td></tr>
+<tr><td>res:person/karimov</td><td>owl:sameAs</td><td><a href="http://www.wikidata.org/entity/Q4219598">wd:Q4219598</a></td></tr>
+<tr><td>res:person/karimov</td><td>schema:affiliation</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm">res:organization/ancm</a></td></tr>
+<tr><td>res:person/karimov</td><td>schema:birthDate</td><td>&quot;1906-11-04&quot;^^xsd:date</td></tr>
+<tr><td>res:person/karimov</td><td>schema:birthPlace</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha">res:place/shusha</a></td></tr>
+<tr><td>res:person/karimov</td><td>schema:deathDate</td><td>&quot;1991&quot;^^xsd:gYear</td></tr>
+<tr><td>res:person/karimov</td><td>schema:deathPlace</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku">res:place/baku</a></td></tr>
+<tr><td>res:person/karimov</td><td>schema:jobTitle</td><td>&quot;carpet designer, art historian&quot;@en</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-janz" data-kind="person">
+<header><span class="ent person">Person</span> <h4>Franz Janz</h4> <code>res:person/janz</code> <a class="csv" href="output/items/janz.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:person/janz</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E21_Person">crm:E21_Person</a></td></tr>
+<tr><td>res:person/janz</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Agent">edm:Agent</a></td></tr>
+<tr><td>res:person/janz</td><td>rdf:type</td><td><a href="http://xmlns.com/foaf/0.1/Person">foaf:Person</a></td></tr>
+<tr><td>res:person/janz</td><td>rdfs:label</td><td>&quot;Franz Janz&quot;@en</td></tr>
+<tr><td>res:person/janz</td><td>foaf:gender</td><td>&quot;male&quot;</td></tr>
+<tr><td>res:person/janz</td><td>foaf:name</td><td>&quot;Franz Janz&quot;</td></tr>
+<tr><td>res:person/janz</td><td>owl:sameAs</td><td><a href="http://www.wikidata.org/entity/Q117751882">wd:Q117751882</a></td></tr>
+<tr><td>res:person/janz</td><td>schema:jobTitle</td><td>&quot;architect&quot;@en</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-ancm" data-kind="org">
+<header><span class="ent org">Organisation</span> <h4>Azerbaijan National Carpet Museum</h4> <code>res:organization/ancm</code> <a class="csv" href="output/items/ancm.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:organization/ancm</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E74_Group">crm:E74_Group</a></td></tr>
+<tr><td>res:organization/ancm</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Agent">edm:Agent</a></td></tr>
+<tr><td>res:organization/ancm</td><td>rdf:type</td><td><a href="http://xmlns.com/foaf/0.1/Organization">foaf:Organization</a></td></tr>
+<tr><td>res:organization/ancm</td><td>rdf:type</td><td><a href="https://schema.org/Museum">schema:Museum</a></td></tr>
+<tr><td>res:organization/ancm</td><td>rdfs:label</td><td>&quot;Azerbaijan National Carpet Museum&quot;@en</td></tr>
+<tr><td>res:organization/ancm</td><td>crm:P109i_is_current_or_former_curator_of</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection">res:object/ancm-collection</a></td></tr>
+<tr><td>res:organization/ancm</td><td>dcterms:description</td><td>&quot;Museum in Baku displaying Azerbaijani carpets and rugs; the first carpet museum in the world.&quot;@en</td></tr>
+<tr><td>res:organization/ancm</td><td>dcterms:subject</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet">res:concept/azerbaijani-carpet</a></td></tr>
+<tr><td>res:organization/ancm</td><td>dcterms:subject</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving">res:concept/carpet-weaving</a></td></tr>
+<tr><td>res:organization/ancm</td><td>foaf:name</td><td>&quot;Azerbaijan National Carpet Museum&quot;</td></tr>
+<tr><td>res:organization/ancm</td><td>owl:sameAs</td><td><a href="http://id.loc.gov/authorities/names/no2013050084">http://id.loc.gov/authorities/names/no2013050084</a></td></tr>
+<tr><td>res:organization/ancm</td><td>owl:sameAs</td><td><a href="http://viaf.org/viaf/299708668">http://viaf.org/viaf/299708668</a></td></tr>
+<tr><td>res:organization/ancm</td><td>owl:sameAs</td><td><a href="http://www.wikidata.org/entity/Q1136822">wd:Q1136822</a></td></tr>
+<tr><td>res:organization/ancm</td><td>schema:location</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building">res:place/new-building</a></td></tr>
+<tr><td>res:organization/ancm</td><td>schema:url</td><td>&quot;https://azcarpetmuseum.az/&quot;^^xsd:anyURI</td></tr>
+<tr><td>res:organization/ancm</td><td>skos:altLabel</td><td>&quot;Azerbaijan Carpet Museum&quot;@en</td></tr>
+<tr><td>res:organization/ancm</td><td>skos:altLabel</td><td>&quot;Azərbaycan Milli Xalça Muzeyi&quot;@az</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-shusha-museum" data-kind="org">
+<header><span class="ent org">Organisation</span> <h4>Shusha Museum of History</h4> <code>res:organization/shusha-museum</code> <a class="csv" href="output/items/shusha-museum.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:organization/shusha-museum</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E74_Group">crm:E74_Group</a></td></tr>
+<tr><td>res:organization/shusha-museum</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Agent">edm:Agent</a></td></tr>
+<tr><td>res:organization/shusha-museum</td><td>rdf:type</td><td><a href="http://xmlns.com/foaf/0.1/Organization">foaf:Organization</a></td></tr>
+<tr><td>res:organization/shusha-museum</td><td>rdf:type</td><td><a href="https://schema.org/Museum">schema:Museum</a></td></tr>
+<tr><td>res:organization/shusha-museum</td><td>rdfs:label</td><td>&quot;Shusha Museum of History&quot;@en</td></tr>
+<tr><td>res:organization/shusha-museum</td><td>crm:P109i_is_current_or_former_curator_of</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets">res:object/shusha-carpets</a></td></tr>
+<tr><td>res:organization/shusha-museum</td><td>foaf:name</td><td>&quot;Shusha Museum of History&quot;</td></tr>
+<tr><td>res:organization/shusha-museum</td><td>owl:sameAs</td><td><a href="http://www.wikidata.org/entity/Q12130612">wd:Q12130612</a></td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-baku" data-kind="place">
+<header><span class="ent place">Place</span> <h4>Baku</h4> <code>res:place/baku</code> <a class="csv" href="output/items/baku.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:place/baku</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E53_Place">crm:E53_Place</a></td></tr>
+<tr><td>res:place/baku</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Place">edm:Place</a></td></tr>
+<tr><td>res:place/baku</td><td>rdf:type</td><td><a href="https://schema.org/City">schema:City</a></td></tr>
+<tr><td>res:place/baku</td><td>rdfs:label</td><td>&quot;Baku&quot;@en</td></tr>
+<tr><td>res:place/baku</td><td>geo:lat</td><td>&quot;40.3667&quot;^^xsd:decimal</td></tr>
+<tr><td>res:place/baku</td><td>geo:long</td><td>&quot;49.8352&quot;^^xsd:decimal</td></tr>
+<tr><td>res:place/baku</td><td>owl:sameAs</td><td><a href="http://id.loc.gov/authorities/names/n79110308">http://id.loc.gov/authorities/names/n79110308</a></td></tr>
+<tr><td>res:place/baku</td><td>owl:sameAs</td><td><a href="https://d-nb.info/gnd/4080246-2">https://d-nb.info/gnd/4080246-2</a></td></tr>
+<tr><td>res:place/baku</td><td>owl:sameAs</td><td><a href="https://sws.geonames.org/587081/">https://sws.geonames.org/587081/</a></td></tr>
+<tr><td>res:place/baku</td><td>owl:sameAs</td><td><a href="http://www.wikidata.org/entity/Q9248">wd:Q9248</a></td></tr>
+<tr><td>res:place/baku</td><td>skos:prefLabel</td><td>&quot;Baku&quot;@en</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-juma-mosque" data-kind="place">
+<header><span class="ent place">Place</span> <h4>Juma Mosque</h4> <code>res:place/juma-mosque</code> <a class="csv" href="output/items/juma-mosque.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:place/juma-mosque</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E53_Place">crm:E53_Place</a></td></tr>
+<tr><td>res:place/juma-mosque</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Place">edm:Place</a></td></tr>
+<tr><td>res:place/juma-mosque</td><td>rdf:type</td><td><a href="https://schema.org/LandmarksOrHistoricalBuildings">schema:LandmarksOrHistoricalBuildings</a></td></tr>
+<tr><td>res:place/juma-mosque</td><td>rdfs:label</td><td>&quot;Juma Mosque&quot;@en</td></tr>
+<tr><td>res:place/juma-mosque</td><td>owl:sameAs</td><td><a href="http://www.wikidata.org/entity/Q4160569">wd:Q4160569</a></td></tr>
+<tr><td>res:place/juma-mosque</td><td>schema:containedInPlace</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku">res:place/baku</a></td></tr>
+<tr><td>res:place/juma-mosque</td><td>skos:prefLabel</td><td>&quot;Juma Mosque&quot;@en</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-museum-center" data-kind="place">
+<header><span class="ent place">Place</span> <h4>Baku Museum Center</h4> <code>res:place/museum-center</code> <a class="csv" href="output/items/museum-center.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:place/museum-center</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E53_Place">crm:E53_Place</a></td></tr>
+<tr><td>res:place/museum-center</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Place">edm:Place</a></td></tr>
+<tr><td>res:place/museum-center</td><td>rdf:type</td><td><a href="https://schema.org/LandmarksOrHistoricalBuildings">schema:LandmarksOrHistoricalBuildings</a></td></tr>
+<tr><td>res:place/museum-center</td><td>rdfs:label</td><td>&quot;Baku Museum Center&quot;@en</td></tr>
+<tr><td>res:place/museum-center</td><td>owl:sameAs</td><td><a href="http://www.wikidata.org/entity/Q14942756">wd:Q14942756</a></td></tr>
+<tr><td>res:place/museum-center</td><td>schema:containedInPlace</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku">res:place/baku</a></td></tr>
+<tr><td>res:place/museum-center</td><td>skos:altLabel</td><td>&quot;Lenin Museum&quot;@en</td></tr>
+<tr><td>res:place/museum-center</td><td>skos:prefLabel</td><td>&quot;Baku Museum Center&quot;@en</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-new-building" data-kind="place">
+<header><span class="ent place">Place</span> <h4>New building of the Azerbaijan National Carpet Museum</h4> <code>res:place/new-building</code> <a class="csv" href="output/items/new-building.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:place/new-building</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E53_Place">crm:E53_Place</a></td></tr>
+<tr><td>res:place/new-building</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Place">edm:Place</a></td></tr>
+<tr><td>res:place/new-building</td><td>rdf:type</td><td><a href="https://schema.org/LandmarksOrHistoricalBuildings">schema:LandmarksOrHistoricalBuildings</a></td></tr>
+<tr><td>res:place/new-building</td><td>rdfs:label</td><td>&quot;New building of the Azerbaijan National Carpet Museum&quot;@en</td></tr>
+<tr><td>res:place/new-building</td><td>dcterms:creator</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz">res:person/janz</a></td></tr>
+<tr><td>res:place/new-building</td><td>geo:lat</td><td>&quot;40.359722&quot;^^xsd:decimal</td></tr>
+<tr><td>res:place/new-building</td><td>geo:long</td><td>&quot;49.835556&quot;^^xsd:decimal</td></tr>
+<tr><td>res:place/new-building</td><td>schema:address</td><td>&quot;Mikayil Huseynov Street 28Baku&quot;</td></tr>
+<tr><td>res:place/new-building</td><td>schema:containedInPlace</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku">res:place/baku</a></td></tr>
+<tr><td>res:place/new-building</td><td>skos:prefLabel</td><td>&quot;New building of the Azerbaijan National Carpet Museum&quot;@en</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-shusha" data-kind="place">
+<header><span class="ent place">Place</span> <h4>Shusha</h4> <code>res:place/shusha</code> <a class="csv" href="output/items/shusha.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:place/shusha</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E53_Place">crm:E53_Place</a></td></tr>
+<tr><td>res:place/shusha</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Place">edm:Place</a></td></tr>
+<tr><td>res:place/shusha</td><td>rdf:type</td><td><a href="https://schema.org/City">schema:City</a></td></tr>
+<tr><td>res:place/shusha</td><td>rdfs:label</td><td>&quot;Shusha&quot;@en</td></tr>
+<tr><td>res:place/shusha</td><td>owl:sameAs</td><td><a href="http://id.loc.gov/authorities/names/n87876123">http://id.loc.gov/authorities/names/n87876123</a></td></tr>
+<tr><td>res:place/shusha</td><td>owl:sameAs</td><td><a href="https://sws.geonames.org/147105/">https://sws.geonames.org/147105/</a></td></tr>
+<tr><td>res:place/shusha</td><td>owl:sameAs</td><td><a href="http://www.wikidata.org/entity/Q158903">wd:Q158903</a></td></tr>
+<tr><td>res:place/shusha</td><td>skos:prefLabel</td><td>&quot;Shusha&quot;@en</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-ancm-collection" data-kind="object">
+<header><span class="ent object">Object</span> <h4>Collection of the Azerbaijan National Carpet Museum</h4> <code>res:object/ancm-collection</code> <a class="csv" href="output/items/ancm-collection.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:object/ancm-collection</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E78_Curated_Holding">crm:E78_Curated_Holding</a></td></tr>
+<tr><td>res:object/ancm-collection</td><td>rdfs:label</td><td>&quot;Collection of the Azerbaijan National Carpet Museum&quot;@en</td></tr>
+<tr><td>res:object/ancm-collection</td><td>dcterms:description</td><td>&quot;More than 10,000 exhibits in seven collections: pile and flat-woven carpets, carpet products, artistic metalwork, textiles, costumes, embroidery, ceramics, glass, wood, paper and jewellery, from the Bronze Age to the 20th century.&quot;@en</td></tr>
+<tr><td>res:object/ancm-collection</td><td>dcterms:title</td><td>&quot;Collection of the Azerbaijan National Carpet Museum&quot;@en</td></tr>
+<tr><td>res:object/ancm-collection</td><td>wdt:P138</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov">res:person/karimov</a></td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-shusha-carpets" data-kind="object">
+<header><span class="ent object">Object</span> <h4>Carpets of the Shusha Museum of History</h4> <code>res:object/shusha-carpets</code> <a class="csv" href="output/items/shusha-carpets.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:object/shusha-carpets</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E78_Curated_Holding">crm:E78_Curated_Holding</a></td></tr>
+<tr><td>res:object/shusha-carpets</td><td>rdfs:label</td><td>&quot;Carpets of the Shusha Museum of History&quot;@en</td></tr>
+<tr><td>res:object/shusha-carpets</td><td>crm:P50_has_current_keeper</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm">res:organization/ancm</a></td></tr>
+<tr><td>res:object/shusha-carpets</td><td>dcterms:description</td><td>&quot;About 600 carpets moved out of the Shusha Museum of History in 1992.&quot;@en</td></tr>
+<tr><td>res:object/shusha-carpets</td><td>dcterms:title</td><td>&quot;Carpets of the Shusha Museum of History&quot;@en</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-ajdahali" data-kind="object">
+<header><span class="ent object">Object</span> <h4>Ajdahali (Dragon) carpet</h4> <code>res:object/ajdahali</code> <a class="csv" href="output/items/ajdahali.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:object/ajdahali</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object">crm:E22_Human-Made_Object</a></td></tr>
+<tr><td>res:object/ajdahali</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/ProvidedCHO">edm:ProvidedCHO</a></td></tr>
+<tr><td>res:object/ajdahali</td><td>rdfs:label</td><td>&quot;Ajdahali (Dragon) carpet&quot;@en</td></tr>
+<tr><td>res:object/ajdahali</td><td>crm:P46i_forms_part_of</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection">res:object/ancm-collection</a></td></tr>
+<tr><td>res:object/ajdahali</td><td>crm:P50_has_current_keeper</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm">res:organization/ancm</a></td></tr>
+<tr><td>res:object/ajdahali</td><td>dcterms:created</td><td>&quot;late 17th century&quot;@en</td></tr>
+<tr><td>res:object/ajdahali</td><td>dcterms:temporal</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali">res:timespan/ajdahali</a></td></tr>
+<tr><td>res:object/ajdahali</td><td>dcterms:title</td><td>&quot;Ajdahali (Dragon) carpet&quot;@en</td></tr>
+<tr><td>res:object/ajdahali</td><td>dcterms:type</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet">res:concept/azerbaijani-carpet</a></td></tr>
+<tr><td>res:object/ajdahali</td><td>dcterms:type</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/grp-karabakh">res:concept/grp-karabakh</a></td></tr>
+<tr><td>res:object/ajdahali</td><td>schema:locationCreated</td><td>[ rdf:type schema:Place ; schema:name &quot;Karabakh&quot;@en ]</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-lampa" data-kind="object">
+<header><span class="ent object">Object</span> <h4>Lampa carpet</h4> <code>res:object/lampa</code> <a class="csv" href="output/items/lampa.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:object/lampa</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E22_Human-Made_Object">crm:E22_Human-Made_Object</a></td></tr>
+<tr><td>res:object/lampa</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/ProvidedCHO">edm:ProvidedCHO</a></td></tr>
+<tr><td>res:object/lampa</td><td>rdfs:label</td><td>&quot;Lampa carpet&quot;@en</td></tr>
+<tr><td>res:object/lampa</td><td>crm:P46i_forms_part_of</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection">res:object/ancm-collection</a></td></tr>
+<tr><td>res:object/lampa</td><td>crm:P50_has_current_keeper</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm">res:organization/ancm</a></td></tr>
+<tr><td>res:object/lampa</td><td>dcterms:created</td><td>&quot;1930s&quot;@en</td></tr>
+<tr><td>res:object/lampa</td><td>dcterms:temporal</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa">res:timespan/lampa</a></td></tr>
+<tr><td>res:object/lampa</td><td>dcterms:title</td><td>&quot;Lampa carpet&quot;@en</td></tr>
+<tr><td>res:object/lampa</td><td>dcterms:type</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet">res:concept/azerbaijani-carpet</a></td></tr>
+<tr><td>res:object/lampa</td><td>schema:locationCreated</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha">res:place/shusha</a></td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-ev-foundation" data-kind="event">
+<header><span class="ent event">Event</span> <h4>Foundation of the Azerbaijan Carpet Museum</h4> <code>res:event/ev-foundation</code> <a class="csv" href="output/items/ev-foundation.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:event/ev-foundation</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E66_Formation">crm:E66_Formation</a></td></tr>
+<tr><td>res:event/ev-foundation</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Event">edm:Event</a></td></tr>
+<tr><td>res:event/ev-foundation</td><td>rdfs:label</td><td>&quot;Foundation of the Azerbaijan Carpet Museum&quot;@en</td></tr>
+<tr><td>res:event/ev-foundation</td><td>crm:P7_took_place_at</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/juma-mosque">res:place/juma-mosque</a></td></tr>
+<tr><td>res:event/ev-foundation</td><td>crm:P95_has_formed</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm">res:organization/ancm</a></td></tr>
+<tr><td>res:event/ev-foundation</td><td>dcterms:date</td><td>&quot;1967&quot;^^xsd:gYear</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-ev-move-1992" data-kind="event">
+<header><span class="ent event">Event</span> <h4>Relocation of the collection to the Baku Museum Center</h4> <code>res:event/ev-move-1992</code> <a class="csv" href="output/items/ev-move-1992.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:event/ev-move-1992</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E9_Move">crm:E9_Move</a></td></tr>
+<tr><td>res:event/ev-move-1992</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Event">edm:Event</a></td></tr>
+<tr><td>res:event/ev-move-1992</td><td>rdfs:label</td><td>&quot;Relocation of the collection to the Baku Museum Center&quot;@en</td></tr>
+<tr><td>res:event/ev-move-1992</td><td>crm:P25_moved</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection">res:object/ancm-collection</a></td></tr>
+<tr><td>res:event/ev-move-1992</td><td>crm:P26_moved_to</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/museum-center">res:place/museum-center</a></td></tr>
+<tr><td>res:event/ev-move-1992</td><td>crm:P27_moved_from</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/juma-mosque">res:place/juma-mosque</a></td></tr>
+<tr><td>res:event/ev-move-1992</td><td>dcterms:date</td><td>&quot;1992&quot;^^xsd:gYear</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-ev-opening-2014" data-kind="event">
+<header><span class="ent event">Event</span> <h4>Opening of the new building on the Baku seafront</h4> <code>res:event/ev-opening-2014</code> <a class="csv" href="output/items/ev-opening-2014.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:event/ev-opening-2014</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E9_Move">crm:E9_Move</a></td></tr>
+<tr><td>res:event/ev-opening-2014</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Event">edm:Event</a></td></tr>
+<tr><td>res:event/ev-opening-2014</td><td>rdfs:label</td><td>&quot;Opening of the new building on the Baku seafront&quot;@en</td></tr>
+<tr><td>res:event/ev-opening-2014</td><td>crm:P25_moved</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection">res:object/ancm-collection</a></td></tr>
+<tr><td>res:event/ev-opening-2014</td><td>crm:P26_moved_to</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building">res:place/new-building</a></td></tr>
+<tr><td>res:event/ev-opening-2014</td><td>crm:P27_moved_from</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/museum-center">res:place/museum-center</a></td></tr>
+<tr><td>res:event/ev-opening-2014</td><td>dcterms:date</td><td>&quot;2014-08-26&quot;^^xsd:date</td></tr>
+</tbody></table></div>
+</article>
+<article class="item" id="item-ev-shusha-evacuation" data-kind="event">
+<header><span class="ent event">Event</span> <h4>Removal of 600 carpets from the Shusha Museum of History</h4> <code>res:event/ev-shusha-evacuation</code> <a class="csv" href="output/items/ev-shusha-evacuation.csv" download>CSV</a></header>
+<div class="table-wrap"><table class="triples">
+<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>
+<tbody>
+<tr><td>res:event/ev-shusha-evacuation</td><td>rdf:type</td><td><a href="http://www.cidoc-crm.org/cidoc-crm/E9_Move">crm:E9_Move</a></td></tr>
+<tr><td>res:event/ev-shusha-evacuation</td><td>rdf:type</td><td><a href="http://www.europeana.eu/schemas/edm/Event">edm:Event</a></td></tr>
+<tr><td>res:event/ev-shusha-evacuation</td><td>rdfs:label</td><td>&quot;Removal of 600 carpets from the Shusha Museum of History&quot;@en</td></tr>
+<tr><td>res:event/ev-shusha-evacuation</td><td>crm:P14_carried_out_by</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/shusha-museum">res:organization/shusha-museum</a></td></tr>
+<tr><td>res:event/ev-shusha-evacuation</td><td>crm:P25_moved</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets">res:object/shusha-carpets</a></td></tr>
+<tr><td>res:event/ev-shusha-evacuation</td><td>crm:P26_moved_to</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku">res:place/baku</a></td></tr>
+<tr><td>res:event/ev-shusha-evacuation</td><td>crm:P27_moved_from</td><td><a href="https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha">res:place/shusha</a></td></tr>
+<tr><td>res:event/ev-shusha-evacuation</td><td>dcterms:date</td><td>&quot;1992&quot;^^xsd:gYear</td></tr>
+</tbody></table></div>
+</article>
+<!--@ITEMS-END@-->
+    </section>
+
+
+    <section id="tei">
+      <p class="section-kicker">04 — TEI encoding</p>
+      <h2>TEI encoding</h2>
+      <p>The file <a href="tei/carpet-museum.xml"><code>tei/carpet-museum.xml</code></a> contains the whole text of the page (revision 1378031691) with:</p>
+      <ul>
+        <li><strong>44 annotations</strong> of the 20 core entities in the text: <code>&lt;persName&gt;</code>, <code>&lt;orgName&gt;</code>, <code>&lt;placeName&gt;</code>, <code>&lt;objectName&gt;</code>,
+          <code>&lt;rs type="event"&gt;</code>, each with a <code>@ref</code> pointing to its description; the other names are left as plain text;</li>
+        <li><strong>concepts</strong> annotated with <code>&lt;term&gt;</code> and organised in two <code>&lt;taxonomy&gt;</code> elements (Karimov's classification, subjects);</li>
+        <li><strong>textual phenomena</strong>: 55 normalised <code>&lt;date&gt;</code>s, numbers (<code>&lt;num&gt;</code>), <strong>6 quotations</strong>
+          (<code>&lt;cit&gt;</code>/<code>&lt;quote&gt;</code>) and <strong>86 citations</strong> (<code>&lt;ptr type="citation"&gt;</code>) pointing to the bibliography;</li>
+        <li>a <code>&lt;standOff&gt;</code> with <code>&lt;listPerson&gt;</code>, <code>&lt;listOrg&gt;</code>, <code>&lt;listPlace&gt;</code>, <code>&lt;listObject&gt;</code>, <code>&lt;listEvent&gt;</code> and
+          <code>&lt;listBibl&gt;</code> (55 <code>&lt;biblStruct&gt;</code>), where the entities are reconciled with <code>&lt;idno&gt;</code>s from Wikidata, VIAF, LC, GND, GeoNames and Getty AAT (11 of the 20 have an authority record);</li>
+        <li>a <code>&lt;listRelation&gt;</code> of <strong>30 relations</strong> that encodes the ontology: every <code>@ref</code> is a property of an existing vocabulary,
+          declared with <code>&lt;listPrefixDef&gt;</code> in the header.</li>
+      </ul>
+<pre><span class="c">&lt;!-- in the text --&gt;</span>
+<span class="t">&lt;p&gt;</span>…the <span class="t">&lt;objectName</span> <span class="k">ref</span>=<span class="s">"#lampa"</span><span class="t">&gt;</span>Lampa carpet<span class="t">&lt;/objectName&gt;</span>, originally woven in
+<span class="t">&lt;placeName</span> <span class="k">ref</span>=<span class="s">"#shusha"</span><span class="t">&gt;</span>Shusha<span class="t">&lt;/placeName&gt;</span> during the <span class="t">&lt;date</span> <span class="k">notBefore</span>=<span class="s">"1930"</span> <span class="k">notAfter</span>=<span class="s">"1939"</span><span class="t">&gt;</span>1930s<span class="t">&lt;/date&gt;</span>.<span class="t">&lt;ptr</span> <span class="k">type</span>=<span class="s">"citation"</span> <span class="k">target</span>=<span class="s">"#b54"</span><span class="t">/&gt;</span>
+
+<span class="c">&lt;!-- in the standOff --&gt;</span>
+<span class="t">&lt;person</span> <span class="k">xml:id</span>=<span class="s">"karimov"</span> <span class="k">sex</span>=<span class="s">"M"</span><span class="t">&gt;</span>
+  <span class="t">&lt;persName&gt;</span>Latif Karimov<span class="t">&lt;/persName&gt;</span>
+  <span class="t">&lt;birth</span> <span class="k">when</span>=<span class="s">"1906-11-04"</span><span class="t">&gt;&lt;placeName</span> <span class="k">ref</span>=<span class="s">"#shusha"</span><span class="t">&gt;</span>Shusha<span class="t">&lt;/placeName&gt;&lt;/birth&gt;</span>
+  <span class="t">&lt;idno</span> <span class="k">type</span>=<span class="s">"Wikidata"</span><span class="t">&gt;</span>Q4219598<span class="t">&lt;/idno&gt;</span>
+  <span class="t">&lt;idno</span> <span class="k">type</span>=<span class="s">"VIAF"</span><span class="t">&gt;</span>39812506<span class="t">&lt;/idno&gt;</span>
+<span class="t">&lt;/person&gt;</span>
+
+<span class="c">&lt;!-- in the listRelation --&gt;</span>
+<span class="t">&lt;relation</span> <span class="k">name</span>=<span class="s">"collection-named-after"</span> <span class="k">ref</span>=<span class="s">"wdt:P138"</span> <span class="k">active</span>=<span class="s">"#ancm-collection"</span> <span class="k">passive</span>=<span class="s">"#karimov"</span><span class="t">/&gt;</span></pre>
+      <p class="note"><strong>Validation:</strong> the document is valid against the official TEI P5 RELAX NG schema
+        <a href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng"><code>tei_all.rng</code></a> (checked with <code>lxml</code>).</p>
+      <p class="note">The bibliography was extracted from the citation templates of the Wikipedia source by a helper script
+        (<a href="scripts/helpers/build_listbibl.py">build_listbibl.py</a>) so that the 55 references are complete and consistent; ids <code>b01–b55</code> follow the order of first citation.</p>
+    </section>
+
+    <section id="html">
+      <p class="section-kicker">05 — TEI encoding</p>
+      <h2>TEI → HTML transformation</h2>
+      <div class="grid-2">
+        <div>
+          <p>The XSLT 1.0 stylesheet <a href="xslt/tei2html.xsl"><code>xslt/tei2html.xsl</code></a> is applied by the Python script
+            <a href="scripts/tei2html.py"><code>scripts/tei2html.py</code></a> (library <code>lxml</code>). It produces
+            <a href="output/carpet-museum.html"><code>output/carpet-museum.html</code></a>, which shows:</p>
+          <ul>
+            <li>the article with every annotation highlighted by type, with filters to show or hide them;</li>
+            <li>tooltips and links from each mention to its entity card;</li>
+            <li>an <strong>index of entities</strong> with links to the authority files;</li>
+            <li>the table of the <strong>encoded relations</strong>;</li>
+            <li>the numbered <strong>references</strong>, linked from the citation marks in the text.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3 style="margin-top:0">Try it</h3>
+          <p>Open the <a href="output/carpet-museum.html">annotated text</a> and click on a coloured name.</p>
+          <p><span class="ent person">people</span> <span class="ent org">organisations</span> <span class="ent place">places</span>
+            <span class="ent object">objects</span> <span class="ent event">events</span> <span class="ent concept">concepts</span>
+            <span class="ent date">dates</span> <q class="ent quote">quotations</q></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rdf">
+      <p class="section-kicker">06 — RDF production</p>
+      <h2>RDF production</h2>
+      <p>The script <a href="scripts/tei2rdf.py"><code>scripts/tei2rdf.py</code></a> (library <code>rdflib</code>) reads the TEI and builds the RDF dataset for the
+        whole set of entities and relations of the ontology:</p>
+      <ul>
+        <li>each entity of the <code>&lt;standOff&gt;</code> gets a URI <code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/{type}/{xml:id}</code> and its classes;</li>
+        <li>names, dates (typed as <code>xsd:date</code>, <code>xsd:gYearMonth</code>, <code>xsd:gYear</code>), coordinates and descriptions become literals;</li>
+        <li><code>&lt;idno&gt;</code>s become <code>owl:sameAs</code> / <code>skos:exactMatch</code> links (23 links to external datasets);</li>
+        <li>each <code>&lt;relation&gt;</code> becomes one triple for every active–passive pair, with the property expanded from the TEI prefix declarations;</li>
+        <li>the acquisitions of the carpets become <code>crm:E8_Acquisition</code> events; the article cites all its sources and mentions all annotated entities.</li>
+      </ul>
+      <div class="stats">
+        <div class="stat"><b>698</b><span>triples</span></div>
+        <div class="stat"><b>116</b><span>resources</span></div>
+        <div class="stat"><b>23</b><span>external links</span></div>
+        <div class="stat"><b>20</b><span>core entities</span></div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="output/carpet-museum.ttl">Turtle</a>
+        <a class="btn ghost" href="output/carpet-museum.jsonld">JSON-LD</a>
+        <a class="btn ghost" href="output/carpet-museum.rdf">RDF/XML</a>
+      </div>
+<pre><span class="t">res:object/ajdahali</span> a <span class="k">crm:E22_Human-Made_Object</span>, <span class="k">edm:ProvidedCHO</span> ;
+    <span class="k">dcterms:title</span> <span class="s">"Ajdahali (Dragon) carpet"@en</span> ;
+    <span class="k">dcterms:type</span> <span class="t">res:concept/grp-karabakh</span>, <span class="t">res:concept/azerbaijani-carpet</span> ;
+    <span class="k">dcterms:temporal</span> <span class="t">res:timespan/ajdahali</span> ;
+    <span class="k">schema:locationCreated</span> [ a <span class="k">schema:Place</span> ; <span class="k">schema:name</span> <span class="s">"Karabakh"@en</span> ] ;
+    <span class="k">crm:P46i_forms_part_of</span> <span class="t">res:object/ancm-collection</span> ;
+    <span class="k">crm:P50_has_current_keeper</span> <span class="t">res:organization/ancm</span> .
+
+<span class="t">res:event/acquisition-ajdahali</span> a <span class="k">crm:E8_Acquisition</span>, <span class="k">edm:Event</span> ;
+    <span class="k">dcterms:date</span> <span class="s">"2013"^^xsd:gYear</span> ;
+    <span class="k">crm:P24_transferred_title_of</span> <span class="t">res:object/ajdahali</span> ;
+    <span class="k">dcterms:description</span> <span class="s">"Donated by Beverly Schiltz from the collection of Grover Schiltz."@en</span> ;
+    <span class="k">crm:P22_transferred_title_to</span> <span class="t">res:organization/ancm</span> .
+
+<span class="t">res:person/karimov</span> a <span class="k">foaf:Person</span>, <span class="k">edm:Agent</span>, <span class="k">crm:E21_Person</span> ;
+    <span class="k">foaf:name</span> <span class="s">"Latif Karimov"</span> ;
+    <span class="k">schema:birthDate</span> <span class="s">"1906-11-04"^^xsd:date</span> ; <span class="k">schema:birthPlace</span> <span class="t">res:place/shusha</span> ;
+    <span class="k">owl:sameAs</span> <span class="t">wd:Q4219598</span>, <span class="t">&lt;http://viaf.org/viaf/39812506&gt;</span>, <span class="t">&lt;http://id.loc.gov/authorities/names/n84159852&gt;</span> .</pre>
+
+      <h3>Querying the data (SPARQL)</h3>
+      <p>The queries are in the <a href="https://github.com/elnaragasanov-cloud/azerbaijan-carpet-museum-lod/tree/main/queries"><code>queries/</code></a> folder and can be run with <code>py scripts/run_queries.py</code>.</p>
+
+      <p><strong>Q1 – History of the museum and of its collection</strong> (formation and moves, with dates and places):</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Date</th><th>Event</th><th>What</th><th>From</th><th>To / at</th></tr></thead>
+          <tbody>
+            <tr><td>1967</td><td>Foundation of the museum</td><td>Azerbaijan National Carpet Museum</td><td></td><td>Juma Mosque</td></tr>
+            <tr><td>1992</td><td>Relocation of the collection</td><td>Collection of the museum</td><td>Juma Mosque</td><td>Baku Museum Center</td></tr>
+            <tr><td>1992</td><td>Removal of 600 carpets from the Shusha Museum of History</td><td>Carpets of the Shusha museum</td><td>Shusha</td><td>Baku</td></tr>
+            <tr><td>2014-08-26</td><td>Opening of the new building</td><td>Collection of the museum</td><td>Baku Museum Center</td><td>New building</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.2rem">
+        <div>
+          <p><strong>Q2 – The carpets</strong> (date and place of creation, group of Karimov's classification, acquisition)</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Carpet</th><th>Made</th><th>In</th><th>Type</th><th>Acquired</th></tr></thead>
+              <tbody>
+                <tr><td>Ajdahali (Dragon) carpet</td><td>1675–1699</td><td>Karabakh</td><td>Karabakh group</td><td>2013</td></tr>
+                <tr><td>Lampa carpet</td><td>1930–1939</td><td>Shusha</td><td>Azerbaijani carpet</td><td>2022-07</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <p><strong>Q4 – Links to authority files</strong></p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Authority</th><th>Links</th></tr></thead>
+              <tbody>
+                <tr><td>Wikidata</td><td>11</td></tr>
+                <tr><td>Library of Congress</td><td>4</td></tr>
+                <tr><td>VIAF</td><td>2</td></tr>
+                <tr><td>GND</td><td>2</td></tr>
+                <tr><td>GeoNames</td><td>2</td></tr>
+                <tr><td>Getty AAT</td><td>1</td></tr>
+                <tr><td>DOI</td><td>1</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <p><strong>Q3 – Everything connected to Shusha</strong>: Latif Karimov (<code>schema:birthPlace</code>), the Lampa carpet (<code>schema:locationCreated</code>),
+        the removal of 600 carpets from the Shusha Museum of History (<code>crm:P27_moved_from</code>)
+        and the Wikipedia article (<code>schema:mentions</code>). The query shows how the model links people, objects and events through a place.</p>
+    </section>
+
+    <section id="files">
+      <p class="section-kicker">07 — Files</p>
+      <h2>Files and reproducibility</h2>
+      <ul class="files">
+        <li><code>source/wikitext.txt</code><span>the Wikipedia source (wikitext) of revision 1378031691</span></li>
+        <li><code>models/theoretical-model.svg</code><span>theoretical model (mind map)</span></li>
+        <li><code>models/conceptual-model-graffoo.svg</code><span>conceptual model (Graffoo)</span></li>
+        <li><code>models/er-model.svg</code><span>E/R model</span></li>
+        <li><code>tei/carpet-museum.xml</code><span>the TEI document</span></li>
+        <li><code>xslt/tei2html.xsl</code><span>XSLT stylesheet TEI → HTML</span></li>
+        <li><code>scripts/tei2html.py</code><span>applies the XSLT → <code>output/carpet-museum.html</code></span></li>
+        <li><code>scripts/tei2rdf.py</code><span>TEI → RDF → <code>output/carpet-museum.ttl</code>, <code>.jsonld</code>, <code>.rdf</code></span></li>
+        <li><code>queries/*.rq</code>, <code>scripts/run_queries.py</code><span>SPARQL queries on the dataset</span></li>
+        <li><code>scripts/build_pages.py</code><span>writes the URI list and the items description of this page from the RDF</span></li>
+        <li><code>scripts/helpers/</code><span>helpers used while building the project: bibliography extraction, reduction to the 20 core entities, diagram drawing</span></li>
+      </ul>
+      <p>To rebuild everything (Python 3 with <code>lxml</code> and <code>rdflib</code>):</p>
+<pre>pip install lxml rdflib
+python scripts/tei2html.py
+python scripts/tei2rdf.py
+python scripts/run_queries.py
+python scripts/build_pages.py</pre>
+      <h3>Notes</h3>
+      <p class="note">The text of Wikipedia is reused under the <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> licence, and so is this encoding.
+        The section “Ideological background” of the page reports the interpretation of a peer-reviewed article; in the encoding it is kept as quotations
+        attributed to their source (<code>cito:includesQuotationFrom</code>), so that the data distinguish what the page states from what the article argues.
+        Entities without an authority record (the new building, the collections, the carpets and the events) are identified by the project's own URIs.</p>
+      <p class="note">Photo of the building: Presidential Press and Information Office of Azerbaijan (26 August 2014), licensed under
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, from
+        <a href="https://commons.wikimedia.org/wiki/File:Az%C9%99rbaycan_xal%C3%A7a_muzeyi.jpg">Wikimedia Commons</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Azerbaijan National Carpet Museum – Linked Open Data Project · Information Science &amp; Cultural Heritage, University of Bologna</p>
+  </footer>
+  <script>
+    document.querySelectorAll('.filters .chip').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.filters .chip').forEach(function (x) { x.classList.toggle('active', x === b); });
+        var f = b.dataset.filter;
+        document.querySelectorAll('.item').forEach(function (it) { it.hidden = f !== 'all' && it.dataset.kind !== f; });
+      });
+    });
+  </script>
+</body>
+</html>

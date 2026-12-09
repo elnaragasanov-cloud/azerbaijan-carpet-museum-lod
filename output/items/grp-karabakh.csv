@@ -1,0 +1,6 @@
+subject,predicate,object
+res:concept/grp-karabakh,rdf:type,skos:Concept
+res:concept/grp-karabakh,skos:broader,res:concept/azerbaijani-carpet
+res:concept/grp-karabakh,skos:exactMatch,wd:Q5114646
+res:concept/grp-karabakh,skos:inScheme,res:scheme/karimov-classification
+res:concept/grp-karabakh,skos:prefLabel,"""Karabakh group""@en"

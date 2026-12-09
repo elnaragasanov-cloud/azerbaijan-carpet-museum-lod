@@ -1,0 +1,9 @@
+subject,predicate,object
+res:event/ev-shusha-evacuation,rdf:type,crm:E9_Move
+res:event/ev-shusha-evacuation,rdf:type,edm:Event
+res:event/ev-shusha-evacuation,rdfs:label,"""Removal of 600 carpets from the Shusha Museum of History""@en"
+res:event/ev-shusha-evacuation,crm:P14_carried_out_by,res:organization/shusha-museum
+res:event/ev-shusha-evacuation,crm:P25_moved,res:object/shusha-carpets
+res:event/ev-shusha-evacuation,crm:P26_moved_to,res:place/baku
+res:event/ev-shusha-evacuation,crm:P27_moved_from,res:place/shusha
+res:event/ev-shusha-evacuation,dcterms:date,"""1992""^^xsd:gYear"

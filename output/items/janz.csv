@@ -1,0 +1,9 @@
+subject,predicate,object
+res:person/janz,rdf:type,crm:E21_Person
+res:person/janz,rdf:type,edm:Agent
+res:person/janz,rdf:type,foaf:Person
+res:person/janz,rdfs:label,"""Franz Janz""@en"
+res:person/janz,foaf:gender,"""male"""
+res:person/janz,foaf:name,"""Franz Janz"""
+res:person/janz,owl:sameAs,wd:Q117751882
+res:person/janz,schema:jobTitle,"""architect""@en"

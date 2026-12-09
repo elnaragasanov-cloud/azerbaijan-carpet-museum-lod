@@ -1,0 +1,8 @@
+subject,predicate,object
+res:concept/azerbaijani-carpet,rdf:type,skos:Concept
+res:concept/azerbaijani-carpet,skos:exactMatch,http://vocab.getty.edu/aat/300244674
+res:concept/azerbaijani-carpet,skos:exactMatch,wd:Q186413
+res:concept/azerbaijani-carpet,skos:inScheme,res:scheme/karimov-classification
+res:concept/azerbaijani-carpet,skos:narrower,res:concept/grp-karabakh
+res:concept/azerbaijani-carpet,skos:prefLabel,"""Azerbaijani carpet""@en"
+res:concept/azerbaijani-carpet,skos:topConceptOf,res:scheme/karimov-classification

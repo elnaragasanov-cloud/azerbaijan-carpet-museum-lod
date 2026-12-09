@@ -1,0 +1,12 @@
+subject,predicate,object
+res:object/ajdahali,rdf:type,crm:E22_Human-Made_Object
+res:object/ajdahali,rdf:type,edm:ProvidedCHO
+res:object/ajdahali,rdfs:label,"""Ajdahali (Dragon) carpet""@en"
+res:object/ajdahali,crm:P46i_forms_part_of,res:object/ancm-collection
+res:object/ajdahali,crm:P50_has_current_keeper,res:organization/ancm
+res:object/ajdahali,dcterms:created,"""late 17th century""@en"
+res:object/ajdahali,dcterms:temporal,res:timespan/ajdahali
+res:object/ajdahali,dcterms:title,"""Ajdahali (Dragon) carpet""@en"
+res:object/ajdahali,dcterms:type,res:concept/azerbaijani-carpet
+res:object/ajdahali,dcterms:type,res:concept/grp-karabakh
+res:object/ajdahali,schema:locationCreated,"[ rdf:type schema:Place ; schema:name ""Karabakh""@en ]"

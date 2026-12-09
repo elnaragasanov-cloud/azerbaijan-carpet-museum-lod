@@ -2,6 +2,7 @@
 
 * models/theoretical-model.svg      – mind map of the theoretical model (natural language)
 * models/conceptual-model-graffoo.svg – the conceptual model in Graffoo notation
+* models/er-model.svg               – the E/R model (Chen notation)
 
 Usage:  py scripts/helpers/draw_diagrams.py
 """
@@ -355,8 +356,89 @@ def draw_graffoo():
     (OUT / "conceptual-model-graffoo.svg").write_text("\n".join(out), encoding="utf-8")
 
 
+# =====================================================================
+# 3. E/R model (Chen notation: entities, relationships, cardinalities)
+# =====================================================================
+ER_W = 220
+# name -> (centre x, top y, attributes); the first attribute is the primary key
+ER_ENTITIES = {
+    "PERSON": (230, 90, ["id", "name", "birth date", "death date", "occupation"]),
+    "COLLECTION": (750, 90, ["id", "name", "description", "size"]),
+    "OBJECT": (1270, 90, ["id", "title", "date of creation", "type", "description"]),
+    "PLACE": (230, 420, ["id", "name", "type", "address", "coordinates"]),
+    "MUSEUM": (750, 420, ["id", "name", "other names", "foundation date", "website"]),
+    "CONCEPT": (1270, 420, ["id", "label", "concept scheme", "broader concept"]),
+    "EVENT": (750, 760, ["id", "label", "type", "date"]),
+    "SOURCE": (1270, 760, ["id", "title", "author", "date", "URL"]),
+}
+# (name, polyline points from A to B, card A, card B, diamond centre, relationship attribute)
+ER_RELS = [
+    ("named after", [(640, 150), (340, 150)], "N", "1", (490, 150), None),
+    ("includes", [(860, 150), (1160, 150)], "1", "N", (1010, 150), None),
+    ("keeps", [(750, 420), (750, 210)], "1", "N", (750, 315), None),
+    ("born in", [(230, 230), (230, 420)], "N", "1", (230, 325), None),
+    ("located in", [(640, 490), (340, 490)], "N", "1", (490, 490), None),
+    ("has type", [(1270, 230), (1270, 420)], "N", "M", (1270, 325), None),
+    ("is about", [(860, 490), (1160, 490)], "N", "M", (1010, 490), None),
+    ("acquired by", [(1180, 230), (840, 420)], "N", "1", (1010, 325), "date"),
+    ("made in", [(1380, 160), (1460, 160), (1460, 960), (230, 960), (230, 560)], "N", "1", (1460, 660), None),
+    ("founds", [(750, 760), (750, 560)], "1", "1", (750, 660), None),
+    ("moves", [(860, 800), (930, 800), (930, 190), (860, 190)], "N", "1", (930, 255), None),
+    ("takes place at", [(640, 830), (330, 560)], "N", "M", (485, 695), None),
+    ("describes", [(1160, 820), (840, 560)], "N", "M", (1000, 690), None),
+]
+
+
+def er_box(name):
+    cx, top, attrs = ER_ENTITIES[name]
+    return cx - ER_W / 2, top, ER_W, 34 + 20 * len(attrs) + 8
+
+
+def draw_er():
+    W, H = 1540, 990
+    garnet, beige, ink = "#6e1a2c", "#e8d6b8", "#2b1a1d"
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="{FONT}">',
+           f'<rect width="{W}" height="{H}" fill="#fbf6ec"/>',
+           f'<text x="24" y="40" font-size="20" font-weight="700" fill="{garnet}">E/R model – Azerbaijan National Carpet Museum</text>',
+           '<text x="24" y="62" font-size="12.5" fill="#6e5a55">Chen notation: rectangles are entities, diamonds relationships; 1 / N / M are the cardinalities; PK = primary key</text>']
+    lines, diamonds, cards = [], [], []
+    for name, pts, ca, cb, (dx, dy), attr in ER_RELS:
+        d = "M" + " L".join(f"{x} {y}" for x, y in pts)
+        lines.append(f'<path d="{d}" fill="none" stroke="{ink}" stroke-width="1.5"/>')
+        hw = text_width(name, 12) / 2 + 22
+        diamonds.append(f'<polygon points="{dx - hw},{dy} {dx},{dy - 22} {dx + hw},{dy} {dx},{dy + 22}" fill="{beige}" stroke="{garnet}" stroke-width="1.6"/>')
+        diamonds.append(f'<text x="{dx}" y="{dy + 4}" text-anchor="middle" font-size="12" font-style="italic" fill="{ink}">{escape(name)}</text>')
+        if attr:
+            diamonds.append(f'<line x1="{dx}" y1="{dy + 22}" x2="{dx}" y2="{dy + 40}" stroke="{garnet}"/>')
+            diamonds.append(f'<ellipse cx="{dx}" cy="{dy + 52}" rx="30" ry="12" fill="#fff" stroke="{garnet}"/>')
+            diamonds.append(f'<text x="{dx}" y="{dy + 56}" text-anchor="middle" font-size="11" fill="{ink}">{attr}</text>')
+        # cardinalities near both ends, beside the line
+        for (x0, y0), (x1, y1), c in ((pts[0], pts[1], ca), (pts[-1], pts[-2], cb)):
+            vx, vy = x1 - x0, y1 - y0
+            n = math.hypot(vx, vy)
+            px, py = x0 + vx / n * 18, y0 + vy / n * 18
+            ox, oy = -vy / n * 11, vx / n * 11
+            cards.append(f'<text x="{px + ox:.0f}" y="{py + oy + 5:.0f}" text-anchor="middle" font-size="14" font-weight="700" fill="{garnet}">{c}</text>')
+    boxes = []
+    for name, (cx, top, attrs) in ER_ENTITIES.items():
+        x, y, w, h = er_box(name)
+        boxes.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="#fff" stroke="{garnet}" stroke-width="1.8"/>')
+        boxes.append(f'<path d="M{x} {y + 6} a6 6 0 0 1 6 -6 h{w - 12} a6 6 0 0 1 6 6 v28 h-{w} z" fill="{garnet}"/>')
+        boxes.append(f'<text x="{cx}" y="{y + 22}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" letter-spacing=".05em">{name}</text>')
+        for i, a in enumerate(attrs):
+            ty = y + 54 + 20 * i
+            if i == 0:
+                boxes.append(f'<text x="{x + 14}" y="{ty}" font-size="12.5" font-weight="700" text-decoration="underline" fill="{ink}">{a}</text>')
+                boxes.append(f'<text x="{x + w - 12}" y="{ty}" text-anchor="end" font-size="10.5" fill="#6e5a55" font-family="{MONO}">PK</text>')
+            else:
+                boxes.append(f'<text x="{x + 14}" y="{ty}" font-size="12.5" fill="{ink}">{a}</text>')
+    out += lines + boxes + diamonds + cards + ["</svg>"]
+    (OUT / "er-model.svg").write_text("\n".join(out), encoding="utf-8")
+
+
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     draw_mindmap()
     draw_graffoo()
+    draw_er()
     print("diagrams written to", OUT)

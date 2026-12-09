@@ -1,0 +1,11 @@
+subject,predicate,object
+res:place/new-building,rdf:type,crm:E53_Place
+res:place/new-building,rdf:type,edm:Place
+res:place/new-building,rdf:type,schema:LandmarksOrHistoricalBuildings
+res:place/new-building,rdfs:label,"""New building of the Azerbaijan National Carpet Museum""@en"
+res:place/new-building,dcterms:creator,res:person/janz
+res:place/new-building,geo:lat,"""40.359722""^^xsd:decimal"
+res:place/new-building,geo:long,"""49.835556""^^xsd:decimal"
+res:place/new-building,schema:address,"""Mikayil Huseynov Street 28Baku"""
+res:place/new-building,schema:containedInPlace,res:place/baku
+res:place/new-building,skos:prefLabel,"""New building of the Azerbaijan National Carpet Museum""@en"

@@ -1,0 +1,11 @@
+subject,predicate,object
+res:object/lampa,rdf:type,crm:E22_Human-Made_Object
+res:object/lampa,rdf:type,edm:ProvidedCHO
+res:object/lampa,rdfs:label,"""Lampa carpet""@en"
+res:object/lampa,crm:P46i_forms_part_of,res:object/ancm-collection
+res:object/lampa,crm:P50_has_current_keeper,res:organization/ancm
+res:object/lampa,dcterms:created,"""1930s""@en"
+res:object/lampa,dcterms:temporal,res:timespan/lampa
+res:object/lampa,dcterms:title,"""Lampa carpet""@en"
+res:object/lampa,dcterms:type,res:concept/azerbaijani-carpet
+res:object/lampa,schema:locationCreated,res:place/shusha

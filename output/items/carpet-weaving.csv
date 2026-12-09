@@ -1,0 +1,6 @@
+subject,predicate,object
+res:concept/carpet-weaving,rdf:type,skos:Concept
+res:concept/carpet-weaving,skos:exactMatch,wd:Q4203998
+res:concept/carpet-weaving,skos:inScheme,res:scheme/subjects
+res:concept/carpet-weaving,skos:prefLabel,"""Azerbaijani carpet weaving""@en"
+res:concept/carpet-weaving,skos:topConceptOf,res:scheme/subjects

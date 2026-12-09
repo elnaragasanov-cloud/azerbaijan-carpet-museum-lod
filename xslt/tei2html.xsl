@@ -94,12 +94,11 @@
       <body class="tei-view">
         <header class="site-header">
           <a class="brand" href="../index.html">Azerbaijan National Carpet Museum <span>· LOD project</span></a>
-          <nav>
-            <a href="#article">Article</a>
-            <a href="#entities">Entities</a>
-            <a href="#relations">Relations</a>
-            <a href="#references">References</a>
-            <a href="../index.html">← Report</a>
+          <nav aria-label="Main">
+            <a href="../index.html">Home</a>
+            <a href="../knowledge-organization.html">Knowledge Organization</a>
+            <a href="../knowledge-representation.html" aria-current="page">Knowledge Representation</a>
+            <a href="../contacts.html">Contacts</a>
           </nav>
         </header>
 
@@ -112,6 +111,13 @@
               revision <xsl:value-of select="//tei:sourceDesc//tei:idno[@type='revision']"/>
               (<xsl:value-of select="//tei:sourceDesc//tei:date"/>).
               Licence: <a href="{//tei:licence/@target}">CC BY-SA 4.0</a>.
+            </p>
+            <p class="actions">
+              <a class="btn ghost" href="#article">Article</a>
+              <a class="btn ghost" href="#entities">Entities</a>
+              <a class="btn ghost" href="#relations">Relations</a>
+              <a class="btn ghost" href="#references">References</a>
+              <a class="btn ghost" href="../knowledge-representation.html#tei">← Back to the TEI encoding</a>
             </p>
           </section>
 

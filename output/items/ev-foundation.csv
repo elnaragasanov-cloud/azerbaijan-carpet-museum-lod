@@ -1,0 +1,7 @@
+subject,predicate,object
+res:event/ev-foundation,rdf:type,crm:E66_Formation
+res:event/ev-foundation,rdf:type,edm:Event
+res:event/ev-foundation,rdfs:label,"""Foundation of the Azerbaijan Carpet Museum""@en"
+res:event/ev-foundation,crm:P7_took_place_at,res:place/juma-mosque
+res:event/ev-foundation,crm:P95_has_formed,res:organization/ancm
+res:event/ev-foundation,dcterms:date,"""1967""^^xsd:gYear"

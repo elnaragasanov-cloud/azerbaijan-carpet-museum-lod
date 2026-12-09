@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knowledge Organization – Azerbaijan National Carpet Museum LOD project</title>
+  <meta name="description" content="Theoretical and conceptual models, entities, metadata analysis and alignment of the Azerbaijan National Carpet Museum LOD project.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Azerbaijan National Carpet Museum <span>· LOD project</span></a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="knowledge-organization.html" aria-current="page">Knowledge Organization</a>
+      <a href="knowledge-representation.html">Knowledge Representation</a>
+      <a href="contacts.html">Contacts</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="page-head">
+      <p class="kicker">Linked Open Data Project — Knowledge Organization</p>
+      <h1>Knowledge Organization</h1>
+      <p class="lede">How the domain of the museum is organised: the models that describe it, the entities chosen to represent it,
+        and the metadata standards used to describe and align them.</p>
+      <ol class="toc">
+        <li><a href="#theoretical">Theoretical model</a></li>
+        <li><a href="#conceptual">Conceptual model</a></li>
+        <li><a href="#entities">Entities</a></li>
+        <li><a href="#metadata-analysis">Metadata analysis</a></li>
+        <li><a href="#metadata-alignment">Metadata alignment</a></li>
+      </ol>
+    </div>
+
+    <section id="theoretical">
+      <p class="section-kicker">01 — Knowledge models</p>
+      <h2>Theoretical model</h2>
+      <p>The theoretical model describes, in natural language, how the topic of the page is related to the selected entities.
+        It is drawn as a mind map: the museum is at the centre and the entities are grouped by kind. Every entity carries the relation that links it to
+        the museum and the identifiers of the authority files where it was found. Dashed red lines mark <strong>indirect relations</strong>, which are not
+        stated in the page but come from other sources (Wikidata, UNESCO): Karimov was born in Shusha; the Old City of Baku is a World Heritage Site; Azerbaijani
+        carpet weaving is on the UNESCO list of Intangible Cultural Heritage (2010).</p>
+      <figure class="diagram">
+        <a href="models/theoretical-model.svg"><img src="models/theoretical-model.svg" alt="Mind map of the theoretical model of the Azerbaijan National Carpet Museum"></a>
+        <figcaption>Theoretical model (click to open the full-size SVG).</figcaption>
+      </figure>
+      <p>In words, the main statements of the model are:</p>
+      <ul>
+        <li>The museum <em>was founded</em> in 1967 <em>in</em> the Juma Mosque, <em>moved</em> in 1992 to the Museum Center and in 2014 to a new building <em>designed by</em> Franz Janz.</li>
+        <li>The museum <em>keeps</em> a collection, <em>named after</em> Latif Karimov, made of objects that <em>are of a type</em> (carpet, kilim, embroidery…) and <em>belong to a regional group</em> of Karimov's classification.</li>
+        <li>Each carpet <em>was made in</em> a place, at a time, and <em>was acquired</em> by the museum in a given year.</li>
+        <li>In 1992 about 600 carpets of the Shusha Museum of History <em>were moved from</em> Shusha <em>to</em> Baku, and the museum <em>keeps</em> them today.</li>
+        <li>The page <em>is described by</em> 55 sources and <em>quotes</em> a scholarly article that <em>discusses</em> Karimov's classification.</li>
+      </ul>
+    </section>
+
+    <section id="conceptual">
+      <p class="section-kicker">02 — Knowledge models</p>
+      <h2>Conceptual model</h2>
+      <p>The theoretical model was formalised by <strong>reusing existing ontologies</strong>. No new term was needed: for every relation an existing property was found.
+        Each resource can have more than one type, so that the data can be read by applications that know different vocabularies (for instance a carpet is both an
+        <code>edm:ProvidedCHO</code> for Europeana and a <code>crm:E22_Human-Made_Object</code> for CIDOC-CRM).</p>
+      <figure class="diagram">
+        <a href="models/conceptual-model-graffoo.svg"><img src="models/conceptual-model-graffoo.svg" alt="Graffoo diagram of the conceptual model"></a>
+        <figcaption>Conceptual model in <a href="https://essepuntato.it/graffoo/">Graffoo</a> notation: yellow boxes are classes, green rounded boxes datatypes, blue arrows object properties, green arrows datatype properties.</figcaption>
+      </figure>
+
+      <h3>Reused ontologies and why</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Ontology</th><th>Used for</th><th>Reason</th></tr></thead>
+          <tbody>
+            <tr><td><strong>CIDOC-CRM</strong> <code>crm:</code></td><td>objects, collections, acquisitions, moves, formation of the museum</td><td>ISO standard for museum documentation (ISO 21127); it is event-based, so provenance (who gave what, when) and the relocations of the collection become explicit events. Fitting, since the museum itself received a CIDOC award.</td></tr>
+            <tr><td><strong>EDM</strong> <code>edm:</code></td><td>cultural heritage objects, agents, places, events, time spans</td><td>Europeana Data Model: makes the dataset compatible with the main European aggregator of cultural heritage.</td></tr>
+            <tr><td><strong>schema.org</strong> <code>schema:</code></td><td>museum, locations, place of creation, birth and death data</td><td>Widely used on the Web; it has specific classes and properties (<code>schema:Museum</code>, <code>schema:locationCreated</code>) missing in the other vocabularies.</td></tr>
+            <tr><td><strong>FOAF</strong> <code>foaf:</code></td><td>people and organisations, names</td><td>The standard vocabulary for agents in Linked Data.</td></tr>
+            <tr><td><strong>Dublin Core Terms</strong> <code>dcterms:</code></td><td>titles, creators, dates, subjects, types, publishers</td><td>Generic descriptive metadata, understood by every library and archive system.</td></tr>
+            <tr><td><strong>SKOS</strong> <code>skos:</code></td><td>Karimov's classification, object types, subjects; links to AAT and LCSH</td><td>A classification is a knowledge-organisation system, not a set of real objects: SKOS concept schemes with <code>skos:broader</code> express its hierarchy.</td></tr>
+            <tr><td><strong>SPAR</strong> (FaBiO, CiTO) + PRISM</td><td>the Wikipedia article and its 55 sources, citations, quotations, DOI, ISBN</td><td>Ontologies designed for bibliographic and citation data; CiTO expresses the <em>kind</em> of citation (<code>cito:cites</code>, <code>cito:includesQuotationFrom</code>).</td></tr>
+            <tr><td><strong>Wikidata properties</strong> <code>wdt:</code></td><td><code>wdt:P138</code> named after</td><td>No property of the other ontologies expresses this relation; reusing Wikidata's avoids creating a new term.</td></tr>
+            <tr><td><strong>WGS84 Geo</strong>, <strong>OWL</strong></td><td>coordinates; <code>owl:sameAs</code> to authority files</td><td>Standard ways to give coordinates and to align local URIs with external ones.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>From the theoretical to the conceptual model</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Natural language</th><th>Ontology term</th></tr></thead>
+          <tbody>
+            <tr><td>museum</td><td><code>schema:Museum</code>, <code>foaf:Organization</code>, <code>crm:E74_Group</code>, <code>edm:Agent</code></td></tr>
+            <tr><td>carpet, embroidery, jewellery…</td><td><code>edm:ProvidedCHO</code>, <code>crm:E22_Human-Made_Object</code></td></tr>
+            <tr><td>the collection</td><td><code>crm:E78_Curated_Holding</code></td></tr>
+            <tr><td>the museum keeps / curates</td><td><code>crm:P50_has_current_keeper</code>, <code>crm:P109i_is_current_or_former_curator_of</code></td></tr>
+            <tr><td>is part of the collection</td><td><code>crm:P46i_forms_part_of</code></td></tr>
+            <tr><td>was acquired by the museum</td><td><code>crm:E8_Acquisition</code> with <code>crm:P24_transferred_title_of</code>, <code>crm:P22_transferred_title_to</code></td></tr>
+            <tr><td>was made in / at the time</td><td><code>schema:locationCreated</code>; <code>dcterms:temporal</code> → <code>edm:TimeSpan</code> (<code>edm:begin</code>, <code>edm:end</code>)</td></tr>
+            <tr><td>belongs to the Karabakh group</td><td><code>dcterms:type</code> → <code>skos:Concept</code> of the scheme <em>Karimov's classification</em></td></tr>
+            <tr><td>was founded</td><td><code>crm:E66_Formation</code>, <code>crm:P95_has_formed</code>, <code>crm:P7_took_place_at</code></td></tr>
+            <tr><td>moved from … to …</td><td><code>crm:E9_Move</code>, <code>crm:P25_moved</code>, <code>crm:P27_moved_from</code>, <code>crm:P26_moved_to</code></td></tr>
+            <tr><td>the removal was carried out by</td><td><code>crm:P14_carried_out_by</code></td></tr>
+            <tr><td>is located in / is inside</td><td><code>schema:location</code>, <code>schema:containedInPlace</code></td></tr>
+            <tr><td>designed by</td><td><code>dcterms:creator</code></td></tr>
+            <tr><td>named after</td><td><code>wdt:P138</code></td></tr>
+            <tr><td>the page cites / quotes / mentions</td><td><code>cito:cites</code>, <code>cito:includesQuotationFrom</code>, <code>schema:mentions</code></td></tr>
+            <tr><td>is the same as (authority file)</td><td><code>owl:sameAs</code> (entities), <code>skos:exactMatch</code> (concepts)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Design choice: in the TEI the acquisition of a carpet is written inside its description (<code>&lt;acquisition when="2013"&gt;</code>);
+        the Python transformation turns it into a full CIDOC-CRM acquisition event, because in CIDOC-CRM the transfer of ownership is an event, not a property of the object.</p>
+    </section>
+
+    <section id="entities">
+      <p class="section-kicker">03 — Entities</p>
+      <h2>Entities</h2>
+      <p>The page names more than a hundred people, institutions, places, objects and events. The project focuses on the
+        <strong>20 core entities</strong> that tell the story of the museum and of its collection: 2 people, 2 organisations, 5 places,
+        4 objects and collections, 4 events and 3 concepts. Only these are annotated in the text and described in the data; the other names
+        (donors, ministries, exhibitions, awards…) are left as plain text. The 55 sources cited by the article are kept as its bibliography.
+        The table lists the 20 entities with the authority files used for reconciliation.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Entity</th><th>Type</th><th>Relation with the museum</th><th>Authority files</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td><span class="ent person">Latif Karimov</span></td><td>person</td><td>the collection is named after him; author of the classification of carpets</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q4219598">Wikidata Q4219598</a> <a class="auth auth-viaf" href="https://viaf.org/viaf/39812506">VIAF 39812506</a> <a class="auth" href="https://id.loc.gov/authorities/names/n84159852">LC n84159852</a> <a class="auth" href="https://d-nb.info/gnd/104346965">GND 104346965</a></td></tr>
+            <tr><td>2</td><td><span class="ent person">Franz Janz</span></td><td>person</td><td>architect of the new building (2014)</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q117751882">Wikidata Q117751882</a></td></tr>
+            <tr><td>3</td><td><span class="ent org">Azerbaijan National Carpet Museum</span></td><td>organisation / museum</td><td>topic of the page</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q1136822">Wikidata Q1136822</a> <a class="auth auth-viaf" href="https://viaf.org/viaf/299708668">VIAF 299708668</a> <a class="auth" href="https://id.loc.gov/authorities/names/no2013050084">LC no2013050084</a></td></tr>
+            <tr><td>4</td><td><span class="ent org">Shusha Museum of History</span></td><td>organisation / museum</td><td>its 600 carpets were moved to the museum in 1992</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q12130612">Wikidata Q12130612</a></td></tr>
+            <tr><td>5</td><td><span class="ent place">Baku</span></td><td>place / city</td><td>city of the museum</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q9248">Wikidata Q9248</a> <a class="auth" href="https://www.geonames.org/587081">GeoNames 587081</a> <a class="auth" href="https://id.loc.gov/authorities/names/n79110308">LC n79110308</a> <a class="auth" href="https://d-nb.info/gnd/4080246-2">GND 4080246-2</a></td></tr>
+            <tr><td>6</td><td><span class="ent place">Juma Mosque</span></td><td>place / building</td><td>first seat of the museum (1967–1992)</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q4160569">Wikidata Q4160569</a></td></tr>
+            <tr><td>7</td><td><span class="ent place">Baku Museum Center</span></td><td>place / building</td><td>second seat (1992–2014), former Lenin Museum</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q14942756">Wikidata Q14942756</a></td></tr>
+            <tr><td>8</td><td><span class="ent place">New building of the museum</span></td><td>place / building</td><td>seat since 2014, shaped like a rolled carpet</td><td><span class="no-auth">project URI</span></td></tr>
+            <tr><td>9</td><td><span class="ent place">Shusha</span></td><td>place / city</td><td>birthplace of Karimov; origin of the Lampa carpet</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q158903">Wikidata Q158903</a> <a class="auth" href="https://www.geonames.org/147105">GeoNames 147105</a> <a class="auth" href="https://id.loc.gov/authorities/names/n87876123">LC n87876123</a></td></tr>
+            <tr><td>10</td><td><span class="ent object">Collection of the museum</span></td><td>collection</td><td>more than 10,000 objects, named after Karimov</td><td><span class="no-auth">project URI</span></td></tr>
+            <tr><td>11</td><td><span class="ent object">Carpets of the Shusha museum</span></td><td>collection</td><td>about 600 carpets, kept by the museum since 1992</td><td><span class="no-auth">project URI</span></td></tr>
+            <tr><td>12</td><td><span class="ent object">Ajdahali (Dragon) carpet</span></td><td>cultural object</td><td>Karabakh, late 17th century; donated in 2013</td><td><span class="no-auth">project URI</span></td></tr>
+            <tr><td>13</td><td><span class="ent object">Lampa carpet</span></td><td>cultural object</td><td>woven in Shusha in the 1930s; exhibited in 2022</td><td><span class="no-auth">project URI</span></td></tr>
+            <tr><td>14</td><td><span class="ent event">Foundation of the museum (1967)</span></td><td>event</td><td>the museum is founded in the Juma Mosque</td><td><span class="no-auth">project URI</span></td></tr>
+            <tr><td>15</td><td><span class="ent event">Relocation to the Museum Center (1992)</span></td><td>event</td><td>the collection moves to its second seat</td><td><span class="no-auth">project URI</span></td></tr>
+            <tr><td>16</td><td><span class="ent event">Removal of the Shusha carpets (1992)</span></td><td>event</td><td>600 carpets are brought from Shusha to Baku</td><td><span class="no-auth">project URI</span></td></tr>
+            <tr><td>17</td><td><span class="ent event">Opening of the new building (2014)</span></td><td>event</td><td>the collection moves to its present seat</td><td><span class="no-auth">project URI</span></td></tr>
+            <tr><td>18</td><td><span class="ent concept">Azerbaijani carpet</span></td><td>concept</td><td>main subject of the museum</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q186413">Wikidata Q186413</a> <a class="auth auth-aat" href="http://vocab.getty.edu/page/aat/300244674">AAT 300244674</a></td></tr>
+            <tr><td>19</td><td><span class="ent concept">Karabakh group</span></td><td>concept</td><td>a group of Karimov's classification (the Ajdahali carpet belongs to it)</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q5114646">Wikidata Q5114646</a></td></tr>
+            <tr><td>20</td><td><span class="ent concept">Azerbaijani carpet weaving</span></td><td>concept</td><td>the tradition the museum preserves (UNESCO Intangible Cultural Heritage, 2010)</td><td><a class="auth auth-wikidata" href="https://www.wikidata.org/wiki/Q4203998">Wikidata Q4203998</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="metadata-analysis">
+      <p class="section-kicker">04 — Metadata analysis &amp; alignment</p>
+      <h2>Metadata analysis</h2>
+      <p>The project combines very different kinds of entities: a museum and its collections, carpets, people, cities and buildings, historical events,
+        concepts of a classification and bibliographic sources. For each kind of entity we looked for the institution or authority file that describes it
+        best, and for the metadata standard used by that institution, so that our descriptions can be compared with theirs.</p>
+      <p>People and the museum itself are described by national libraries: Latif Karimov and the museum have records in <strong>VIAF</strong>,
+        the <strong>Library of Congress</strong> and the <strong>GND</strong>, whose authority records follow <strong>MARC21</strong>. Cities are identified by
+        <strong>GeoNames</strong>, the reference gazetteer of Linked Data, and buildings and smaller institutions are found only in <strong>Wikidata</strong>.
+        Carpets and collections belong to the museum domain: they have no external authority record, so they are described following museum standards
+        (<strong>LIDO</strong>, <strong>CDWA</strong> and the CIDOC-CRM, from which LIDO derives). The events of the history of the museum are modelled as
+        CIDOC-CRM events. Concepts are linked to the <strong>Getty AAT</strong> and to Wikidata and described with <strong>SKOS</strong>, and the sources of the
+        Wikipedia page with <strong>Dublin Core</strong> and the <strong>FaBiO</strong> ontology.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Entity</th><th>Type</th><th>Authority / institution</th><th>Metadata standard</th></tr></thead>
+          <tbody>
+            <tr><td>Azerbaijan National Carpet Museum</td><td>Organisation</td><td>Wikidata, VIAF, Library of Congress</td><td>MARC21 (authority), Wikidata data model</td></tr>
+            <tr><td>Latif Karimov</td><td>Person</td><td>VIAF, Library of Congress, GND, Wikidata</td><td>MARC21 (authority)</td></tr>
+            <tr><td>Franz Janz</td><td>Person</td><td>Wikidata</td><td>Wikidata data model</td></tr>
+            <tr><td>Shusha Museum of History</td><td>Organisation</td><td>Wikidata</td><td>Wikidata data model</td></tr>
+            <tr><td>Baku</td><td>Place</td><td>GeoNames, Wikidata, Library of Congress, GND</td><td>GeoNames ontology, MARC21 (authority)</td></tr>
+            <tr><td>Juma Mosque</td><td>Place (building)</td><td>Wikidata</td><td>Wikidata data model</td></tr>
+            <tr><td>Baku Museum Center</td><td>Place (building)</td><td>Wikidata</td><td>Wikidata data model</td></tr>
+            <tr><td>New building of the museum</td><td>Place (building)</td><td>Website of the museum (address)</td><td>schema.org (Place, PostalAddress)</td></tr>
+            <tr><td>Shusha</td><td>Place</td><td>GeoNames, Wikidata, Library of Congress</td><td>GeoNames ontology, MARC21 (authority)</td></tr>
+            <tr><td>Collection of the museum</td><td>Collection</td><td>Azerbaijan National Carpet Museum</td><td>CIDOC-CRM (curated holding), LIDO</td></tr>
+            <tr><td>Carpets of the Shusha museum</td><td>Collection</td><td>Azerbaijan National Carpet Museum, Shusha Museum of History</td><td>CIDOC-CRM (curated holding), LIDO</td></tr>
+            <tr><td>Ajdahali (Dragon) carpet</td><td>Cultural object</td><td>Azerbaijan National Carpet Museum</td><td>LIDO, CDWA</td></tr>
+            <tr><td>Lampa carpet</td><td>Cultural object</td><td>Azerbaijan National Carpet Museum</td><td>LIDO, CDWA</td></tr>
+            <tr><td>Foundation of the museum (1967)</td><td>Event</td><td>Wikipedia (no authority record)</td><td>CIDOC-CRM, EDM</td></tr>
+            <tr><td>Relocation to the Museum Center (1992)</td><td>Event</td><td>Wikipedia (no authority record)</td><td>CIDOC-CRM, EDM</td></tr>
+            <tr><td>Removal of the Shusha carpets (1992)</td><td>Event</td><td>Wikipedia (no authority record)</td><td>CIDOC-CRM, EDM</td></tr>
+            <tr><td>Opening of the new building (2014)</td><td>Event</td><td>Wikipedia (no authority record)</td><td>CIDOC-CRM, EDM</td></tr>
+            <tr><td>Azerbaijani carpet</td><td>Concept</td><td>Getty AAT, Wikidata</td><td>SKOS, CDWA</td></tr>
+            <tr><td>Karabakh group</td><td>Concept</td><td>Wikidata</td><td>SKOS, Wikidata data model</td></tr>
+            <tr><td>Azerbaijani carpet weaving</td><td>Concept</td><td>Wikidata (UNESCO list of Intangible Cultural Heritage)</td><td>SKOS, Wikidata data model</td></tr>
+            <tr><td>Sources of the Wikipedia page (55)</td><td>Bibliographic resource</td><td>DOI, ISBN, websites</td><td>Dublin Core, FaBiO</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="metadata-alignment">
+      <p class="section-kicker">04 — Metadata analysis &amp; alignment</p>
+      <h2>Metadata alignment</h2>
+      <p>The alignment compares how each property of our entities is expressed in four standards: <strong>Dublin Core Terms</strong> (generic description),
+        <strong>LIDO</strong> (the XML schema for museum objects), <strong>CIDOC-CRM</strong> (the event-based ontology of museum documentation) and
+        <strong>schema.org</strong> (the vocabulary of the Web). The properties are grouped in four dimensions: <em>who</em>, <em>what</em>, <em>where</em> and
+        <em>when</em>. The last column shows the property actually used in the RDF dataset of the project; “—” means that the standard has no equivalent.</p>
+      <div class="table-wrap">
+        <table class="align">
+          <thead><tr><th>Property</th><th>Dublin Core</th><th>LIDO</th><th>CIDOC-CRM</th><th>schema.org</th><th>Used in the project</th></tr></thead>
+          <tbody>
+            <tr class="group"><th colspan="6">WHO</th></tr>
+            <tr><td>Creator (architect of the building, author of the classification)</td><td>dcterms:<wbr>creator</td><td>lido:<wbr>eventActor (Production)</td><td>crm:<wbr>P14_<wbr>carried_<wbr>out_<wbr>by</td><td>schema:<wbr>creator</td><td class="used">dcterms:<wbr>creator</td></tr>
+            <tr><td>Current keeper of an object or collection</td><td>—</td><td>lido:<wbr>repositoryName</td><td>crm:<wbr>P50_<wbr>has_<wbr>current_<wbr>keeper</td><td>—</td><td class="used">crm:<wbr>P50_<wbr>has_<wbr>current_<wbr>keeper</td></tr>
+            <tr><td>Curator of a collection</td><td>—</td><td>—</td><td>crm:<wbr>P109i_<wbr>is_<wbr>current_<wbr>or_<wbr>former_<wbr>curator_<wbr>of</td><td>—</td><td class="used">crm:<wbr>P109i_<wbr>is_<wbr>current_<wbr>or_<wbr>former_<wbr>curator_<wbr>of</td></tr>
+            <tr><td>New owner (acquisition)</td><td>dcterms:<wbr>provenance</td><td>lido:<wbr>eventActor (Acquisition)</td><td>crm:<wbr>P22_<wbr>transferred_<wbr>title_<wbr>to</td><td>—</td><td class="used">crm:<wbr>P22_<wbr>transferred_<wbr>title_<wbr>to</td></tr>
+            <tr><td>Carried out by (removal of the Shusha carpets)</td><td>—</td><td>lido:<wbr>eventActor</td><td>crm:<wbr>P14_<wbr>carried_<wbr>out_<wbr>by</td><td>schema:<wbr>agent</td><td class="used">crm:<wbr>P14_<wbr>carried_<wbr>out_<wbr>by</td></tr>
+            <tr><td>Named after</td><td>—</td><td>—</td><td>—</td><td>—</td><td class="used">wdt:<wbr>P138 (Wikidata)</td></tr>
+            <tr><td>Affiliation of a person</td><td>—</td><td>—</td><td>crm:<wbr>P107i_<wbr>is_<wbr>current_<wbr>or_<wbr>former_<wbr>member_<wbr>of</td><td>schema:<wbr>affiliation</td><td class="used">schema:<wbr>affiliation</td></tr>
+            <tr class="group"><th colspan="6">WHAT</th></tr>
+            <tr><td>Title / name</td><td>dcterms:<wbr>title</td><td>lido:<wbr>appellationValue</td><td>crm:<wbr>P102_<wbr>has_<wbr>title</td><td>schema:<wbr>name</td><td class="used">dcterms:<wbr>title, foaf:<wbr>name, rdfs:<wbr>label</td></tr>
+            <tr><td>Type / classification</td><td>dcterms:<wbr>type</td><td>lido:<wbr>objectWorkType, lido:<wbr>classification</td><td>crm:<wbr>P2_<wbr>has_<wbr>type</td><td>schema:<wbr>additionalType</td><td class="used">dcterms:<wbr>type → skos:<wbr>Concept</td></tr>
+            <tr><td>Subject</td><td>dcterms:<wbr>subject</td><td>lido:<wbr>subjectConcept</td><td>crm:<wbr>P129_<wbr>is_<wbr>about</td><td>schema:<wbr>about</td><td class="used">dcterms:<wbr>subject</td></tr>
+            <tr><td>Part of a collection</td><td>dcterms:<wbr>isPartOf</td><td>—</td><td>crm:<wbr>P46i_<wbr>forms_<wbr>part_<wbr>of</td><td>schema:<wbr>isPartOf</td><td class="used">crm:<wbr>P46i_<wbr>forms_<wbr>part_<wbr>of</td></tr>
+            <tr><td>Description</td><td>dcterms:<wbr>description</td><td>lido:<wbr>descriptiveNoteValue</td><td>crm:<wbr>P3_<wbr>has_<wbr>note</td><td>schema:<wbr>description</td><td class="used">dcterms:<wbr>description</td></tr>
+            <tr><td>Identifier / same entity in an authority file</td><td>dcterms:<wbr>identifier</td><td>lido:<wbr>workID</td><td>crm:<wbr>P1_<wbr>is_<wbr>identified_<wbr>by</td><td>schema:<wbr>identifier, schema:<wbr>sameAs</td><td class="used">owl:<wbr>sameAs, skos:<wbr>exactMatch</td></tr>
+            <tr class="group"><th colspan="6">WHERE</th></tr>
+            <tr><td>Place of creation of an object</td><td>dcterms:<wbr>spatial</td><td>lido:<wbr>eventPlace (Production)</td><td>crm:<wbr>P7_<wbr>took_<wbr>place_<wbr>at (of the production)</td><td>schema:<wbr>locationCreated</td><td class="used">schema:<wbr>locationCreated</td></tr>
+            <tr><td>Location of the museum</td><td>dcterms:<wbr>spatial</td><td>lido:<wbr>repositoryLocation</td><td>crm:<wbr>P74_<wbr>has_<wbr>current_<wbr>or_<wbr>former_<wbr>residence</td><td>schema:<wbr>location</td><td class="used">schema:<wbr>location</td></tr>
+            <tr><td>Place contained in another place</td><td>—</td><td>—</td><td>crm:<wbr>P89_<wbr>falls_<wbr>within</td><td>schema:<wbr>containedInPlace</td><td class="used">schema:<wbr>containedInPlace</td></tr>
+            <tr><td>Moved from / moved to</td><td>—</td><td>lido:<wbr>eventPlace (Move)</td><td>crm:<wbr>P27_<wbr>moved_<wbr>from, crm:<wbr>P26_<wbr>moved_<wbr>to</td><td>—</td><td class="used">crm:<wbr>P27_<wbr>moved_<wbr>from, crm:<wbr>P26_<wbr>moved_<wbr>to</td></tr>
+            <tr><td>Place of an event</td><td>dcterms:<wbr>spatial</td><td>lido:<wbr>eventPlace</td><td>crm:<wbr>P7_<wbr>took_<wbr>place_<wbr>at</td><td>schema:<wbr>location</td><td class="used">crm:<wbr>P7_<wbr>took_<wbr>place_<wbr>at</td></tr>
+            <tr><td>Place of birth and death</td><td>—</td><td>—</td><td>crm:<wbr>P7_<wbr>took_<wbr>place_<wbr>at (of the birth / death)</td><td>schema:<wbr>birthPlace, schema:<wbr>deathPlace</td><td class="used">schema:<wbr>birthPlace, schema:<wbr>deathPlace</td></tr>
+            <tr><td>Coordinates</td><td>—</td><td>lido:<wbr>gml</td><td>crm:<wbr>P168_<wbr>place_<wbr>is_<wbr>defined_<wbr>by</td><td>schema:<wbr>geo</td><td class="used">geo:<wbr>lat, geo:<wbr>long (WGS84)</td></tr>
+            <tr class="group"><th colspan="6">WHEN</th></tr>
+            <tr><td>Date of creation of an object</td><td>dcterms:<wbr>created</td><td>lido:<wbr>eventDate (Production)</td><td>crm:<wbr>P4_<wbr>has_<wbr>time-span</td><td>schema:<wbr>dateCreated</td><td class="used">dcterms:<wbr>created, dcterms:<wbr>temporal → edm:<wbr>TimeSpan</td></tr>
+            <tr><td>Date of acquisition</td><td>dcterms:<wbr>date</td><td>lido:<wbr>eventDate (Acquisition)</td><td>crm:<wbr>P4_<wbr>has_<wbr>time-span (of the acquisition)</td><td>—</td><td class="used">dcterms:<wbr>date</td></tr>
+            <tr><td>Date of an event (foundation, relocation)</td><td>dcterms:<wbr>date</td><td>lido:<wbr>eventDate</td><td>crm:<wbr>P4_<wbr>has_<wbr>time-span</td><td>schema:<wbr>startDate</td><td class="used">dcterms:<wbr>date</td></tr>
+            <tr><td>Dates of birth and death</td><td>—</td><td>lido:<wbr>vitalDatesActor</td><td>crm:<wbr>P4_<wbr>has_<wbr>time-span (of the birth / death)</td><td>schema:<wbr>birthDate, schema:<wbr>deathDate</td><td class="used">schema:<wbr>birthDate, schema:<wbr>deathDate</td></tr>
+            <tr><td>Publication date of a source</td><td>dcterms:<wbr>issued</td><td>—</td><td>crm:<wbr>P4_<wbr>has_<wbr>time-span (of the creation)</td><td>schema:<wbr>datePublished</td><td class="used">dcterms:<wbr>issued</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">The CIDOC-CRM column uses the shortcuts of version 7.1. Where the project uses a CIDOC-CRM event instead of a shortcut (the acquisitions,
+        the moves and the foundation of the museum), the event and its properties are shown in the <a href="#conceptual">conceptual model</a>.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Azerbaijan National Carpet Museum – Linked Open Data Project · Information Science &amp; Cultural Heritage, University of Bologna</p>
+  </footer>
+</body>
+</html>
