@@ -247,8 +247,14 @@ class TeiToRdf:
                     self.g.add((ts, EDM.begin, date_literal(od.get("notBefore") or od.get("when"))))
                     self.g.add((ts, EDM.end, date_literal(od.get("notAfter") or od.get("when"))))
             op = ob.find("t:history/t:origin/t:origPlace/t:placeName", NS)
-            if op is not None:
+            if op is not None and op.get("ref"):
                 self.g.add((n, SCHEMA.locationCreated, self.uri(op.get("ref"))))
+            elif op is not None:
+                # a place that is not one of the project's entities: anonymous schema:Place with its name
+                pl = BNode()
+                self.g.add((n, SCHEMA.locationCreated, pl))
+                self.g.add((pl, RDF.type, SCHEMA.Place))
+                self.g.add((pl, SCHEMA.name, Literal(text(op), lang="en")))
             acq = ob.find("t:history/t:acquisition", NS)
             if acq is not None:
                 a = self.acquisition(oid)

@@ -31,7 +31,7 @@
     <encodingDesc>
       <projectDesc>
         <p>The article is encoded in order to produce structured Linked Open Data about the Azerbaijan National Carpet Museum,
-          its collection, people, places, events and sources. All the real-world entities mentioned in the text are described in the
+          its collection, people, places, events and sources. The 20 core entities of the project (people, organisations, places, objects, events and concepts) are annotated in the text, described in the
           <gi>standOff</gi> lists below and reconciled with authority files (Wikidata, VIAF, Library of Congress, GND, GeoNames, Getty AAT, ULAN).
           The relations of the ontology are encoded in a <gi>listRelation</gi> and are transformed into RDF by a Python script.</p>
       </projectDesc>
@@ -41,33 +41,6 @@
           <gi>cit</gi> and <gi>quote</gi>.</p>
       </editorialDecl>
       <classDecl>
-        <taxonomy xml:id="collection-types">
-          <bibl>Object types of the museum collection</bibl>
-          <category xml:id="carpet">
-            <catDesc><term>Carpet</term> <idno type="Wikidata">Q163446</idno> <idno type="AAT">300185756</idno> <idno type="LCSH">sh85020445</idno></catDesc>
-            <category xml:id="pile-carpet">
-              <catDesc><term>Pile carpet</term></catDesc>
-            </category>
-            <category xml:id="flat-woven">
-              <catDesc><term>Flat-woven carpet</term></catDesc>
-              <category xml:id="kilim">
-                <catDesc><term>Kilim</term> <idno type="Wikidata">Q585358</idno> <idno type="AAT">300186972</idno> <idno type="LCSH">sh85072317</idno></catDesc>
-              </category>
-            </category>
-          </category>
-          <category xml:id="embroidery">
-            <catDesc><term>Embroidery</term> <idno type="Wikidata">Q18281</idno> <idno type="AAT">300053653</idno> <idno type="LCSH">sh85042701</idno></catDesc>
-          </category>
-          <category xml:id="metalwork">
-            <catDesc><term>Artistic metalwork</term> <idno type="Wikidata">Q953045</idno> <idno type="AAT">300053946</idno> <idno type="LCSH">sh85084093</idno></catDesc>
-          </category>
-          <category xml:id="ceramics">
-            <catDesc><term>Ceramics</term> <idno type="Wikidata">Q13464614</idno> <idno type="AAT">300151343</idno></catDesc>
-          </category>
-          <category xml:id="jewellery">
-            <catDesc><term>Jewellery</term> <idno type="Wikidata">Q161439</idno> <idno type="LCSH">sh85070232</idno></catDesc>
-          </category>
-        </taxonomy>
         <taxonomy xml:id="karimov-classification">
           <bibl>Classification of Azerbaijani carpets by regional schools, elaborated by <persName ref="#karimov">Latif Karimov</persName></bibl>
           <category xml:id="azerbaijani-carpet">
@@ -75,36 +48,12 @@
             <category xml:id="grp-karabakh">
               <catDesc><term>Karabakh group</term> <idno type="Wikidata">Q5114646</idno></catDesc>
             </category>
-            <category xml:id="grp-shirvan">
-              <catDesc><term>Shirvan group</term> <idno type="Wikidata">Q12849599</idno></catDesc>
-            </category>
-            <category xml:id="grp-guba">
-              <catDesc><term>Guba group</term></catDesc>
-            </category>
-            <category xml:id="grp-gazakh">
-              <catDesc><term>Gazakh group</term></catDesc>
-            </category>
-            <category xml:id="grp-baku">
-              <catDesc><term>Baku group</term></catDesc>
-            </category>
-            <category xml:id="garagoyunlu">
-              <catDesc><term>Garagoyunlu carpets</term> <idno type="Wikidata">Q16415114</idno></catDesc>
-            </category>
           </category>
         </taxonomy>
         <taxonomy xml:id="subjects">
           <bibl>Other subjects and concepts</bibl>
           <category xml:id="carpet-weaving">
             <catDesc><term>Azerbaijani carpet weaving</term> <idno type="Wikidata">Q4203998</idno></catDesc>
-          </category>
-          <category xml:id="bronze-age">
-            <catDesc><term>Bronze Age</term> <idno type="Wikidata">Q11761</idno> <idno type="AAT">300019275</idno> <idno type="LCSH">sh85017095</idno></catDesc>
-          </category>
-          <category xml:id="braille">
-            <catDesc><term>Braille</term> <idno type="Wikidata">Q79894</idno> <idno type="AAT">300194373</idno> <idno type="LCSH">sh94008942</idno></catDesc>
-          </category>
-          <category xml:id="sign-language">
-            <catDesc><term>Sign language</term> <idno type="Wikidata">Q34228</idno> <idno type="LCSH">sh85122390</idno></catDesc>
           </category>
         </taxonomy>
       </classDecl>
@@ -125,11 +74,11 @@
         <language ident="az">Azerbaijani</language>
       </langUsage>
       <textClass>
-        <catRef scheme="#collection-types" target="#carpet"/>
         <catRef scheme="#subjects" target="#carpet-weaving"/>
       </textClass>
     </profileDesc>
     <revisionDesc>
+      <change when="2026-12-09" who="#encoder">Annotation reduced to the 20 core entities of the project; the other names are left as plain text.</change>
       <change when="2026-12-09" who="#encoder">First encoding of revision 1378031691.</change>
     </revisionDesc>
   </teiHeader>
@@ -153,106 +102,6 @@
         <nationality>Austrian</nationality>
         <idno type="Wikidata">Q117751882</idno>
       </person>
-      <person xml:id="heydar-aliyev" sex="M">
-        <persName>Heydar Aliyev</persName>
-        <occupation>politician</occupation>
-        <idno type="Wikidata">Q157451</idno>
-        <idno type="VIAF">59990763</idno>
-        <idno type="LCNAF">n81047268</idno>
-      </person>
-      <person xml:id="ilham-aliyev" sex="M">
-        <persName>Ilham Aliyev</persName>
-        <occupation>President of Azerbaijan</occupation>
-        <idno type="Wikidata">Q57371</idno>
-        <idno type="VIAF">20866416</idno>
-        <idno type="LCNAF">n2004100586</idno>
-      </person>
-      <person xml:id="fuzuli" sex="M">
-        <persName>Fuzûlî</persName>
-        <occupation>poet</occupation>
-        <idno type="Wikidata">Q178379</idno>
-        <idno type="VIAF">124239930</idno>
-        <idno type="LCNAF">n84156556</idno>
-      </person>
-      <person xml:id="malikova" sex="F">
-        <persName>Amina Malikova</persName>
-        <occupation>director of the museum</occupation>
-      </person>
-      <person xml:id="aziz-aliyev" sex="M">
-        <persName>Aziz Aliyev</persName>
-        <occupation>first director of the museum</occupation>
-      </person>
-      <person xml:id="afandiyev" sex="M">
-        <persName>Rasim Afandiyev</persName>
-        <occupation>Honored Art Worker</occupation>
-      </person>
-      <person xml:id="guliyev" sex="M">
-        <persName>Hasan Guliyev</persName>
-        <occupation>historian</occupation>
-      </person>
-      <person xml:id="abdullayeva" sex="F">
-        <persName>Najiba Abdullayeva</persName>
-        <occupation>art historian</occupation>
-      </person>
-      <person xml:id="taghiyeva" sex="F">
-        <persName>Roya Taghiyeva</persName>
-        <occupation>art historian</occupation>
-      </person>
-      <person xml:id="kubra-aliyeva" sex="F">
-        <persName>Kubra Aliyeva</persName>
-        <occupation>art historian</occupation>
-      </person>
-      <person xml:id="beverly-schiltz" sex="F">
-        <persName>Beverly Schiltz</persName>
-        <occupation>donor</occupation>
-      </person>
-      <person xml:id="grover-schiltz" sex="M">
-        <persName>Grover Schiltz</persName>
-        <occupation>carpet collector</occupation>
-      </person>
-      <person xml:id="tahirov" sex="M">
-        <persName>Elshad Tahirov</persName>
-        <occupation>donor</occupation>
-      </person>
-      <person xml:id="cattai" sex="M">
-        <persName>Mirco Cattai</persName>
-        <occupation>carpet collector</occupation>
-        <nationality>Italian</nationality>
-      </person>
-      <person xml:id="bottini" sex="M">
-        <persName>Erminio Bottini</persName>
-        <occupation>carpet collector</occupation>
-        <nationality>Italian</nationality>
-      </person>
-      <person xml:id="metin-konukchu" sex="M">
-        <persName>Metin Konukchu</persName>
-        <occupation>carpet collector</occupation>
-      </person>
-      <person xml:id="huseyn-konukchu" sex="M">
-        <persName>Huseyn Konukchu</persName>
-        <occupation>carpet collector</occupation>
-      </person>
-      <person xml:id="abasi">
-        <persName>Hojat Abasi</persName>
-        <occupation>carpet collector</occupation>
-      </person>
-      <person xml:id="hillary-jones">
-        <persName>Hillary-Dumas Jones</persName>
-        <occupation>donor</occupation>
-      </person>
-      <person xml:id="jay-jones">
-        <persName>Jay Jones</persName>
-        <occupation>donor</occupation>
-      </person>
-      <person xml:id="mozaffari" sex="M">
-        <persName>Ali Mozaffari</persName>
-        <occupation>heritage researcher</occupation>
-        <idno type="Wikidata">Q59150690</idno>
-      </person>
-      <person xml:id="barry" sex="M">
-        <persName>James Barry</persName>
-        <occupation>researcher</occupation>
-      </person>
     </listPerson>
 
     <!-- ========================= ORGANISATIONS ========================= -->
@@ -267,84 +116,14 @@
         <idno type="URI">https://azcarpetmuseum.az/</idno>
         <desc>Museum in Baku displaying Azerbaijani carpets and rugs; the first carpet museum in the world.</desc>
       </org>
-      <org xml:id="unesco">
-        <orgName>UNESCO</orgName>
-        <idno type="Wikidata">Q7809</idno>
-        <idno type="VIAF">139500314</idno>
-        <idno type="LCNAF">n79054523</idno>
-        <idno type="ULAN">500218573</idno>
-      </org>
-      <org xml:id="icom">
-        <orgName>International Council of Museums</orgName>
-        <idno type="Wikidata">Q653054</idno>
-        <idno type="VIAF">124987637</idno>
-        <idno type="ULAN">500245547</idno>
-      </org>
-      <org xml:id="cidoc">
-        <orgName>ICOM International Committee for Documentation (CIDOC)</orgName>
-        <idno type="URI">https://cidoc.mini.icom.museum/</idno>
-      </org>
-      <org xml:id="nemo">
-        <orgName>Network of European Museum Organisations (NEMO)</orgName>
-        <idno type="Wikidata">Q31086292</idno>
-      </org>
-      <org xml:id="ha-foundation">
-        <orgName>Heydar Aliyev Foundation</orgName>
-        <idno type="Wikidata">Q2072588</idno>
-        <idno type="VIAF">153446884</idno>
-        <idno type="LCNAF">n2007069995</idno>
-      </org>
-      <org xml:id="mincult">
-        <orgName>Ministry of Culture of the Republic of Azerbaijan</orgName>
-        <idno type="Wikidata">Q4294446</idno>
-        <idno type="VIAF">305129618</idno>
-        <idno type="LCNAF">no2008034964</idno>
-      </org>
-      <org xml:id="anas">
-        <orgName>Azerbaijan National Academy of Sciences</orgName>
-        <idno type="Wikidata">Q129207</idno>
-        <idno type="LCNAF">n79100609</idno>
-      </org>
-      <org xml:id="azerkhalcha">
-        <orgName>Azerkhalcha Scientific and Creative Production Association</orgName>
-        <idno type="Wikidata">Q31292948</idno>
-      </org>
-      <org xml:id="sothebys">
-        <orgName>Sotheby's</orgName>
-        <idno type="Wikidata">Q654762</idno>
-        <idno type="LCNAF">n84160976</idno>
-        <idno type="ULAN">500304344</idno>
-      </org>
       <org xml:id="shusha-museum" type="museum">
         <orgName>Shusha Museum of History</orgName>
         <idno type="Wikidata">Q12130612</idno>
-      </org>
-      <org xml:id="corts">
-        <orgName>Chicago Oriental Rug and Textile Society</orgName>
-      </org>
-      <org xml:id="austria-auction">
-        <orgName>Austria Auction Company</orgName>
-      </org>
-      <org xml:id="tripadvisor">
-        <orgName>Tripadvisor</orgName>
-        <idno type="Wikidata">Q1770710</idno>
-      </org>
-      <org xml:id="cabinet">
-        <orgName>Cabinet of Ministers of the Republic of Azerbaijan</orgName>
-      </org>
-      <org xml:id="chess-federation">
-        <orgName>Azerbaijan Chess Federation</orgName>
       </org>
     </listOrg>
 
     <!-- ========================= PLACES ========================= -->
     <listPlace>
-      <place xml:id="azerbaijan" type="country">
-        <placeName>Azerbaijan</placeName>
-        <idno type="Wikidata">Q227</idno>
-        <idno type="GeoNames">587116</idno>
-        <idno type="VIAF">139695406</idno>
-      </place>
       <place xml:id="baku" type="city">
         <placeName>Baku</placeName>
         <location><geo>40.3667 49.8352</geo></location>
@@ -352,11 +131,6 @@
         <idno type="GeoNames">587081</idno>
         <idno type="LCNAF">n79110308</idno>
         <idno type="GND">4080246-2</idno>
-      </place>
-      <place xml:id="icherisheher" type="district">
-        <placeName>Icheri Sheher</placeName>
-        <placeName type="alt">Old City of Baku</placeName>
-        <idno type="Wikidata">Q344569</idno>
       </place>
       <place xml:id="juma-mosque" type="building">
         <placeName>Juma Mosque</placeName>
@@ -374,62 +148,11 @@
           <geo>40.359722 49.835556</geo>
         </location>
       </place>
-      <place xml:id="neftchiler" type="street">
-        <placeName>Neftchiler Avenue</placeName>
-        <idno type="Wikidata">Q4381302</idno>
-      </place>
-      <place xml:id="boulevard" type="park">
-        <placeName>Baku Boulevard</placeName>
-        <placeName type="alt">Baku seafront park</placeName>
-        <idno type="Wikidata">Q2665945</idno>
-      </place>
       <place xml:id="shusha" type="city">
         <placeName>Shusha</placeName>
         <idno type="Wikidata">Q158903</idno>
         <idno type="GeoNames">147105</idno>
         <idno type="LCNAF">n87876123</idno>
-      </place>
-      <place xml:id="karabakh" type="region">
-        <placeName>Karabakh</placeName>
-        <idno type="Wikidata">Q2397204</idno>
-      </place>
-      <place xml:id="shirvan" type="region">
-        <placeName>Shirvan</placeName>
-        <idno type="Wikidata">Q638064</idno>
-      </place>
-      <place xml:id="guba" type="region">
-        <placeName>Guba</placeName>
-        <idno type="Wikidata">Q359822</idno>
-      </place>
-      <place xml:id="gazakh" type="city">
-        <placeName>Gazakh</placeName>
-        <idno type="Wikidata">Q586758</idno>
-      </place>
-      <place xml:id="shamakhi" type="city">
-        <placeName>Shamakhi</placeName>
-        <idno type="Wikidata">Q388224</idno>
-        <idno type="GeoNames">585156</idno>
-      </place>
-      <place xml:id="nakhchivan" type="region">
-        <placeName>Nakhchivan</placeName>
-        <idno type="Wikidata">Q410112</idno>
-      </place>
-      <place xml:id="paris" type="city">
-        <placeName>Paris</placeName>
-        <idno type="Wikidata">Q90</idno>
-        <idno type="GeoNames">2988507</idno>
-      </place>
-      <place xml:id="ussr" type="state">
-        <placeName>Soviet Union</placeName>
-        <idno type="Wikidata">Q15180</idno>
-      </place>
-      <place xml:id="azssr" type="state">
-        <placeName>Azerbaijan SSR</placeName>
-        <idno type="Wikidata">Q131337</idno>
-      </place>
-      <place xml:id="iran" type="country">
-        <placeName>Iran</placeName>
-        <idno type="Wikidata">Q794</idno>
       </place>
     </listPlace>
 
@@ -447,106 +170,8 @@
       <object xml:id="ajdahali" type="carpet">
         <objectIdentifier><objectName>Ajdahali (Dragon) carpet</objectName></objectIdentifier>
         <history>
-          <origin><origDate notBefore="1675" notAfter="1699">late 17th century</origDate>, <origPlace><placeName ref="#karabakh">Karabakh</placeName></origPlace></origin>
-          <acquisition when="2013">Donated by <persName ref="#beverly-schiltz">Beverly Schiltz</persName> from the collection of <persName ref="#grover-schiltz">Grover Schiltz</persName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="salyan-khilasi" type="carpet">
-        <objectIdentifier><objectName>Salyan Khilasi carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1800" notAfter="1899">19th century</origDate>, <origPlace><placeName ref="#shirvan">Shirvan</placeName></origPlace></origin>
-          <acquisition when="2013">Donated by <persName ref="#beverly-schiltz">Beverly Schiltz</persName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="baghchada-gullar" type="carpet">
-        <objectIdentifier>
-          <objectName>Baghchada Gullar (Flowers in the Garden) carpet</objectName>
-          <idno type="URI">https://azcarpetmuseum.az/en/single/993</idno>
-        </objectIdentifier>
-        <history>
-          <origin><origPlace><placeName ref="#karabakh">Karabakh</placeName></origPlace></origin>
-          <acquisition when="2017">Bought at auction and donated by <persName ref="#tahirov">Elshad Tahirov</persName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="shamakhi-carpet" type="carpet">
-        <objectIdentifier><objectName>Shamakhi carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1675" notAfter="1725">late 17th – early 18th century</origDate>, <origPlace><placeName ref="#shamakhi">Shamakhi</placeName></origPlace></origin>
-          <acquisition when="2017">Purchased from the <orgName ref="#austria-auction">Austria Auction Company</orgName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="embroidery-18c" type="embroidery">
-        <objectIdentifier>
-          <objectName>Rare 18th-century Azerbaijani embroidery</objectName>
-          <idno type="URI">https://azcarpetmuseum.az/en/single/613</idno>
-        </objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1700" notAfter="1799">18th century</origDate></origin>
-          <acquisition when="2017">Purchased at a foreign auction and donated by the <orgName ref="#ha-foundation">Heydar Aliyev Foundation</orgName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="khatai-carpet" type="carpet">
-        <objectIdentifier><objectName>Khatai carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1600" notAfter="1699">17th century</origDate></origin>
-          <acquisition when="2018">Donated by the <orgName ref="#ha-foundation">Heydar Aliyev Foundation</orgName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="nakhchivan-carpet" type="carpet">
-        <objectIdentifier><objectName>Nakhchivan carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1600" notAfter="1699">17th century</origDate>, <origPlace><placeName ref="#nakhchivan">Nakhchivan</placeName></origPlace></origin>
-          <acquisition when="2018">Donated by the <orgName ref="#ha-foundation">Heydar Aliyev Foundation</orgName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="hajigayib" type="carpet">
-        <objectIdentifier><objectName>Hajigayib carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1800" notAfter="1899">19th century</origDate>, <origPlace><placeName ref="#guba">Guba</placeName></origPlace></origin>
-          <acquisition when="2018">Donated by <persName ref="#cattai">Mirco Cattai</persName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="sirt-chichi" type="carpet">
-        <objectIdentifier><objectName>Sirt Chichi carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origPlace><placeName ref="#guba">Guba</placeName></origPlace></origin>
-          <acquisition when="2018">Entered the collection in 2018.</acquisition>
-        </history>
-      </object>
-      <object xml:id="khila-buta" type="carpet">
-        <objectIdentifier><objectName>Khila Buta carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origPlace><placeName ref="#baku">Baku</placeName></origPlace></origin>
-          <acquisition when="2018">Entered the collection in 2018.</acquisition>
-        </history>
-      </object>
-      <object xml:id="qajar-jewellery" type="jewellery">
-        <objectIdentifier><objectName>Two Qajar-period women's jewellery pieces</objectName></objectIdentifier>
-        <history>
-          <acquisition when="2019">Purchased from <orgName ref="#sothebys">Sotheby's</orgName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="gonagkend" type="carpet">
-        <objectIdentifier><objectName>Gonagkend carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1800" notAfter="1899">19th century</origDate></origin>
-          <acquisition when="2019">Donated by <persName ref="#hillary-jones">Hillary-Dumas Jones</persName> and <persName ref="#jay-jones">Jay Jones</persName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="sor-sor" type="carpet">
-        <objectIdentifier><objectName>Sor-sor carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origDate when="1811">1811</origDate>, <origPlace><placeName ref="#shirvan">Shirvan</placeName></origPlace></origin>
-          <acquisition when="2020">Donated by <persName ref="#bottini">Erminio Bottini</persName>.</acquisition>
-        </history>
-      </object>
-      <object xml:id="garagoyunlu-kilim" type="kilim">
-        <objectIdentifier>
-          <objectName>Garagoyunlu kilim</objectName>
-          <idno type="URI">https://azcarpetmuseum.az/az/single/1029</idno>
-        </objectIdentifier>
-        <history>
-          <acquisition when="2020">Included in the collection in 2020.</acquisition>
+          <origin><origDate notBefore="1675" notAfter="1699">late 17th century</origDate>, <origPlace><placeName>Karabakh</placeName></origPlace></origin>
+          <acquisition when="2013">Donated by <persName>Beverly Schiltz</persName> from the collection of <persName>Grover Schiltz</persName>.</acquisition>
         </history>
       </object>
       <object xml:id="lampa" type="carpet">
@@ -556,37 +181,6 @@
           <acquisition when="2022-07">Presented as the newest exhibit in July 2022.</acquisition>
         </history>
       </object>
-      <object xml:id="pashali" type="kilim">
-        <objectIdentifier><objectName>Pashali kilim</objectName></objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1875" notAfter="1910">late 19th – early 20th century</origDate>, <origPlace><placeName ref="#shirvan">Shirvan</placeName></origPlace></origin>
-          <acquisition when="2024">Donated by collectors in 2024.</acquisition>
-        </history>
-      </object>
-      <object xml:id="shikhli" type="carpet">
-        <objectIdentifier><objectName>Shikhli carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1875" notAfter="1910">late 19th – early 20th century</origDate>, <origPlace><placeName ref="#gazakh">Gazakh</placeName></origPlace></origin>
-          <acquisition when="2024">Donated by collectors in 2024.</acquisition>
-        </history>
-      </object>
-      <object xml:id="achma-yumma" type="carpet">
-        <objectIdentifier><objectName>Achma-Yumma carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1875" notAfter="1910">late 19th – early 20th century</origDate>, <origPlace><placeName ref="#karabakh">Karabakh</placeName></origPlace></origin>
-          <acquisition when="2024">Donated by collectors in 2024.</acquisition>
-        </history>
-      </object>
-      <object xml:id="bahmanli" type="carpet">
-        <objectIdentifier><objectName>Bahmanli carpet</objectName></objectIdentifier>
-        <history>
-          <origin><origDate notBefore="1825" notAfter="1910">19th – early 20th century</origDate>, <origPlace><placeName ref="#karabakh">Karabakh</placeName></origPlace></origin>
-          <acquisition when="2024">Donated by collectors in 2024.</acquisition>
-        </history>
-      </object>
-      <object xml:id="constitutional-carpet" type="carpet">
-        <objectIdentifier><objectName>Carpet depicting heroes of the Iranian Constitutional Revolution</objectName></objectIdentifier>
-      </object>
     </listObject>
 
     <!-- ========================= EVENTS ========================= -->
@@ -594,88 +188,19 @@
       <event xml:id="ev-foundation" type="formation" when="1967">
         <label>Foundation of the Azerbaijan Carpet Museum</label>
       </event>
-      <event xml:id="ev-first-exhibition" type="exhibition" when="1972">
-        <label>First exhibition of the museum in the Juma Mosque</label>
-      </event>
       <event xml:id="ev-move-1992" type="move" when="1992">
         <label>Relocation of the collection to the Baku Museum Center</label>
       </event>
       <event xml:id="ev-opening-2014" type="move" when="2014-08-26">
         <label>Opening of the new building on the Baku seafront</label>
       </event>
-      <event xml:id="ev-battle-shusha" type="battle" when="1992-05">
-        <idno type="Wikidata">Q2621289</idno>
-        <label>Battle of Shusha (1992)</label>
-      </event>
       <event xml:id="ev-shusha-evacuation" type="move" when="1992">
         <label>Removal of 600 carpets from the Shusha Museum of History</label>
-      </event>
-      <event xml:id="ev-burned-culture" type="exhibition">
-        <label>Burned Culture (exhibition)</label>
-      </event>
-      <event xml:id="ev-unesco-1998" type="exhibition" when="1998">
-        <label>UNESCO exhibition dedicated to Fuzûlî</label>
-      </event>
-      <event xml:id="ev-unesco-1999" type="exhibition" when="1999">
-        <label>UNESCO exhibition for the 1,300th anniversary of the Book of Dede Korkut</label>
-      </event>
-      <event xml:id="ev-new-pearls" type="exhibition" when="2017-11-16">
-        <label>New Pearls of the Collection (exhibition for the 50th anniversary)</label>
-      </event>
-      <event xml:id="ev-round-table" type="conference" when="2017-11-16">
-        <label>Round table "Textile Collections in Museums"</label>
-      </event>
-      <event xml:id="ev-national-status" type="decision" when="2019-07-15">
-        <label>Granting of the National status to the museum</label>
-      </event>
-      <event xml:id="ev-inclusion" type="programme" when="2019">
-        <label>Launch of the inclusive programmes for persons with disabilities</label>
-      </event>
-      <event xml:id="ev-virtual" type="exhibition" when="2020">
-        <label>Virtual exposition with sign language interpretation</label>
-      </event>
-      <event xml:id="ev-55th" type="celebration" when="2022-11">
-        <label>55th anniversary of the museum</label>
-      </event>
-      <event xml:id="ev-contemporary-space" type="celebration" when="2024-08-26">
-        <label>Contemporary Space for an Ancient Art (10th anniversary of the new building)</label>
-      </event>
-      <event xml:id="ev-battle-champions" type="tournament" from="2025-04-29" to="2025-04-30">
-        <label>Battle of Champions chess tournament</label>
-      </event>
-      <event xml:id="ev-cidoc-award" type="award" when="2018">
-        <label>CIDOC award for Best Experience in intangible cultural heritage databases</label>
-      </event>
-      <event xml:id="ev-emya" type="award" when="2018">
-        <idno type="Wikidata">Q1378151</idno>
-        <label>Nomination for the European Museum of the Year Award</label>
-      </event>
-      <event xml:id="ev-umay" type="award" when="2022">
-        <label>Umay National Prize</label>
-      </event>
-      <event xml:id="ev-tripadvisor" type="award" from="2017" to="2023">
-        <label>Tripadvisor Certificate of Excellence</label>
-      </event>
-      <event xml:id="ev-constitutional-revolution" type="revolution" from="1905" to="1911">
-        <idno type="Wikidata">Q1368440</idno>
-        <label>Persian Constitutional Revolution</label>
-      </event>
-      <event xml:id="ev-destalinization" type="process" from="1953" to="1964">
-        <label>De-Stalinization</label>
       </event>
     </listEvent>
 
     <!-- ========================= MENTIONED WORKS ========================= -->
     <listBibl type="mentioned-works">
-      <bibl xml:id="dede-korkut">
-        <title>Book of Dede Korkut</title>
-        <idno type="Wikidata">Q903320</idno>
-        <idno type="VIAF">175023609</idno>
-      </bibl>
-      <bibl xml:id="ijhs">
-        <title level="j">International Journal of Heritage Studies</title>
-        <idno type="Wikidata">Q15759099</idno>
-      </bibl>
       <bibl xml:id="wikipedia-page">
         <title>Azerbaijan Carpet Museum</title>
         <publisher>Wikipedia</publisher>
@@ -782,7 +307,7 @@
       </biblStruct>
       <biblStruct xml:id="b10" type="webPage">
         <analytic>
-          <author ref="#taghiyeva"><persName><forename>Роя</forename> <surname>Тагиева</surname></persName></author>
+          <author><persName><forename>Роя</forename> <surname>Тагиева</surname></persName></author>
           <title level="a" xml:lang="ru">Музей Ковра: Новое видение традиции, Музей – памятник – наследие</title>
           <idno type="URI">https://museumstudy.ru/wp-content/uploads/2017/11/Tagieva.pdf</idno>
         </analytic>
@@ -1254,13 +779,13 @@
       </biblStruct>
       <biblStruct xml:id="b55" type="journalArticle">
         <analytic>
-          <author ref="#mozaffari"><persName><forename>Ali</forename> <surname>Mozaffari</surname></persName></author>
-          <author ref="#barry"><persName><forename>James</forename> <surname>Barry</surname></persName></author>
+          <author><persName><forename>Ali</forename> <surname>Mozaffari</surname></persName></author>
+          <author><persName><forename>James</forename> <surname>Barry</surname></persName></author>
           <title level="a">Heritage and territorial disputes in the Armenia–Azerbaijan conflict: a comparative analysis of the carpet museums of Baku and Shusha</title>
           <idno type="DOI">10.1080/13527258.2021.1993965</idno>
         </analytic>
         <monogr>
-          <title level="j" ref="#ijhs">International Journal of Heritage Studies</title>
+          <title level="j">International Journal of Heritage Studies</title>
           <imprint>
             <biblScope unit="volume">28</biblScope>
             <biblScope unit="issue">3</biblScope>
@@ -1275,18 +800,8 @@
     <listRelation>
       <!-- museum: places and history -->
       <relation name="located-in" ref="schema:location" active="#ancm" passive="#new-building"/>
-      <relation name="contained-in-place" ref="schema:containedInPlace" active="#new-building" passive="#boulevard"/>
-      <relation name="contained-in-place" ref="schema:containedInPlace" active="#boulevard" passive="#baku"/>
-      <relation name="contained-in-place" ref="schema:containedInPlace" active="#juma-mosque" passive="#icherisheher"/>
-      <relation name="contained-in-place" ref="schema:containedInPlace" active="#icherisheher" passive="#baku"/>
-      <relation name="contained-in-place" ref="schema:containedInPlace" active="#museum-center" passive="#neftchiler"/>
-      <relation name="contained-in-place" ref="schema:containedInPlace" active="#neftchiler" passive="#baku"/>
-      <relation name="contained-in-place" ref="schema:containedInPlace" active="#baku" passive="#azerbaijan"/>
-      <relation name="contained-in-place" ref="schema:containedInPlace" active="#shusha" passive="#karabakh"/>
-      <relation name="contained-in-place" ref="schema:containedInPlace" active="#shamakhi" passive="#shirvan"/>
+      <relation name="contained-in-place" ref="schema:containedInPlace" active="#new-building #juma-mosque #museum-center" passive="#baku"/>
       <relation name="architect" ref="dcterms:creator" active="#new-building" passive="#janz"/>
-      <relation name="director" ref="schema:employee" active="#ancm" passive="#malikova"/>
-      <relation name="first-director" ref="schema:founder" active="#ancm" passive="#aziz-aliyev"/>
       <relation name="curator-of" ref="crm:P109i_is_current_or_former_curator_of" active="#ancm" passive="#ancm-collection"/>
       <relation name="collection-named-after" ref="wdt:P138" active="#ancm-collection" passive="#karimov"/>
       <relation name="former-curator-of" ref="crm:P109i_is_current_or_former_curator_of" active="#shusha-museum" passive="#shusha-carpets"/>
@@ -1294,14 +809,9 @@
       <relation name="classification-created-by" ref="dcterms:creator" active="#karimov-classification" passive="#karimov"/>
       <relation name="subject" ref="dcterms:subject" active="#ancm" passive="#azerbaijani-carpet"/>
       <relation name="subject" ref="dcterms:subject" active="#ancm" passive="#carpet-weaving"/>
-      <relation name="member-of" ref="schema:memberOf" active="#grover-schiltz" passive="#corts"/>
-      <relation name="part-of" ref="schema:parentOrganization" active="#cidoc" passive="#icom"/>
-
       <!-- formation and moves -->
       <relation name="has-formed" ref="crm:P95_has_formed" active="#ev-foundation" passive="#ancm"/>
       <relation name="took-place-at" ref="crm:P7_took_place_at" active="#ev-foundation" passive="#juma-mosque"/>
-      <relation name="took-place-at" ref="crm:P7_took_place_at" active="#ev-first-exhibition" passive="#juma-mosque"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-first-exhibition" passive="#ancm"/>
       <relation name="moved" ref="crm:P25_moved" active="#ev-move-1992 #ev-opening-2014" passive="#ancm-collection"/>
       <relation name="moved" ref="crm:P25_moved" active="#ev-shusha-evacuation" passive="#shusha-carpets"/>
       <relation name="moved-from" ref="crm:P27_moved_from" active="#ev-move-1992" passive="#juma-mosque"/>
@@ -1311,88 +821,15 @@
       <relation name="moved-from" ref="crm:P27_moved_from" active="#ev-shusha-evacuation" passive="#shusha"/>
       <relation name="moved-to" ref="crm:P26_moved_to" active="#ev-shusha-evacuation" passive="#baku"/>
       <relation name="carried-out-by" ref="crm:P14_carried_out_by" active="#ev-shusha-evacuation" passive="#shusha-museum"/>
-      <relation name="happened-before" ref="crm:P183_ends_before_the_start_of" active="#ev-shusha-evacuation" passive="#ev-battle-shusha"/>
-      <relation name="took-place-at" ref="crm:P7_took_place_at" active="#ev-battle-shusha" passive="#shusha"/>
-
-      <!-- exhibitions and events -->
-      <relation name="about" ref="schema:about" active="#ev-burned-culture" passive="#shusha-carpets"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-burned-culture" passive="#ancm"/>
-      <relation name="location" ref="schema:location" active="#ev-burned-culture" passive="#new-building"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-unesco-1998" passive="#unesco"/>
-      <relation name="location" ref="schema:location" active="#ev-unesco-1998" passive="#paris"/>
-      <relation name="about" ref="schema:about" active="#ev-unesco-1998" passive="#fuzuli"/>
-      <relation name="contributor" ref="schema:contributor" active="#ev-unesco-1998" passive="#ancm"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-unesco-1999" passive="#unesco"/>
-      <relation name="about" ref="schema:about" active="#ev-unesco-1999" passive="#dede-korkut"/>
-      <relation name="contributor" ref="schema:contributor" active="#ev-unesco-1999" passive="#ancm"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-new-pearls" passive="#ancm"/>
-      <relation name="about" ref="schema:about" active="#ev-new-pearls" passive="#karimov"/>
-      <relation name="sub-event" ref="schema:subEvent" active="#ev-new-pearls" passive="#ev-round-table"/>
-      <relation name="decided-by" ref="crm:P14_carried_out_by" active="#ev-national-status" passive="#cabinet"/>
-      <relation name="concerns" ref="crm:P12_occurred_in_the_presence_of" active="#ev-national-status" passive="#ancm"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-inclusion" passive="#ancm"/>
-      <relation name="about" ref="schema:about" active="#ev-inclusion" passive="#braille"/>
-      <relation name="about" ref="schema:about" active="#ev-virtual" passive="#sign-language"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-virtual" passive="#ancm"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-55th" passive="#ancm"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-contemporary-space" passive="#ancm"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-contemporary-space" passive="#mincult"/>
-      <relation name="location" ref="schema:location" active="#ev-contemporary-space" passive="#new-building"/>
-      <relation name="organizer" ref="schema:organizer" active="#ev-battle-champions" passive="#chess-federation"/>
-      <relation name="location" ref="schema:location" active="#ev-battle-champions" passive="#new-building"/>
-
-      <!-- awards -->
-      <relation name="award-received" ref="wdt:P166" active="#ancm" passive="#ev-cidoc-award"/>
-      <relation name="conferred-by" ref="crm:P14_carried_out_by" active="#ev-cidoc-award" passive="#cidoc"/>
-      <relation name="nominated-for" ref="wdt:P1411" active="#ancm" passive="#ev-emya"/>
-      <relation name="award-received" ref="wdt:P166" active="#ancm" passive="#ev-umay"/>
-      <relation name="award-received" ref="wdt:P166" active="#ancm" passive="#ev-tripadvisor"/>
-      <relation name="conferred-by" ref="crm:P14_carried_out_by" active="#ev-tripadvisor" passive="#tripadvisor"/>
-
       <!-- people -->
       <relation name="worked-with-the-collection" ref="schema:affiliation" active="#karimov" passive="#ancm"/>
-      <relation name="contributed-to-the-collection" ref="schema:affiliation" active="#afandiyev" passive="#ancm"/>
-      <relation name="contributed-to-the-collection" ref="schema:affiliation" active="#guliyev" passive="#ancm"/>
-      <relation name="contributed-to-the-collection" ref="schema:affiliation" active="#abdullayeva" passive="#ancm"/>
-      <relation name="contributed-to-the-collection" ref="schema:affiliation" active="#taghiyeva" passive="#ancm"/>
-      <relation name="contributed-to-the-collection" ref="schema:affiliation" active="#kubra-aliyeva" passive="#ancm"/>
-      <relation name="spouse" ref="schema:spouse" mutual="#beverly-schiltz #grover-schiltz"/>
-      <relation name="sibling-or-relative" ref="schema:relatedTo" mutual="#metin-konukchu #huseyn-konukchu"/>
-      <relation name="spouse" ref="schema:spouse" mutual="#hillary-jones #jay-jones"/>
-      <relation name="supplier-of-objects" ref="schema:sponsor" active="#ancm" passive="#anas"/>
-      <relation name="supplier-of-objects" ref="schema:sponsor" active="#ancm" passive="#azerkhalcha"/>
-
       <!-- classification of the objects (SKOS) -->
-      <relation name="type" ref="dcterms:type" active="#ajdahali #achma-yumma #bahmanli #baghchada-gullar" passive="#grp-karabakh"/>
-      <relation name="type" ref="dcterms:type" active="#salyan-khilasi #sor-sor #pashali" passive="#grp-shirvan"/>
-      <relation name="type" ref="dcterms:type" active="#hajigayib #sirt-chichi" passive="#grp-guba"/>
-      <relation name="type" ref="dcterms:type" active="#shikhli" passive="#grp-gazakh"/>
-      <relation name="type" ref="dcterms:type" active="#khila-buta" passive="#grp-baku"/>
-      <relation name="type" ref="dcterms:type" active="#garagoyunlu-kilim" passive="#garagoyunlu"/>
-      <relation name="type" ref="dcterms:type" active="#garagoyunlu-kilim #pashali" passive="#kilim"/>
-      <relation name="type" ref="dcterms:type" active="#ajdahali #salyan-khilasi #baghchada-gullar #shamakhi-carpet #khatai-carpet #nakhchivan-carpet #hajigayib #sirt-chichi #khila-buta #gonagkend #sor-sor #lampa #shikhli #achma-yumma #bahmanli #constitutional-carpet" passive="#azerbaijani-carpet"/>
-      <relation name="type" ref="dcterms:type" active="#embroidery-18c" passive="#embroidery"/>
-      <relation name="type" ref="dcterms:type" active="#qajar-jewellery" passive="#jewellery"/>
-      <relation name="depicts" ref="crm:P62_depicts" active="#constitutional-carpet" passive="#ev-constitutional-revolution"/>
-      <relation name="forms-part-of" ref="crm:P46i_forms_part_of" active="#ajdahali #salyan-khilasi #baghchada-gullar #shamakhi-carpet #embroidery-18c #khatai-carpet #nakhchivan-carpet #hajigayib #sirt-chichi #khila-buta #qajar-jewellery #gonagkend #sor-sor #garagoyunlu-kilim #lampa #pashali #shikhli #achma-yumma #bahmanli #constitutional-carpet" passive="#ancm-collection"/>
-      <relation name="current-keeper" ref="crm:P50_has_current_keeper" active="#ajdahali #salyan-khilasi #baghchada-gullar #shamakhi-carpet #embroidery-18c #khatai-carpet #nakhchivan-carpet #hajigayib #sirt-chichi #khila-buta #qajar-jewellery #gonagkend #sor-sor #garagoyunlu-kilim #lampa #pashali #shikhli #achma-yumma #bahmanli #constitutional-carpet" passive="#ancm"/>
-
-      <!-- provenance: who transferred the title of the objects to the museum -->
-      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#ajdahali #salyan-khilasi" passive="#beverly-schiltz"/>
-      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#baghchada-gullar" passive="#tahirov"/>
-      <relation name="sold-by" ref="crm:P23_transferred_title_from" active="#shamakhi-carpet" passive="#austria-auction"/>
-      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#embroidery-18c #khatai-carpet #nakhchivan-carpet" passive="#ha-foundation"/>
-      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#hajigayib" passive="#cattai"/>
-      <relation name="sold-by" ref="crm:P23_transferred_title_from" active="#qajar-jewellery" passive="#sothebys"/>
-      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#gonagkend" passive="#hillary-jones #jay-jones"/>
-      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#sor-sor" passive="#bottini"/>
-      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#pashali #shikhli #achma-yumma #bahmanli" passive="#metin-konukchu #huseyn-konukchu #cattai #abasi"/>
-      <relation name="former-owner" ref="crm:P51_has_former_or_current_owner" active="#ajdahali #salyan-khilasi" passive="#grover-schiltz"/>
+      <relation name="type" ref="dcterms:type" active="#ajdahali" passive="#grp-karabakh"/>
+      <relation name="type" ref="dcterms:type" active="#ajdahali #lampa" passive="#azerbaijani-carpet"/>
+      <relation name="forms-part-of" ref="crm:P46i_forms_part_of" active="#ajdahali #lampa" passive="#ancm-collection"/>
+      <relation name="current-keeper" ref="crm:P50_has_current_keeper" active="#ajdahali #lampa" passive="#ancm"/>
 
       <!-- bibliography -->
-      <relation name="author" ref="dcterms:creator" active="#b55" passive="#mozaffari #barry"/>
-      <relation name="published-in" ref="dcterms:isPartOf" active="#b55" passive="#ijhs"/>
-      <relation name="author" ref="dcterms:creator" active="#b10" passive="#taghiyeva"/>
       <relation name="publisher" ref="dcterms:publisher" active="#b09 #b12" passive="#ancm"/>
       <relation name="subject" ref="dcterms:subject" active="#wikipedia-page #b09 #b55" passive="#ancm"/>
       <relation name="includes-quotation-from" ref="cito:includesQuotationFrom" active="#wikipedia-page" passive="#b55"/>
@@ -1408,13 +845,13 @@
           <label>Established</label>
           <item><date when="1967">1967</date></item>
           <label>Location</label>
-          <item><placeName ref="#new-building">Mikayil Huseynov Street 28</placeName>, <placeName ref="#baku">Baku</placeName>, <placeName ref="#azerbaijan">Azerbaijan</placeName></item>
+          <item><placeName ref="#new-building">Mikayil Huseynov Street 28</placeName>, <placeName ref="#baku">Baku</placeName>, Azerbaijan</item>
           <label>Coordinates</label>
           <item><geo>40.359722 49.835556</geo></item>
           <label>Type</label>
           <item><term>Museum</term></item>
           <label>Director</label>
-          <item><persName ref="#malikova">Amina Malikova</persName></item>
+          <item>Amina Malikova</item>
           <label>Public transit access</label>
           <item><placeName>Icheri Sheher metro station</placeName>, Baku Funicular</item>
           <label>Website</label>
@@ -1423,54 +860,54 @@
       </div>
 
       <div type="lead">
-        <p><orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName> (<foreign xml:lang="az"><orgName ref="#ancm">Azərbaycan Milli Xalça Muzeyi</orgName></foreign>, formerly called the <orgName ref="#ancm" type="former">Azerbaijan Carpet Museum</orgName>) is a museum located in <placeName ref="#baku">Baku</placeName> that displays <term ref="#azerbaijani-carpet">Azerbaijani carpets and rugs</term> with historical and modern weaving techniques and materials.<ptr type="citation" target="#b01"/> It has the largest collection of Azerbaijani carpets in the world.<ptr type="citation" target="#b02"/> First opened on <placeName ref="#neftchiler">Neftchiler Avenue</placeName> in <date when="1967">1967</date>, it moved to a new building in the <placeName ref="#boulevard">Baku seafront park</placeName> in <date when="2014">2014</date>.<ptr type="citation" target="#b01"/><ptr type="citation" target="#b03"/></p>
+        <p><orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName> (<foreign xml:lang="az"><orgName ref="#ancm">Azərbaycan Milli Xalça Muzeyi</orgName></foreign>, formerly called the <orgName ref="#ancm" type="former">Azerbaijan Carpet Museum</orgName>) is a museum located in <placeName ref="#baku">Baku</placeName> that displays <term ref="#azerbaijani-carpet">Azerbaijani carpets and rugs</term> with historical and modern weaving techniques and materials.<ptr type="citation" target="#b01"/> It has the largest collection of Azerbaijani carpets in the world.<ptr type="citation" target="#b02"/> First opened on Neftchiler Avenue in <date when="1967">1967</date>, it moved to a new building in the Baku seafront park in <date when="2014">2014</date>.<ptr type="citation" target="#b01"/><ptr type="citation" target="#b03"/></p>
       </div>
 
       <div type="section" xml:id="history">
         <head>History</head>
-        <p><rs type="event" ref="#ev-foundation">The museum was established in <date when="1967">1967</date></rs> and was initially located in the <placeName ref="#juma-mosque">Juma Mosque</placeName> in <placeName ref="#icherisheher">Icheri Sheher</placeName>. The mosque was built in the <date notBefore="1400" notAfter="1499">15th century</date> and renovated in the <date notBefore="1800" notAfter="1899">19th century</date>. <rs type="event" ref="#ev-first-exhibition">Its first exhibition was held in <date when="1972">1972</date></rs>. In <date when="1992">1992</date>, after the collapse of <placeName ref="#ussr">USSR</placeName>, <rs type="event" ref="#ev-move-1992">the museum was moved to the second floor of what is now the <placeName ref="#museum-center">Baku Museum Center</placeName></rs>,<ptr type="citation" target="#b04"/> a building that had originally been the <placeName ref="#museum-center" type="former">Lenin museum</placeName>.<ptr type="citation" target="#b05"/> The collection was named in honour of the carpet designer <persName ref="#karimov">Latif Karimov</persName>.</p>
-        <p>Plans to move the collection to a new purpose-built building began in <date when="2010">2010</date>, and a new building was due to open in late <date when="2012">2012</date><ptr type="citation" target="#b06"/> with a visit being made by President <persName ref="#ilham-aliyev">Ilham Aliyev</persName> in <date when="2013-09">September 2013</date>.<ptr type="citation" target="#b07"/> <rs type="event" ref="#ev-opening-2014">The museum opened on <date when="2014-08-26">26 August 2014</date></rs>, as the <orgName ref="#ancm" type="former">Azerbaijan Carpet Museum</orgName>, dropping its much longer official title.<ptr type="citation" target="#b08"/></p>
+        <p><rs type="event" ref="#ev-foundation">The museum was established in <date when="1967">1967</date></rs> and was initially located in the <placeName ref="#juma-mosque">Juma Mosque</placeName> in Icheri Sheher. The mosque was built in the <date notBefore="1400" notAfter="1499">15th century</date> and renovated in the <date notBefore="1800" notAfter="1899">19th century</date>. Its first exhibition was held in <date when="1972">1972</date>. In <date when="1992">1992</date>, after the collapse of USSR, <rs type="event" ref="#ev-move-1992">the museum was moved to the second floor of what is now the <placeName ref="#museum-center">Baku Museum Center</placeName></rs>,<ptr type="citation" target="#b04"/> a building that had originally been the <placeName ref="#museum-center" type="former">Lenin museum</placeName>.<ptr type="citation" target="#b05"/> The collection was named in honour of the carpet designer <persName ref="#karimov">Latif Karimov</persName>.</p>
+        <p>Plans to move the collection to a new purpose-built building began in <date when="2010">2010</date>, and a new building was due to open in late <date when="2012">2012</date><ptr type="citation" target="#b06"/> with a visit being made by President Ilham Aliyev in <date when="2013-09">September 2013</date>.<ptr type="citation" target="#b07"/> <rs type="event" ref="#ev-opening-2014">The museum opened on <date when="2014-08-26">26 August 2014</date></rs>, as the <orgName ref="#ancm" type="former">Azerbaijan Carpet Museum</orgName>, dropping its much longer official title.<ptr type="citation" target="#b08"/></p>
 
         <div type="subsection">
           <head>Museum concept</head>
-          <p>The main objectives of the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName> are to collect, preserve, research, demonstrate, and promote unique samples of carpet art, which is the national heritage of <placeName ref="#azerbaijan">Azerbaijan</placeName>.<ptr type="citation" target="#b09"/><ptr type="citation" target="#b10"/><ptr type="citation" target="#b11"/></p>
+          <p>The main objectives of the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName> are to collect, preserve, research, demonstrate, and promote unique samples of carpet art, which is the national heritage of Azerbaijan.<ptr type="citation" target="#b09"/><ptr type="citation" target="#b10"/><ptr type="citation" target="#b11"/></p>
         </div>
 
         <div type="subsection">
           <head>Creation of the Collection</head>
-          <p>Since <date when="1967">1967</date>, with the support of the country's leadership, the museum has regularly had the opportunity to expand its collection by purchasing handicraft samples from the population, folk industry, and the <orgName ref="#azerkhalcha">Azerkhalcha Scientific and Creative Production Association</orgName>. It was during those years that some examples, considered masterpieces of Azerbaijani carpet art, were acquired for the museum. Thanks to the support of state officials and primarily National Leader <persName ref="#heydar-aliyev">Heydar Aliyev</persName>, a budget was allocated from the state treasury immediately after the establishment of the museum for the purchase of exhibits and the organization of expeditions to the regions. This work was led by <persName ref="#karimov">Latif Karimov</persName>.<ptr type="citation" target="#b09"/></p>
-          <p>Leading scholars of the country took part in the collection and further development of the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>’s collections: <persName ref="#afandiyev">Rasim Afandiyev</persName>, Honored Art Worker and the museum’s first director <persName ref="#aziz-aliyev">Aziz Aliyev</persName>, Doctor of Historical Sciences <persName ref="#guliyev">Hasan Guliyev</persName>, Candidate of Art History <persName ref="#abdullayeva">Najiba Abdullayeva</persName>, Doctors of Art History, professors <persName ref="#taghiyeva">Roya Taghiyeva</persName> and <persName ref="#kubra-aliyeva">Kubra Aliyeva</persName>.<ptr type="citation" target="#b12"/><ptr type="citation" target="#b13"/></p>
-          <p>On the instructions of the museum management, with the help of scholars, ancient carpets, carpet products, <term ref="#embroidery">embroidery</term>, samples of <term ref="#metalwork">artistic metalwork</term>, traditional costumes, etc., were acquired from the population. The <orgName ref="#anas">Azerbaijan National Academy of Sciences</orgName> regularly provided the museum with various finds made of ceramic, bronze, and bone, as well as <term ref="#jewellery">jewelry</term> from ancient times. Over time, the museum’s collections were also enriched with works by contemporary artists. These mainly include works by carpet artists and, later, by sculptors, ceramic artists, jewelers, and woodcarving masters.<ptr type="citation" target="#b14"/></p>
-          <p>Over the years of its activity, the museum has continuously developed and has become one of the most important fund-storages for the preservation of <placeName ref="#azerbaijan">Azerbaijan</placeName>’s national cultural heritage. As a result of numerous scientific-research expeditions carried out in various regions of Azerbaijan, the museum’s fund was enriched with the country’s tangible and intangible cultural assets. The museum vault houses more than <num value="10000">10,000</num> exhibits and includes seven collections: <term ref="#pile-carpet">pile</term><ptr type="citation" target="#b15"/> and <term ref="#flat-woven">flat-woven carpets</term>, carpet products, <term ref="#metalwork">artistic metalwork</term>, textiles, costumes, <term ref="#embroidery">embroidery</term>, <term ref="#ceramics">ceramics</term>, glass, wood, paper, and <term ref="#jewellery">jewelry</term>. The museum stores rare items dating back to the <term ref="#bronze-age">Bronze Age</term>, the Ancient Period, and the early Middle Ages, while the majority of the collection belongs to the <date notBefore="1600" notAfter="1999">17th–20th centuries</date>.<ptr type="citation" target="#b13"/><ptr type="citation" target="#b16"/></p>
-          <p>In the post-independence period, the museum’s funds were enriched with valuable items gifted by the <orgName ref="#ha-foundation">Heydar Aliyev Foundation</orgName> and the <orgName ref="#mincult">Ministry of Culture of the Republic of Azerbaijan</orgName>. At the same time, carpets are donated to the museum by private collectors, philanthropists, and individuals from both local and international communities. In <date when="2013">2013</date>, <persName ref="#beverly-schiltz">Beverly Schiltz</persName>, the widow of <persName ref="#grover-schiltz">Grover Schiltz</persName>, who had been a member of the <orgName ref="#corts">Chicago Oriental Rug and Textile Society</orgName>, donated two valuable Azerbaijani carpets from the collection of the deceased to the museum. One of them is the <objectName ref="#salyan-khilasi">Salyan Khilasi</objectName> (<placeName ref="#shirvan">Shirvan</placeName>, <date notBefore="1800" notAfter="1899">19th century</date>), and the other is the <objectName ref="#ajdahali">Ajdahali (Dragon) carpet</objectName> from <placeName ref="#karabakh">Karabakh</placeName>, dated to the <date notBefore="1675" notAfter="1699">late 17th century</date>.<ptr type="citation" target="#b10"/><ptr type="citation" target="#b09"/><ptr type="citation" target="#b15"/><ptr type="citation" target="#b17"/></p>
-          <p>In <date when="2017">2017</date>, on the occasion of the 50th anniversary of the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>, a <objectName ref="#embroidery-18c">rare 18th-century embroidery piece</objectName> was purchased from a foreign auction house by the <orgName ref="#ha-foundation">Heydar Aliyev Foundation</orgName> and donated to the museum.<ptr type="citation" target="#b18"/><ptr type="citation" target="#b19"/> In the same year, <persName ref="#tahirov">Elshad Tahirov</persName>, a U.S. citizen of Azerbaijani origin, bought the <objectName ref="#baghchada-gullar">Baghchada Gullar (Flowers in the Garden)</objectName> carpet of the <term ref="#grp-karabakh">Karabakh group</term> at an auction and donated it to the museum.<ptr type="citation" target="#b20"/> Also in <date when="2017">2017</date>, for the first time in its history, the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName> acquired a <objectName ref="#shamakhi-carpet">Shamakhi carpet</objectName> dating from the <date notBefore="1675" notAfter="1725">late 17th to early 18th century</date> from the <orgName ref="#austria-auction">Austria Auction Company</orgName>.<ptr type="citation" target="#b09"/><ptr type="citation" target="#b15"/></p>
-          <p>In <date when="2018">2018</date>, the <orgName ref="#ha-foundation">Heydar Aliyev Foundation</orgName> donated the <objectName ref="#khatai-carpet">Khatai</objectName> and <objectName ref="#nakhchivan-carpet">Nakhchivan</objectName> carpets, dating back to the <date notBefore="1600" notAfter="1699">17th century</date> and considered among the most valuable items in the collection, to the museum.<ptr type="citation" target="#b21"/> In the same year, Italian collector <persName ref="#cattai">Mirco Cattai</persName> donated the <date notBefore="1800" notAfter="1899">19th-century</date> <objectName ref="#hajigayib">Hajigayib carpet</objectName> from <placeName ref="#guba">Guba</placeName> to the museum. In addition, the museum's collection was enriched with two more exhibits—the <objectName ref="#sirt-chichi">Sirt Chichi carpet</objectName> from <placeName ref="#guba">Guba</placeName> and the <objectName ref="#khila-buta">Khila Buta carpet</objectName> from <placeName ref="#baku">Baku</placeName>.<ptr type="citation" target="#b22"/></p>
-          <p>In <date when="2019">2019</date>, for the first time in the museum's history, <objectName ref="#qajar-jewellery">two Qajar period women's jewelry pieces</objectName> were purchased from the <orgName ref="#sothebys">Sotheby’s Auction House</orgName>.<ptr type="citation" target="#b23"/> The <date notBefore="1800" notAfter="1899">19th-century</date> <objectName ref="#gonagkend">Gonagkend carpet</objectName> was donated to the museum by U.S. citizens <persName ref="#hillary-jones">Hillary-Dumas Jones</persName> and <persName ref="#jay-jones">Jay Jones</persName>.<ptr type="citation" target="#b24"/></p>
-          <p>In <date when="2020">2020</date>, Italian collector <persName ref="#bottini">Erminio Bottini</persName> donated the <objectName ref="#sor-sor">Sor-sor carpet</objectName>, woven in <date when="1811">1811</date> and belonging to the <term ref="#grp-shirvan">Shirvan group</term>, to the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>.<ptr type="citation" target="#b15"/><ptr type="citation" target="#b25"/></p>
-          <p>In <date when="2024">2024</date>, unique examples of decorative applied art were returned to the homeland and donated to the museum. Thus, <persName ref="#metin-konukchu">Metin</persName> and <persName ref="#huseyn-konukchu">Huseyn Konukchu</persName> (Turkey), <persName ref="#cattai">Mirco Cattai</persName> (Italy), and <persName ref="#abasi">Hojat Abasi</persName> (Germany) donated the <date notBefore="1875" notAfter="1910">late 19th – early 20th century</date> <objectName ref="#pashali">Pashali kilim</objectName> (<placeName ref="#shirvan">Shirvan</placeName>), <objectName ref="#shikhli">Shikhli</objectName> (<placeName ref="#gazakh">Gazakh</placeName>), <objectName ref="#achma-yumma">Achma-Yumma</objectName>, and <objectName ref="#bahmanli">Bahmanli</objectName> (<placeName ref="#karabakh">Karabakh</placeName>) carpets from their collections to the museum.<ptr type="citation" target="#b26"/><ptr type="citation" target="#b27"/><ptr type="citation" target="#b28"/></p>
+          <p>Since <date when="1967">1967</date>, with the support of the country's leadership, the museum has regularly had the opportunity to expand its collection by purchasing handicraft samples from the population, folk industry, and the Azerkhalcha Scientific and Creative Production Association. It was during those years that some examples, considered masterpieces of Azerbaijani carpet art, were acquired for the museum. Thanks to the support of state officials and primarily National Leader Heydar Aliyev, a budget was allocated from the state treasury immediately after the establishment of the museum for the purchase of exhibits and the organization of expeditions to the regions. This work was led by <persName ref="#karimov">Latif Karimov</persName>.<ptr type="citation" target="#b09"/></p>
+          <p>Leading scholars of the country took part in the collection and further development of the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>’s collections: Rasim Afandiyev, Honored Art Worker and the museum’s first director Aziz Aliyev, Doctor of Historical Sciences Hasan Guliyev, Candidate of Art History Najiba Abdullayeva, Doctors of Art History, professors Roya Taghiyeva and Kubra Aliyeva.<ptr type="citation" target="#b12"/><ptr type="citation" target="#b13"/></p>
+          <p>On the instructions of the museum management, with the help of scholars, ancient carpets, carpet products, embroidery, samples of artistic metalwork, traditional costumes, etc., were acquired from the population. The Azerbaijan National Academy of Sciences regularly provided the museum with various finds made of ceramic, bronze, and bone, as well as jewelry from ancient times. Over time, the museum’s collections were also enriched with works by contemporary artists. These mainly include works by carpet artists and, later, by sculptors, ceramic artists, jewelers, and woodcarving masters.<ptr type="citation" target="#b14"/></p>
+          <p>Over the years of its activity, the museum has continuously developed and has become one of the most important fund-storages for the preservation of Azerbaijan’s national cultural heritage. As a result of numerous scientific-research expeditions carried out in various regions of Azerbaijan, the museum’s fund was enriched with the country’s tangible and intangible cultural assets. The museum vault houses more than <num value="10000">10,000</num> exhibits and includes seven collections: pile<ptr type="citation" target="#b15"/> and flat-woven carpets, carpet products, artistic metalwork, textiles, costumes, embroidery, ceramics, glass, wood, paper, and jewelry. The museum stores rare items dating back to the Bronze Age, the Ancient Period, and the early Middle Ages, while the majority of the collection belongs to the <date notBefore="1600" notAfter="1999">17th–20th centuries</date>.<ptr type="citation" target="#b13"/><ptr type="citation" target="#b16"/></p>
+          <p>In the post-independence period, the museum’s funds were enriched with valuable items gifted by the Heydar Aliyev Foundation and the Ministry of Culture of the Republic of Azerbaijan. At the same time, carpets are donated to the museum by private collectors, philanthropists, and individuals from both local and international communities. In <date when="2013">2013</date>, Beverly Schiltz, the widow of Grover Schiltz, who had been a member of the Chicago Oriental Rug and Textile Society, donated two valuable Azerbaijani carpets from the collection of the deceased to the museum. One of them is the Salyan Khilasi (Shirvan, <date notBefore="1800" notAfter="1899">19th century</date>), and the other is the <objectName ref="#ajdahali">Ajdahali (Dragon) carpet</objectName> from Karabakh, dated to the <date notBefore="1675" notAfter="1699">late 17th century</date>.<ptr type="citation" target="#b10"/><ptr type="citation" target="#b09"/><ptr type="citation" target="#b15"/><ptr type="citation" target="#b17"/></p>
+          <p>In <date when="2017">2017</date>, on the occasion of the 50th anniversary of the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>, a rare 18th-century embroidery piece was purchased from a foreign auction house by the Heydar Aliyev Foundation and donated to the museum.<ptr type="citation" target="#b18"/><ptr type="citation" target="#b19"/> In the same year, Elshad Tahirov, a U.S. citizen of Azerbaijani origin, bought the Baghchada Gullar (Flowers in the Garden) carpet of the <term ref="#grp-karabakh">Karabakh group</term> at an auction and donated it to the museum.<ptr type="citation" target="#b20"/> Also in <date when="2017">2017</date>, for the first time in its history, the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName> acquired a Shamakhi carpet dating from the <date notBefore="1675" notAfter="1725">late 17th to early 18th century</date> from the Austria Auction Company.<ptr type="citation" target="#b09"/><ptr type="citation" target="#b15"/></p>
+          <p>In <date when="2018">2018</date>, the Heydar Aliyev Foundation donated the Khatai and Nakhchivan carpets, dating back to the <date notBefore="1600" notAfter="1699">17th century</date> and considered among the most valuable items in the collection, to the museum.<ptr type="citation" target="#b21"/> In the same year, Italian collector Mirco Cattai donated the <date notBefore="1800" notAfter="1899">19th-century</date> Hajigayib carpet from Guba to the museum. In addition, the museum's collection was enriched with two more exhibits—the Sirt Chichi carpet from Guba and the Khila Buta carpet from <placeName ref="#baku">Baku</placeName>.<ptr type="citation" target="#b22"/></p>
+          <p>In <date when="2019">2019</date>, for the first time in the museum's history, two Qajar period women's jewelry pieces were purchased from the Sotheby’s Auction House.<ptr type="citation" target="#b23"/> The <date notBefore="1800" notAfter="1899">19th-century</date> Gonagkend carpet was donated to the museum by U.S. citizens Hillary-Dumas Jones and Jay Jones.<ptr type="citation" target="#b24"/></p>
+          <p>In <date when="2020">2020</date>, Italian collector Erminio Bottini donated the Sor-sor carpet, woven in <date when="1811">1811</date> and belonging to the Shirvan group, to the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>.<ptr type="citation" target="#b15"/><ptr type="citation" target="#b25"/></p>
+          <p>In <date when="2024">2024</date>, unique examples of decorative applied art were returned to the homeland and donated to the museum. Thus, Metin and Huseyn Konukchu (Turkey), Mirco Cattai (Italy), and Hojat Abasi (Germany) donated the <date notBefore="1875" notAfter="1910">late 19th – early 20th century</date> Pashali kilim (Shirvan), Shikhli (Gazakh), Achma-Yumma, and Bahmanli (Karabakh) carpets from their collections to the museum.<ptr type="citation" target="#b26"/><ptr type="citation" target="#b27"/><ptr type="citation" target="#b28"/></p>
         </div>
 
         <div type="subsection">
           <head>Visitors</head>
-          <p>Today, the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName> is one of the most visited cultural institutions of Azerbaijan.<ptr type="citation" target="#b26"/> During <date when="2016">2016</date>, Azerbaijan National Carpet Museum had approximately <num value="60000">60.000</num> visitors; in <date when="2017">2017</date>, the number of visitors exceeded <num value="85000">85.000</num>. In <date when="2018">2018</date>, the number of visitors reached <num value="110000">110.000</num>.<ptr type="citation" target="#b29"/> The year of <date when="2019">2019</date> marked many significant events for Azerbaijan National Carpet Museum. Firstly, Azerbaijan National Carpet Museum had <num value="122143">122.143</num> visitors, thus breaking its own record and becoming the country’s most visited museum.<ptr type="citation" target="#b24"/><ptr type="citation" target="#b30"/> One of the major milestones of 2019 was the <rs type="event" ref="#ev-inclusion">launch of inclusive initiatives</rs> at Azerbaijan National Carpet Museum. This means that the persons with disabilities can also visit the museum and explore its exposition.<ptr type="citation" target="#b24"/><ptr type="citation" target="#b31"/> Information on the inclusive programs of <orgName ref="#ancm">ANCM</orgName> has been presented to international museum organizations such as <orgName ref="#icom">ICOM</orgName> and <orgName ref="#nemo">NEMO</orgName>.<ptr type="citation" target="#b24"/> From the beginning of 2019, the employees of the Traditional Technologies Department and the Children’s Museum Department of Azerbaijan National Carpet Museum regularly conduct master-classes for the persons with disabilities.<ptr type="citation" target="#b32"/><ptr type="citation" target="#b33"/> All descriptive texts in the exposition are also provided in <term ref="#braille">Braille</term> for visually impaired persons. Moreover, the employees of the Traditional Technologies Department of the museum made the carpet samples, which combine the <term ref="#pile-carpet">pile</term> and <term ref="#flat-woven">flat weaving</term> techniques. These samples allow the visually impaired persons to tactilely feel shapes of traditional carpet ornaments.<ptr type="citation" target="#b34"/><ptr type="citation" target="#b35"/></p>
-          <p>In <date when="2020">2020</date>, the museum presented the <rs type="event" ref="#ev-virtual">virtual exposition provided with the <term ref="#sign-language">sign language</term> interpretation</rs> for the persons with hearing impairments. Also, the visitors can have a tour guided by sign language interpreter.<ptr type="citation" target="#b11"/> The museum also ensures accessibility for wheelchair users. Descriptive texts and exhibit labels are positioned for comfortable reading from a seated position. It is also easy to reach touchscreens.<ptr type="citation" target="#b32"/><ptr type="citation" target="#b30"/><ptr type="citation" target="#b36"/></p>
+          <p>Today, the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName> is one of the most visited cultural institutions of Azerbaijan.<ptr type="citation" target="#b26"/> During <date when="2016">2016</date>, Azerbaijan National Carpet Museum had approximately <num value="60000">60.000</num> visitors; in <date when="2017">2017</date>, the number of visitors exceeded <num value="85000">85.000</num>. In <date when="2018">2018</date>, the number of visitors reached <num value="110000">110.000</num>.<ptr type="citation" target="#b29"/> The year of <date when="2019">2019</date> marked many significant events for Azerbaijan National Carpet Museum. Firstly, Azerbaijan National Carpet Museum had <num value="122143">122.143</num> visitors, thus breaking its own record and becoming the country’s most visited museum.<ptr type="citation" target="#b24"/><ptr type="citation" target="#b30"/> One of the major milestones of 2019 was the launch of inclusive initiatives at Azerbaijan National Carpet Museum. This means that the persons with disabilities can also visit the museum and explore its exposition.<ptr type="citation" target="#b24"/><ptr type="citation" target="#b31"/> Information on the inclusive programs of <orgName ref="#ancm">ANCM</orgName> has been presented to international museum organizations such as ICOM and NEMO.<ptr type="citation" target="#b24"/> From the beginning of 2019, the employees of the Traditional Technologies Department and the Children’s Museum Department of Azerbaijan National Carpet Museum regularly conduct master-classes for the persons with disabilities.<ptr type="citation" target="#b32"/><ptr type="citation" target="#b33"/> All descriptive texts in the exposition are also provided in Braille for visually impaired persons. Moreover, the employees of the Traditional Technologies Department of the museum made the carpet samples, which combine the pile and flat weaving techniques. These samples allow the visually impaired persons to tactilely feel shapes of traditional carpet ornaments.<ptr type="citation" target="#b34"/><ptr type="citation" target="#b35"/></p>
+          <p>In <date when="2020">2020</date>, the museum presented the virtual exposition provided with the sign language interpretation for the persons with hearing impairments. Also, the visitors can have a tour guided by sign language interpreter.<ptr type="citation" target="#b11"/> The museum also ensures accessibility for wheelchair users. Descriptive texts and exhibit labels are positioned for comfortable reading from a seated position. It is also easy to reach touchscreens.<ptr type="citation" target="#b32"/><ptr type="citation" target="#b30"/><ptr type="citation" target="#b36"/></p>
           <p>In <date when="2022">2022</date>, museums, galleries, and other cultural institutions continued their activity after restrictions related to the COVID19 pandemic. In 2022 museums had more visitors compared to 2021. In <date when="2021">2021</date>, <num value="14398">14.398</num> men visited <orgName ref="#ancm">ANCM</orgName>, in <date when="2022">2022</date>, the number of visitors has reached <num value="70608">70.608</num>.<ptr type="citation" target="#b37"/></p>
         </div>
 
         <div type="subsection">
           <head>Events</head>
-          <p>On <date when="2017-11-16">16 November 2017</date>, in celebration of the 50th anniversary of the <orgName ref="#ancm">Azerbaijan Carpet Museum</orgName> and the anniversary of <persName ref="#karimov">Latif Karimov</persName>’s birth, the exhibition <title type="exhibition" ref="#ev-new-pearls">New Pearls of the Collection</title> was opened at the museum. On this occasion, a round table entitled <title type="event" ref="#ev-round-table">"Textile Collections in Museums"</title> was also held, with the participation of staff members from more than twenty regional history and local lore museums, as well as museums of the capital.<ptr type="citation" target="#b38"/> In addition, a tour entitled <title type="event">"Introducing the Collections and the Conservation and Restoration Department of the Azerbaijan Carpet Museum"</title> was organized for representatives of museums and public associations from Kazakhstan, Kyrgyzstan, and Russia.<ptr type="citation" target="#b39"/></p>
-          <p><rs type="event" ref="#ev-national-status">By the decision of the <orgName ref="#cabinet">Cabinet of Ministers of the Republic of Azerbaijan</orgName> dated <date when="2019-07-15">July 15, 2019</date>, the Azerbaijan Carpet Museum was granted the status of National</rs> for its exceptional services in the field of protection and promotion of the carpet art of our country.<ptr type="citation" target="#b40"/></p>
-          <p>In <date when="2022-11">November 2022</date>, <rs type="event" ref="#ev-55th">an event was held dedicated to the 55th anniversary</rs> of the establishment of the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>, the first carpet museum in the world. An artistic embroidery dating back to the early 18th century and two pairs of earrings dating to the second half of the 20th century were presented.<ptr type="citation" target="#b41"/></p>
-          <p>In <date when="2024-08">August 2024</date>, the event <title type="event" ref="#ev-contemporary-space">Contemporary Space for an Ancient Art</title> was held to commemorate the 10th anniversary of the museum’s new building. The event was held with the joint organization of the <orgName ref="#mincult">Ministry of Culture of the Republic of Azerbaijan</orgName> and the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>. A video project, <title type="video">Carpet for Me is...</title>, created with the participation of figures of art and culture, was presented to the guests. At the event, for the first time, carpets donated by collectors from various countries were showcased—these included the <objectName ref="#pashali">Pashali kilim</objectName> (<placeName ref="#shirvan">Shirvan</placeName>), <objectName ref="#shikhli">Shikhli</objectName> (<placeName ref="#gazakh">Gazakh</placeName>), <objectName ref="#achma-yumma">Achma-yumma</objectName> and <objectName ref="#bahmanli">Bahmanli</objectName> (<placeName ref="#karabakh">Karabakh</placeName>), dating from the 19th to the early 20th century.<ptr type="citation" target="#b42"/></p>
-          <p>On <date from="2025-04-29" to="2025-04-30">29–30 April 2025</date>, a tournament titled <title type="event" ref="#ev-battle-champions">Battle of Champions</title> was held at the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>, jointly organized by the <orgName ref="#chess-federation">Azerbaijan Chess Federation</orgName>, the Ministry of Youth and Sports of the Republic of Azerbaijan, and the Azerbaijan National Carpet Museum.<ptr type="citation" target="#b43"/></p>
+          <p>On <date when="2017-11-16">16 November 2017</date>, in celebration of the 50th anniversary of the <orgName ref="#ancm">Azerbaijan Carpet Museum</orgName> and the anniversary of <persName ref="#karimov">Latif Karimov</persName>’s birth, the exhibition <title type="exhibition">New Pearls of the Collection</title> was opened at the museum. On this occasion, a round table entitled <title type="event">"Textile Collections in Museums"</title> was also held, with the participation of staff members from more than twenty regional history and local lore museums, as well as museums of the capital.<ptr type="citation" target="#b38"/> In addition, a tour entitled <title type="event">"Introducing the Collections and the Conservation and Restoration Department of the Azerbaijan Carpet Museum"</title> was organized for representatives of museums and public associations from Kazakhstan, Kyrgyzstan, and Russia.<ptr type="citation" target="#b39"/></p>
+          <p>By the decision of the Cabinet of Ministers of the Republic of Azerbaijan dated <date when="2019-07-15">July 15, 2019</date>, the Azerbaijan Carpet Museum was granted the status of National for its exceptional services in the field of protection and promotion of the carpet art of our country.<ptr type="citation" target="#b40"/></p>
+          <p>In <date when="2022-11">November 2022</date>, an event was held dedicated to the 55th anniversary of the establishment of the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>, the first carpet museum in the world. An artistic embroidery dating back to the early 18th century and two pairs of earrings dating to the second half of the 20th century were presented.<ptr type="citation" target="#b41"/></p>
+          <p>In <date when="2024-08">August 2024</date>, the event <title type="event">Contemporary Space for an Ancient Art</title> was held to commemorate the 10th anniversary of the museum’s new building. The event was held with the joint organization of the Ministry of Culture of the Republic of Azerbaijan and the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>. A video project, <title type="video">Carpet for Me is...</title>, created with the participation of figures of art and culture, was presented to the guests. At the event, for the first time, carpets donated by collectors from various countries were showcased—these included the Pashali kilim (Shirvan), Shikhli (Gazakh), Achma-yumma and Bahmanli (Karabakh), dating from the 19th to the early 20th century.<ptr type="citation" target="#b42"/></p>
+          <p>On <date from="2025-04-29" to="2025-04-30">29–30 April 2025</date>, a tournament titled <title type="event">Battle of Champions</title> was held at the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName>, jointly organized by the Azerbaijan Chess Federation, the Ministry of Youth and Sports of the Republic of Azerbaijan, and the Azerbaijan National Carpet Museum.<ptr type="citation" target="#b43"/></p>
         </div>
 
         <div type="subsection">
           <head>Awards</head>
-          <p>From 2017–2022 and 2022–2023, the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName> was recognized as the Best Museum of the Year and received a <rs type="event" ref="#ev-tripadvisor">Certificate of Excellence</rs> from <orgName ref="#tripadvisor">TripAdvisor</orgName>, the most famous online travel platform.<ptr type="citation" target="#b44"/><ptr type="citation" target="#b45"/><ptr type="citation" target="#b46"/><ptr type="citation" target="#b47"/> In <date when="2018">2018</date>, the ANCM was <rs type="event" ref="#ev-cidoc-award">awarded for Best Experience in the field of intangible cultural heritage databases</rs> by the <orgName ref="#icom">International Council of Museums’ (ICOM)</orgName> <orgName ref="#cidoc">International Committee for Documentation (CIDOC)</orgName>. The Azerbaijan National Carpet Museum was also <rs type="event" ref="#ev-emya">nominated for the European Museum of the Year Award (EMYA)</rs> in <date when="2018">2018</date> and received a certificate for innovation in public engagement within the museum sector.<ptr type="citation" target="#b48"/></p>
-          <p>In <date when="2022">2022</date>, the Azerbaijan National Carpet Museum won the <rs type="event" ref="#ev-umay">Umay National Prize</rs>. Moreover, a group of museum employees received Honorary Diplomas from the <orgName ref="#mincult">Ministry of Culture of the Republic of Azerbaijan</orgName> for their contributions.<ptr type="citation" target="#b49"/></p>
-          <p>On <date when="2024-08-26">August 26, 2024</date>, the Azerbaijan National Carpet Museum held the <title type="event" ref="#ev-contemporary-space">Contemporary Space for an Ancient Art</title> event, dedicated to the 10th anniversary of the museum’s new building. The event was organized by the <orgName ref="#mincult">Ministry of Culture of the Republic of Azerbaijan</orgName> and the Azerbaijan National Carpet Museum. During the event, the museum received a Certificate of Appreciation from the Ministry of Culture of the Republic of Azerbaijan for its contribution to the preservation and promotion of carpet and folk and decorative art.<ptr type="citation" target="#b50"/></p>
+          <p>From 2017–2022 and 2022–2023, the <orgName ref="#ancm">Azerbaijan National Carpet Museum</orgName> was recognized as the Best Museum of the Year and received a Certificate of Excellence from TripAdvisor, the most famous online travel platform.<ptr type="citation" target="#b44"/><ptr type="citation" target="#b45"/><ptr type="citation" target="#b46"/><ptr type="citation" target="#b47"/> In <date when="2018">2018</date>, the ANCM was awarded for Best Experience in the field of intangible cultural heritage databases by the International Council of Museums’ (ICOM) International Committee for Documentation (CIDOC). The Azerbaijan National Carpet Museum was also nominated for the European Museum of the Year Award (EMYA) in <date when="2018">2018</date> and received a certificate for innovation in public engagement within the museum sector.<ptr type="citation" target="#b48"/></p>
+          <p>In <date when="2022">2022</date>, the Azerbaijan National Carpet Museum won the Umay National Prize. Moreover, a group of museum employees received Honorary Diplomas from the Ministry of Culture of the Republic of Azerbaijan for their contributions.<ptr type="citation" target="#b49"/></p>
+          <p>On <date when="2024-08-26">August 26, 2024</date>, the Azerbaijan National Carpet Museum held the <title type="event">Contemporary Space for an Ancient Art</title> event, dedicated to the 10th anniversary of the museum’s new building. The event was organized by the Ministry of Culture of the Republic of Azerbaijan and the Azerbaijan National Carpet Museum. During the event, the museum received a Certificate of Appreciation from the Ministry of Culture of the Republic of Azerbaijan for its contribution to the preservation and promotion of carpet and folk and decorative art.<ptr type="citation" target="#b50"/></p>
         </div>
       </div>
 
@@ -1481,27 +918,27 @@
 
       <div type="section" xml:id="collection">
         <head>Collection</head>
-        <p>The collection of the museum includes over <num value="10000">10,000</num> items of <term ref="#ceramics">ceramics</term>, <term ref="#metalwork">metal works</term> of the <date notBefore="1300" notAfter="1399">14th century</date>, <term ref="#jewellery">jewellery</term> from the <term ref="#bronze-age">Bronze Age</term>, <term ref="#carpet">carpets</term> and carpet items from the <date notBefore="1600" notAfter="1999">17th-20th centuries</date>, national garments and <term ref="#embroidery">embroidery</term>, and applied art works of the Modern Age.<ptr type="citation" target="#b52"/> The museum organizes public lectures and study courses on carpets and applied arts. It has a bookstore selling books on Azerbaijani crafts and carpet art.<ptr type="citation" target="#b02"/> The museum also holds a permanent collection from the <orgName ref="#shusha-museum">Shusha Museum of History</orgName>, from the city of <placeName ref="#shusha">Shusha</placeName>. <rs type="event" ref="#ev-shusha-evacuation">Some of the exhibited items from the Shusha museum were part of 600 carpets moved out of the museum</rs> before Shusha was <rs type="event" ref="#ev-battle-shusha">captured by Armenian troops in 1992</rs>. They are now displayed at the museum in an exhibition titled <title type="exhibition" ref="#ev-burned-culture">"Burned Culture"</title>.<ptr type="citation" target="#b05"/> In <date when="2020">2020</date>, the <objectName ref="#garagoyunlu-kilim">Garagoyunlu carpet</objectName> was included in the collection.<ptr type="citation" target="#b53"/> In <date when="2022-07">July 2022</date>, the museum presented its newest exhibit, the <objectName ref="#lampa">Lampa carpet</objectName>, originally woven in <placeName ref="#shusha">Shusha</placeName> during the <date notBefore="1930" notAfter="1939">1930s</date>.<ptr type="citation" target="#b54"/></p>
+        <p>The collection of the museum includes over <num value="10000">10,000</num> items of ceramics, metal works of the <date notBefore="1300" notAfter="1399">14th century</date>, jewellery from the Bronze Age, carpets and carpet items from the <date notBefore="1600" notAfter="1999">17th-20th centuries</date>, national garments and embroidery, and applied art works of the Modern Age.<ptr type="citation" target="#b52"/> The museum organizes public lectures and study courses on carpets and applied arts. It has a bookstore selling books on Azerbaijani crafts and carpet art.<ptr type="citation" target="#b02"/> The museum also holds a permanent collection from the <orgName ref="#shusha-museum">Shusha Museum of History</orgName>, from the city of <placeName ref="#shusha">Shusha</placeName>. <rs type="event" ref="#ev-shusha-evacuation">Some of the exhibited items from the Shusha museum were part of 600 carpets moved out of the museum</rs> before Shusha was captured by Armenian troops in 1992. They are now displayed at the museum in an exhibition titled <title type="exhibition">"Burned Culture"</title>.<ptr type="citation" target="#b05"/> In <date when="2020">2020</date>, the Garagoyunlu carpet was included in the collection.<ptr type="citation" target="#b53"/> In <date when="2022-07">July 2022</date>, the museum presented its newest exhibit, the <objectName ref="#lampa">Lampa carpet</objectName>, originally woven in <placeName ref="#shusha">Shusha</placeName> during the <date notBefore="1930" notAfter="1939">1930s</date>.<ptr type="citation" target="#b54"/></p>
       </div>
 
       <div type="section" xml:id="international-exhibitions">
         <head>International exhibitions</head>
-        <p>The museum does research and public service work. Every year, state and international exhibitions are organized, and catalogues on carpets are printed by the museum. The museum has also held exhibitions in more than 30 countries, including France, Germany, England, Japan, the Netherlands. In <date when="1998">1998</date>, <rs type="event" ref="#ev-unesco-1998">the museum participated in a <orgName ref="#unesco">UNESCO</orgName>-organized exhibition in <placeName ref="#paris">Paris</placeName> dedicated to <persName ref="#fuzuli">Fuzûlî</persName></rs> and in <date when="1999">1999</date>, <rs type="event" ref="#ev-unesco-1999">dedicated to the 1,300th anniversary of the <title ref="#dede-korkut">Book of Dede Korkut</title></rs> and displayed carpets, folk applied art items, including copper jugs, mugs, buckets, and saddlebags.<ptr type="citation" target="#b05"/></p>
+        <p>The museum does research and public service work. Every year, state and international exhibitions are organized, and catalogues on carpets are printed by the museum. The museum has also held exhibitions in more than 30 countries, including France, Germany, England, Japan, the Netherlands. In <date when="1998">1998</date>, the museum participated in a UNESCO-organized exhibition in Paris dedicated to Fuzûlî and in <date when="1999">1999</date>, dedicated to the 1,300th anniversary of the <title>Book of Dede Korkut</title> and displayed carpets, folk applied art items, including copper jugs, mugs, buckets, and saddlebags.<ptr type="citation" target="#b05"/></p>
       </div>
 
       <div type="section" xml:id="ideological-background">
         <head>Ideological background</head>
-        <p>According to the peer-reviewed <title level="j" ref="#ijhs">International Journal of Heritage Studies</title>, the basis of classification and exhibition in the carpet museum of <placeName ref="#baku">Baku</placeName> is rooted in several factors,<ptr type="citation" target="#b55"/> such as the geographical indicators associated with regional carpets, which reflect the development of a new type of state-sponsored national consciousness in the <date notBefore="1950" notAfter="1959">1950s</date> during the existence of the <placeName ref="#azssr">Azerbaijan SSR</placeName> of the <placeName ref="#ussr">Soviet Union</placeName>.<ptr type="citation" target="#b55"/> During <rs type="event" ref="#ev-destalinization">de-Stalinization</rs>, the Central Committee of the Azerbaijan Communist Party approved reforms aimed at defining and encouraging Azerbaijani history and culture, as well as replacing Russian with Azerbaijani as the constituent state language of the <placeName ref="#azssr">Azerbaijan SSR</placeName>.<ptr type="citation" target="#b55"/> Much of the contemporaneous Baku Central Committee had been active in <placeName ref="#iran">Iran</placeName> in the 1940s as part of the Soviet occupation, and its members firmly believed that Iran's Azerbaijan region historically belonged to their nation.<ptr type="citation" target="#b55"/> The controversial decision to replace Russian with Azerbaijani as the official state language of the Azerbaijan SSR was also implemented partly in response to its Transcaucasian rivals, the Armenian and Georgian SSRs, who had already made their own native languages official in their respective republics in <date when="1936">1936</date> after the dissolution of the Transcaucasian SFSR.<ptr type="citation" target="#b55"/> This period was also when the designation <mentioned>Azerbaijani</mentioned> replaced <mentioned>Turk</mentioned> in official usage.<ptr type="citation" target="#b55"/> The issue of <placeName ref="#karabakh">Karabakh</placeName> was brought up again during de-Stalinization, with the Armenians of the predominantly Armenian-populated Nagorno-Karabakh Autonomous Oblast requesting unification with the Armenian SSR.<ptr type="citation" target="#b55"/> All such cultural initiatives from the Azerbaijan SSR emerged in an environment of relative freedom of expression; a rise of nationalism in the Caucasus region; a fixation on Iran's Azerbaijan region; as well as a surge in rivalry with its Transcaucasian Soviet neighbors, especially Armenia, over <quote>national rights and territory</quote>.<ptr type="citation" target="#b55"/> The <title level="j" ref="#ijhs">International Journal of Heritage Studies</title> notes:</p>
+        <p>According to the peer-reviewed <title level="j">International Journal of Heritage Studies</title>, the basis of classification and exhibition in the carpet museum of <placeName ref="#baku">Baku</placeName> is rooted in several factors,<ptr type="citation" target="#b55"/> such as the geographical indicators associated with regional carpets, which reflect the development of a new type of state-sponsored national consciousness in the <date notBefore="1950" notAfter="1959">1950s</date> during the existence of the Azerbaijan SSR of the Soviet Union.<ptr type="citation" target="#b55"/> During de-Stalinization, the Central Committee of the Azerbaijan Communist Party approved reforms aimed at defining and encouraging Azerbaijani history and culture, as well as replacing Russian with Azerbaijani as the constituent state language of the Azerbaijan SSR.<ptr type="citation" target="#b55"/> Much of the contemporaneous Baku Central Committee had been active in Iran in the 1940s as part of the Soviet occupation, and its members firmly believed that Iran's Azerbaijan region historically belonged to their nation.<ptr type="citation" target="#b55"/> The controversial decision to replace Russian with Azerbaijani as the official state language of the Azerbaijan SSR was also implemented partly in response to its Transcaucasian rivals, the Armenian and Georgian SSRs, who had already made their own native languages official in their respective republics in <date when="1936">1936</date> after the dissolution of the Transcaucasian SFSR.<ptr type="citation" target="#b55"/> This period was also when the designation <mentioned>Azerbaijani</mentioned> replaced <mentioned>Turk</mentioned> in official usage.<ptr type="citation" target="#b55"/> The issue of Karabakh was brought up again during de-Stalinization, with the Armenians of the predominantly Armenian-populated Nagorno-Karabakh Autonomous Oblast requesting unification with the Armenian SSR.<ptr type="citation" target="#b55"/> All such cultural initiatives from the Azerbaijan SSR emerged in an environment of relative freedom of expression; a rise of nationalism in the Caucasus region; a fixation on Iran's Azerbaijan region; as well as a surge in rivalry with its Transcaucasian Soviet neighbors, especially Armenia, over <quote>national rights and territory</quote>.<ptr type="citation" target="#b55"/> The <title level="j">International Journal of Heritage Studies</title> notes:</p>
         <cit type="blockquote">
-          <quote>The above issues are the basis of classification and exhibition in the Carpet Museum in Baku. The implied territorial claims within the classification are put to contentious political use within the museum. These include claims over Iranian Azerbaijan, which the Azerbaijani government refers to as 'Southern Azerbaijan', and exclusive claims leaving out Armenia over territories in <placeName ref="#karabakh">Karabakh</placeName>. The current museum reflects <persName ref="#karimov">Karimov</persName>'s <term ref="#karimov-classification">taxonomy</term> (which, as noted, was a nationalist project) as well as his detailed classification of the historical periods of carpet production.</quote>
+          <quote>The above issues are the basis of classification and exhibition in the Carpet Museum in Baku. The implied territorial claims within the classification are put to contentious political use within the museum. These include claims over Iranian Azerbaijan, which the Azerbaijani government refers to as 'Southern Azerbaijan', and exclusive claims leaving out Armenia over territories in Karabakh. The current museum reflects <persName ref="#karimov">Karimov</persName>'s <term ref="#karimov-classification">taxonomy</term> (which, as noted, was a nationalist project) as well as his detailed classification of the historical periods of carpet production.</quote>
           <bibl><ptr type="citation" target="#b55"/><biblScope unit="page" from="329" to="330">329–330</biblScope></bibl>
         </cit>
         <p>and:</p>
         <cit type="blockquote">
-          <quote>Throughout the other two levels, exhibits are clustered in groups along the linear space of the exhibition. While the act of weaving is on display (using not only electronic footage and imagery, but also live demonstrations by weavers), the exhibits illustrate various applications of carpets, including in domestic life but also their utility in reflecting some historical events. Of note is a <objectName ref="#constitutional-carpet">carpet depicting heroes of the <rs type="event" ref="#ev-constitutional-revolution">Iranian Constitutional Revolution</rs></objectName>, many of whom were from Iranian Azerbaijan. Although naming them, the museum (following the official line in the Republic of <placeName ref="#azerbaijan">Azerbaijan</placeName>) remains silent on the national origin of the depicted heroes. In instances such as this, the visitor is left to the interpretation provided by official guides to understand the characters and their historical roles. The result is more often than not, affirming a nationalist Azerbaijani narrative, that makes implicit claims on territory outside of the Republic of Azerbaijan.</quote>
+          <quote>Throughout the other two levels, exhibits are clustered in groups along the linear space of the exhibition. While the act of weaving is on display (using not only electronic footage and imagery, but also live demonstrations by weavers), the exhibits illustrate various applications of carpets, including in domestic life but also their utility in reflecting some historical events. Of note is a carpet depicting heroes of the Iranian Constitutional Revolution, many of whom were from Iranian Azerbaijan. Although naming them, the museum (following the official line in the Republic of Azerbaijan) remains silent on the national origin of the depicted heroes. In instances such as this, the visitor is left to the interpretation provided by official guides to understand the characters and their historical roles. The result is more often than not, affirming a nationalist Azerbaijani narrative, that makes implicit claims on territory outside of the Republic of Azerbaijan.</quote>
           <bibl><ptr type="citation" target="#b55"/><biblScope unit="page">330</biblScope></bibl>
         </cit>
-        <p>The third level of the museum, which is devoted to <persName ref="#karimov">Latif Karimov</persName>, presents and acknowledges Karimov as the <quote source="#b55">undisputed authority in the science and art of carpet weaving, thereby establishing the accuracy of the exhibitions thorough the scientific standing of Karimov</quote>.<ptr type="citation" target="#b55"/> On the museum's second level there is a specific woven piece meant to reflect Karimov's classification and groupings of carpets, which the <title level="j" ref="#ijhs">International Journal of Heritage Studies</title> describes as <quote source="#b55">perhaps the most striking exhibit, in so far as territorial claims are concerned</quote>.<ptr type="citation" target="#b55"/> On the piece, <quote source="#b55">under the banner of Azerbaijani carpet, various forms, motifs and artistic commonalities between Azerbaijan and other nations and ethnicities, including Iranians and Armenians are claimed and appropriated.</quote><ptr type="citation" target="#b55"/></p>
+        <p>The third level of the museum, which is devoted to <persName ref="#karimov">Latif Karimov</persName>, presents and acknowledges Karimov as the <quote source="#b55">undisputed authority in the science and art of carpet weaving, thereby establishing the accuracy of the exhibitions thorough the scientific standing of Karimov</quote>.<ptr type="citation" target="#b55"/> On the museum's second level there is a specific woven piece meant to reflect Karimov's classification and groupings of carpets, which the <title level="j">International Journal of Heritage Studies</title> describes as <quote source="#b55">perhaps the most striking exhibit, in so far as territorial claims are concerned</quote>.<ptr type="citation" target="#b55"/> On the piece, <quote source="#b55">under the banner of Azerbaijani carpet, various forms, motifs and artistic commonalities between Azerbaijan and other nations and ethnicities, including Iranians and Armenians are claimed and appropriated.</quote><ptr type="citation" target="#b55"/></p>
       </div>
 
       <div type="see-also">

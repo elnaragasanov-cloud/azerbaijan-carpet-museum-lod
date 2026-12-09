@@ -18,7 +18,6 @@
 <path d="M913 230 Q1250 420 898 618" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M782 230 C600 300 600 900 681 909" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M1564 398 L956 227" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
-<path d="M1603 442 L1326 602" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M1564 442 L922 622" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M1658 398 L1712 332" fill="none" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/>
 <path d="M860 618 L860 442" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
@@ -26,10 +25,10 @@
 <path d="M922 640 L1145 640" fill="none" stroke="#2a2320" stroke-width="2" marker-end="url(#m-sub)"/>
 <path d="M860 662 L860 892" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M906 618 Q1200 480 1292 222" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
-<path d="M890 662 L1408 1030" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M332 778 L828 442" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M355 813 L694 892" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M377 536 L798 627" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
+<path d="M355 797 Q1100 760 1209 678" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M329 542 L807 892" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M1207 678 L913 892" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M1375 656 L1601 687" fill="none" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/>
@@ -38,8 +37,6 @@
 <path d="M940 968 C970 1048 1090 1028 1060 968" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M834 968 L734 1118" fill="none" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/>
 <path d="M1039 915 L1515 874" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
-<path d="M1314 1030 L1035 968" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
-<path d="M1436 1030 L1277 678" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M509 1250 L963 1250" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M442 1220 L844 662" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
 <path d="M1108 1220 L1250 678" fill="none" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/>
@@ -86,9 +83,6 @@
 <text x="860" y="918" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">edm:Place</text>
 <text x="860" y="934" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">crm:E53_Place</text>
 <text x="860" y="952" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">schema:City | schema:LandmarksOrHistoricalBuildings</text>
-<rect x="1258" y="1030" width="384" height="60" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
-<text x="1450" y="1056" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">edm:Event</text>
-<text x="1450" y="1073" text-anchor="middle" font-size="11.5" font-weight="400" fill="#2a2320">schema:ExhibitionEvent | crm:E7_Activity | crm:E5_Event</text>
 <rect x="665" y="1118" width="110" height="43" rx="14" fill="#c8ecc9" stroke="#2e7d32" stroke-width="1.6"/>
 <text x="720" y="1144" text-anchor="middle" font-size="13" font-weight="700" fill="#2a2320">xsd:decimal</text>
 <rect x="331" y="1220" width="178" height="60" rx="3" fill="#fff2a8" stroke="#2a2320" stroke-width="1.6"/>
@@ -113,27 +107,24 @@
 <rect x="991" y="412" width="174" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1078" y="426" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P50_has_current_keeper</text>
 <rect x="558" y="582" width="150" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="633" y="596" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:locationCreated</text>
 <rect x="1166" y="303" width="186" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1260" y="317" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P24_transferred_title_of</text>
-<rect x="1365" y="512" width="199" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1465" y="526" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P23_transferred_title_from</text>
 <rect x="1111" y="533" width="186" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1205" y="547" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P22_transferred_title_to</text>
 <rect x="1641" y="355" width="88" height="19" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="1.2"/><text x="1685" y="369" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="600">dcterms:date</text>
 <rect x="727" y="520" width="267" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="860" y="534" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P109i_is_current_or_former_curator_of</text>
 <rect x="912" y="480" width="150" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="986" y="494" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">wdt:P138 (named after)</text>
 <rect x="807" y="766" width="106" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="860" y="780" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:location</text>
 <rect x="1096" y="440" width="106" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1150" y="454" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">dcterms:subject</text>
-<rect x="1080" y="836" width="137" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1149" y="850" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">wdt:P166 · wdt:P1411</text>
 <rect x="434" y="667" width="94" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="481" y="681" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P25_moved</text>
 <rect x="336" y="826" width="242" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="457" y="840" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P26_moved_to · crm:P27_moved_from</text>
 <rect x="441" y="554" width="125" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="503" y="568" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P95_has_formed</text>
+<rect x="866" y="739" width="150" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="941" y="753" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P14_carried_out_by</text>
 <rect x="404" y="636" width="137" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="473" y="650" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">crm:P7_took_place_at</text>
 <rect x="1001" y="775" width="119" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1060" y="789" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:birthPlace</text>
 <rect x="1395" y="661" width="186" height="19" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="1.2"/><text x="1488" y="675" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="600">foaf:name · schema:birthDate</text>
 <rect x="1436" y="744" width="76" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1474" y="758" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">owl:sameAs</text>
-<rect x="1397" y="630" width="205" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1500" y="644" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:spouse · schema:memberOf</text>
+<rect x="1437" y="630" width="125" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1500" y="644" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:affiliation</text>
 <rect x="957" y="1016" width="156" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1035" y="1030" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:containedInPlace</text>
 <rect x="710" y="1034" width="150" height="19" rx="4" fill="#fff" stroke="#2e7d32" stroke-width="1.2"/><text x="784" y="1048" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="600">wgs84:lat · wgs84:long</text>
 <rect x="1239" y="884" width="76" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1277" y="898" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">owl:sameAs</text>
-<rect x="1121" y="989" width="106" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1174" y="1003" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:location</text>
-<rect x="1224" y="844" width="267" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1357" y="858" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">schema:organizer · crm:P14_carried_out_by</text>
 <rect x="609" y="1240" width="254" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="736" y="1254" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">cito:cites · cito:includesQuotationFrom</text>
 <rect x="466" y="1026" width="217" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="575" y="1040" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">dcterms:subject · schema:mentions</text>
 <rect x="1126" y="939" width="106" height="19" rx="4" fill="#fff" stroke="#1f4e9c" stroke-width="1.2"/><text x="1179" y="953" text-anchor="middle" font-size="11" fill="#1f4e9c" font-weight="600">dcterms:creator</text>

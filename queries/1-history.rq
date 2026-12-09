@@ -1,0 +1,14 @@
+# History of the museum and of its collection: formation and moves, with dates and places
+PREFIX crm:     <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?date ?event ?what ?from ?to
+WHERE {
+  ?e a ?type ; rdfs:label ?event ; dcterms:date ?date .
+  VALUES ?type { crm:E66_Formation crm:E9_Move }
+  OPTIONAL { ?e (crm:P95_has_formed|crm:P25_moved)/rdfs:label ?what }
+  OPTIONAL { ?e crm:P27_moved_from/rdfs:label ?from }
+  OPTIONAL { ?e (crm:P26_moved_to|crm:P7_took_place_at)/rdfs:label ?to }
+}
+ORDER BY STR(?date)

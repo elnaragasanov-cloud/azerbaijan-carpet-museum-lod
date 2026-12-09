@@ -1,273 +1,158 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1370" width="1680" height="1370" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 890" width="1680" height="890" font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <style>.name{font-size:14px;font-weight:700;fill:#2a2320}.rel{font-size:12.5px;fill:#5b514b}.auth{font-size:11px;fill:#7a6e66;font-family:Consolas, Menlo, monospace}.ind{font-size:12px;fill:#b0441b;font-style:italic}.edge{font-size:13px;font-style:italic;fill:#2a2320}</style>
-<rect width="1680" height="1370" fill="#faf6ef"/>
-<line x1="757" y1="616" x2="540" y2="411" stroke="#9b2335" stroke-width="3"/>
-<circle cx="540" cy="411" r="5" fill="#9b2335"/>
-<line x1="840" y1="609" x2="840" y2="308" stroke="#1f6e73" stroke-width="3"/>
-<circle cx="840" cy="308" r="5" fill="#1f6e73"/>
-<line x1="923" y1="616" x2="1140" y2="411" stroke="#24406b" stroke-width="3"/>
-<circle cx="1140" cy="411" r="5" fill="#24406b"/>
-<line x1="630" y1="695" x2="540" y2="695" stroke="#3d6b4a" stroke-width="3"/>
-<circle cx="540" cy="695" r="5" fill="#3d6b4a"/>
-<line x1="1050" y1="695" x2="1140" y2="695" stroke="#6b3d73" stroke-width="3"/>
-<circle cx="1140" cy="695" r="5" fill="#6b3d73"/>
-<line x1="739" y1="770" x2="540" y2="920" stroke="#6d625b" stroke-width="3"/>
-<circle cx="540" cy="920" r="5" fill="#6d625b"/>
-<line x1="840" y1="781" x2="840" y2="920" stroke="#b07512" stroke-width="3"/>
-<circle cx="840" cy="920" r="5" fill="#b07512"/>
-<rect x="20" y="20" width="520" height="391" rx="12" fill="#fffdf9" stroke="#9b2335" stroke-width="2"/>
+<rect width="1680" height="890" fill="#faf6ef"/>
+<line x1="767" y1="419" x2="540" y2="171" stroke="#9b2335" stroke-width="3"/>
+<circle cx="540" cy="171" r="5" fill="#9b2335"/>
+<line x1="840" y1="414" x2="840" y2="228" stroke="#1f6e73" stroke-width="3"/>
+<circle cx="840" cy="228" r="5" fill="#1f6e73"/>
+<line x1="904" y1="418" x2="1140" y2="114" stroke="#24406b" stroke-width="3"/>
+<circle cx="1140" cy="114" r="5" fill="#24406b"/>
+<line x1="630" y1="500" x2="540" y2="500" stroke="#3d6b4a" stroke-width="3"/>
+<circle cx="540" cy="500" r="5" fill="#3d6b4a"/>
+<line x1="1050" y1="500" x2="1140" y2="500" stroke="#6b3d73" stroke-width="3"/>
+<circle cx="1140" cy="500" r="5" fill="#6b3d73"/>
+<line x1="707" y1="567" x2="540" y2="650" stroke="#6d625b" stroke-width="3"/>
+<circle cx="540" cy="650" r="5" fill="#6d625b"/>
+<line x1="840" y1="586" x2="840" y2="650" stroke="#b07512" stroke-width="3"/>
+<circle cx="840" cy="650" r="5" fill="#b07512"/>
+<rect x="20" y="20" width="520" height="151" rx="12" fill="#fffdf9" stroke="#9b2335" stroke-width="2"/>
 <path d="M20 32 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#9b2335"/>
 <text x="36" y="46" font-size="16" font-weight="700" fill="#fff">People</text>
 <circle cx="38" cy="77" r="4" fill="#9b2335"/>
 <text x="50" y="82" class="name">Latif Karimov</text>
-<text x="50" y="98" class="rel">the collection is named after him; led the acquisitions</text>
+<text x="50" y="98" class="rel">the collection is named after him; author of the classification</text>
 <text x="526" y="82" class="auth" text-anchor="end">wd:Q4219598 · VIAF 39812506 · LC n84159852</text>
 <line x1="50" y1="111" x2="72" y2="111" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
 <text x="78" y="115" class="ind">born in Shusha (1906), died in Baku (1991)</text>
 <circle cx="38" cy="134" r="4" fill="#9b2335"/>
 <text x="50" y="139" class="name">Franz Janz</text>
-<text x="50" y="155" class="rel">Austrian architect of the new building</text>
+<text x="50" y="155" class="rel">Austrian architect of the new building (2014)</text>
 <text x="526" y="139" class="auth" text-anchor="end">wd:Q117751882</text>
-<circle cx="38" cy="174" r="4" fill="#9b2335"/>
-<text x="50" y="179" class="name">Aziz Aliyev · Amina Malikova</text>
-<text x="50" y="195" class="rel">first director · current director</text>
-<text x="526" y="179" class="auth" text-anchor="end">local entities</text>
-<circle cx="38" cy="214" r="4" fill="#9b2335"/>
-<text x="50" y="219" class="name">Roya Taghiyeva and other scholars</text>
-<text x="50" y="235" class="rel">built the collection; Taghiyeva wrote a cited article</text>
-<text x="526" y="219" class="auth" text-anchor="end">local entities</text>
-<circle cx="38" cy="254" r="4" fill="#9b2335"/>
-<text x="50" y="259" class="name">Schiltz, Tahirov, Cattai, Bottini, Konukchu…</text>
-<text x="50" y="275" class="rel">collectors and donors of carpets (2013–2024)</text>
-<text x="526" y="259" class="auth" text-anchor="end">local entities</text>
-<circle cx="38" cy="294" r="4" fill="#9b2335"/>
-<text x="50" y="299" class="name">Heydar Aliyev · Ilham Aliyev</text>
-<text x="50" y="315" class="rel">state support (1967) · visit to the new building (2013)</text>
-<text x="526" y="299" class="auth" text-anchor="end">wd:Q157451 · wd:Q57371</text>
-<circle cx="38" cy="334" r="4" fill="#9b2335"/>
-<text x="50" y="339" class="name">Fuzûlî</text>
-<text x="50" y="355" class="rel">poet, subject of the UNESCO exhibition (1998)</text>
-<text x="526" y="339" class="auth" text-anchor="end">wd:Q178379 · VIAF 124239930</text>
-<circle cx="38" cy="374" r="4" fill="#9b2335"/>
-<text x="50" y="379" class="name">Ali Mozaffari · James Barry</text>
-<text x="50" y="395" class="rel">authors of the critical study of the museum</text>
-<text x="526" y="379" class="auth" text-anchor="end">wd:Q59150690</text>
-<rect x="580" y="20" width="520" height="288" rx="12" fill="#fffdf9" stroke="#1f6e73" stroke-width="2"/>
+<rect x="580" y="20" width="520" height="208" rx="12" fill="#fffdf9" stroke="#1f6e73" stroke-width="2"/>
 <path d="M580 32 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#1f6e73"/>
-<text x="596" y="46" font-size="16" font-weight="700" fill="#fff">Concepts &amp; classification</text>
+<text x="596" y="46" font-size="16" font-weight="700" fill="#fff">Concepts</text>
 <circle cx="598" cy="77" r="4" fill="#1f6e73"/>
 <text x="610" y="82" class="name">Azerbaijani carpet</text>
 <text x="610" y="98" class="rel">main subject of the museum</text>
 <text x="1086" y="82" class="auth" text-anchor="end">wd:Q186413 · AAT 300244674</text>
 <circle cx="598" cy="117" r="4" fill="#1f6e73"/>
-<text x="610" y="122" class="name">Azerbaijani carpet weaving</text>
-<text x="610" y="138" class="rel">the tradition the museum preserves</text>
-<text x="1086" y="122" class="auth" text-anchor="end">wd:Q4203998</text>
+<text x="610" y="122" class="name">Karabakh group</text>
+<text x="610" y="138" class="rel">a group of Karimov's classification of carpets</text>
+<text x="1086" y="122" class="auth" text-anchor="end">wd:Q5114646</text>
 <line x1="610" y1="151" x2="632" y2="151" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="638" y="155" class="ind">inscribed by UNESCO as Intangible Cultural Heritage (2010)</text>
+<text x="638" y="155" class="ind">the classification is criticised by Mozaffari &amp; Barry (2022)</text>
 <circle cx="598" cy="174" r="4" fill="#1f6e73"/>
-<text x="610" y="179" class="name">Karimov's classification</text>
-<text x="610" y="195" class="rel">Karabakh · Shirvan · Guba · Gazakh · Baku groups</text>
-<text x="1086" y="179" class="auth" text-anchor="end">wd:Q5114646 · wd:Q12849599</text>
+<text x="610" y="179" class="name">Azerbaijani carpet weaving</text>
+<text x="610" y="195" class="rel">the tradition the museum preserves</text>
+<text x="1086" y="179" class="auth" text-anchor="end">wd:Q4203998</text>
 <line x1="610" y1="208" x2="632" y2="208" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="638" y="212" class="ind">criticised as a nationalist taxonomy (Mozaffari &amp; Barry)</text>
-<circle cx="598" cy="231" r="4" fill="#1f6e73"/>
-<text x="610" y="236" class="name">Object types</text>
-<text x="610" y="252" class="rel">pile and flat-woven carpets, kilim, embroidery, metalwork, jewellery</text>
-<text x="1086" y="236" class="auth" text-anchor="end">AAT 300185756 · 300186972 · 300053653 · LCSH</text>
-<circle cx="598" cy="271" r="4" fill="#1f6e73"/>
-<text x="610" y="276" class="name">Periods</text>
-<text x="610" y="292" class="rel">from the Bronze Age to the 20th century</text>
-<text x="1086" y="276" class="auth" text-anchor="end">wd:Q11761 · AAT 300019275</text>
-<rect x="1140" y="20" width="520" height="391" rx="12" fill="#fffdf9" stroke="#24406b" stroke-width="2"/>
+<text x="638" y="212" class="ind">UNESCO Intangible Cultural Heritage (2010)</text>
+<rect x="1140" y="20" width="520" height="94" rx="12" fill="#fffdf9" stroke="#24406b" stroke-width="2"/>
 <path d="M1140 32 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#24406b"/>
 <text x="1156" y="46" font-size="16" font-weight="700" fill="#fff">Organisations</text>
 <circle cx="1158" cy="77" r="4" fill="#24406b"/>
-<text x="1170" y="82" class="name">UNESCO</text>
-<text x="1170" y="98" class="rel">organised the exhibitions in Paris (1998, 1999)</text>
-<text x="1646" y="82" class="auth" text-anchor="end">wd:Q7809 · VIAF 139500314</text>
-<line x1="1170" y1="111" x2="1192" y2="111" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="1198" y="115" class="ind">lists carpet weaving (2010) and the Old City of Baku (2000)</text>
-<circle cx="1158" cy="134" r="4" fill="#24406b"/>
-<text x="1170" y="139" class="name">ICOM → CIDOC</text>
-<text x="1170" y="155" class="rel">award for intangible heritage databases (2018)</text>
-<text x="1646" y="139" class="auth" text-anchor="end">wd:Q653054 · VIAF 124987637</text>
-<circle cx="1158" cy="174" r="4" fill="#24406b"/>
-<text x="1170" y="179" class="name">NEMO</text>
-<text x="1170" y="195" class="rel">inclusive programmes presented to it</text>
-<text x="1646" y="179" class="auth" text-anchor="end">wd:Q31086292</text>
-<circle cx="1158" cy="214" r="4" fill="#24406b"/>
-<text x="1170" y="219" class="name">Heydar Aliyev Foundation</text>
-<text x="1170" y="235" class="rel">donated carpets and an 18th-c. embroidery</text>
-<text x="1646" y="219" class="auth" text-anchor="end">wd:Q2072588 · VIAF 153446884</text>
-<circle cx="1158" cy="254" r="4" fill="#24406b"/>
-<text x="1170" y="259" class="name">Ministry of Culture</text>
-<text x="1170" y="275" class="rel">gifts; co-organised the 2024 event</text>
-<text x="1646" y="259" class="auth" text-anchor="end">wd:Q4294446 · VIAF 305129618</text>
-<circle cx="1158" cy="294" r="4" fill="#24406b"/>
-<text x="1170" y="299" class="name">Academy of Sciences · Azerkhalcha</text>
-<text x="1170" y="315" class="rel">supplied finds and carpets to the museum</text>
-<text x="1646" y="299" class="auth" text-anchor="end">wd:Q129207 · wd:Q31292948</text>
-<circle cx="1158" cy="334" r="4" fill="#24406b"/>
-<text x="1170" y="339" class="name">Sotheby's · Austria Auction Co.</text>
-<text x="1170" y="355" class="rel">sold Qajar jewellery (2019) · a Shamakhi carpet (2017)</text>
-<text x="1646" y="339" class="auth" text-anchor="end">wd:Q654762 · ULAN 500304344</text>
-<circle cx="1158" cy="374" r="4" fill="#24406b"/>
-<text x="1170" y="379" class="name">Shusha Museum of History</text>
-<text x="1170" y="395" class="rel">600 carpets moved to Baku in 1992</text>
-<text x="1646" y="379" class="auth" text-anchor="end">wd:Q12130612</text>
-<rect x="20" y="470" width="520" height="366" rx="12" fill="#fffdf9" stroke="#3d6b4a" stroke-width="2"/>
-<path d="M20 482 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#3d6b4a"/>
-<text x="36" y="496" font-size="16" font-weight="700" fill="#fff">Places</text>
-<circle cx="38" cy="527" r="4" fill="#3d6b4a"/>
-<text x="50" y="532" class="name">Baku</text>
-<text x="50" y="548" class="rel">city of the museum</text>
-<text x="526" y="532" class="auth" text-anchor="end">wd:Q9248 · GeoNames 587081 · LC n79110308</text>
-<circle cx="38" cy="567" r="4" fill="#3d6b4a"/>
-<text x="50" y="572" class="name">Icheri Sheher › Juma Mosque</text>
-<text x="50" y="588" class="rel">first seat of the museum (1967–1992)</text>
-<text x="526" y="572" class="auth" text-anchor="end">wd:Q344569 · wd:Q4160569</text>
-<line x1="50" y1="601" x2="72" y2="601" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="78" y="605" class="ind">the Old City is a UNESCO World Heritage Site</text>
-<circle cx="38" cy="624" r="4" fill="#3d6b4a"/>
-<text x="50" y="629" class="name">Neftchiler Ave. › Museum Center</text>
-<text x="50" y="645" class="rel">second seat (1992–2014), former Lenin Museum</text>
-<text x="526" y="629" class="auth" text-anchor="end">wd:Q4381302 · wd:Q14942756</text>
-<circle cx="38" cy="664" r="4" fill="#3d6b4a"/>
-<text x="50" y="669" class="name">Baku Boulevard › new building</text>
-<text x="50" y="685" class="rel">seat since 2014, shaped like a rolled carpet</text>
-<text x="526" y="669" class="auth" text-anchor="end">wd:Q2665945</text>
-<circle cx="38" cy="704" r="4" fill="#3d6b4a"/>
-<text x="50" y="709" class="name">Shusha (Karabakh)</text>
-<text x="50" y="725" class="rel">origin of carpets; seat of the Shusha museum</text>
-<text x="526" y="709" class="auth" text-anchor="end">wd:Q158903 · GeoNames 147105</text>
-<circle cx="38" cy="744" r="4" fill="#3d6b4a"/>
-<text x="50" y="749" class="name">Shirvan · Guba · Gazakh · Shamakhi · Nakhchivan</text>
-<text x="50" y="765" class="rel">places of origin of the carpets</text>
-<text x="50" y="780" class="auth">wd:Q638064 · Q359822 · Q586758 · Q388224 · Q410112</text>
-<circle cx="38" cy="799" r="4" fill="#3d6b4a"/>
-<text x="50" y="804" class="name">Paris</text>
-<text x="50" y="820" class="rel">UNESCO exhibitions</text>
-<text x="526" y="804" class="auth" text-anchor="end">wd:Q90 · GeoNames 2988507</text>
-<rect x="1140" y="470" width="520" height="414" rx="12" fill="#fffdf9" stroke="#6b3d73" stroke-width="2"/>
-<path d="M1140 482 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#6b3d73"/>
-<text x="1156" y="496" font-size="16" font-weight="700" fill="#fff">Events</text>
-<circle cx="1158" cy="527" r="4" fill="#6b3d73"/>
-<text x="1170" y="532" class="name">1967 · foundation</text>
-<text x="1170" y="548" class="rel">the museum is founded in the Juma Mosque</text>
-<text x="1646" y="532" class="auth" text-anchor="end">first exhibition in 1972</text>
-<circle cx="1158" cy="567" r="4" fill="#6b3d73"/>
-<text x="1170" y="572" class="name">1992 · relocation</text>
-<text x="1170" y="588" class="rel">after the collapse of the USSR, to the Museum Center</text>
-<text x="1646" y="572" class="auth" text-anchor="end">same year: carpets removed from Shusha</text>
-<circle cx="1158" cy="607" r="4" fill="#6b3d73"/>
-<text x="1170" y="612" class="name">1998 · 1999 · UNESCO, Paris</text>
-<text x="1170" y="628" class="rel">exhibitions on Fuzûlî and the Book of Dede Korkut</text>
-<text x="1646" y="612" class="auth" text-anchor="end">Book of Dede Korkut: wd:Q903320</text>
-<circle cx="1158" cy="647" r="4" fill="#6b3d73"/>
-<text x="1170" y="652" class="name">2014 · new building</text>
-<text x="1170" y="668" class="rel">opening on 26 August 2014</text>
-<circle cx="1158" cy="687" r="4" fill="#6b3d73"/>
-<text x="1170" y="692" class="name">2017 · 50th anniversary</text>
-<text x="1170" y="708" class="rel">exhibition “New Pearls of the Collection”</text>
-<circle cx="1158" cy="727" r="4" fill="#6b3d73"/>
-<text x="1170" y="732" class="name">2018 · awards</text>
-<text x="1170" y="748" class="rel">CIDOC award · EMYA nomination</text>
-<text x="1646" y="732" class="auth" text-anchor="end">EMYA: wd:Q1378151</text>
-<circle cx="1158" cy="767" r="4" fill="#6b3d73"/>
-<text x="1170" y="772" class="name">2019 · National status</text>
-<text x="1170" y="788" class="rel">decision of the Cabinet of Ministers; inclusive programmes</text>
-<text x="1646" y="772" class="auth" text-anchor="end">Braille wd:Q79894</text>
-<circle cx="1158" cy="807" r="4" fill="#6b3d73"/>
-<text x="1170" y="812" class="name">2013–2024 · acquisitions</text>
-<text x="1170" y="828" class="rel">donations and purchases of carpets</text>
-<text x="1646" y="812" class="auth" text-anchor="end">19 acquisition events</text>
-<circle cx="1158" cy="847" r="4" fill="#6b3d73"/>
-<text x="1170" y="852" class="name">2024 · 10 years of the building</text>
-<text x="1170" y="868" class="rel">“Contemporary Space for an Ancient Art”</text>
-<rect x="20" y="920" width="520" height="269" rx="12" fill="#fffdf9" stroke="#6d625b" stroke-width="2"/>
-<path d="M20 932 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#6d625b"/>
-<text x="36" y="946" font-size="16" font-weight="700" fill="#fff">Sources</text>
-<circle cx="38" cy="977" r="4" fill="#6d625b"/>
-<text x="50" y="982" class="name">Wikipedia article</text>
-<text x="50" y="998" class="rel">rev. 1378031691 (2 Oct 2026); cites 55 sources</text>
-<text x="526" y="982" class="auth" text-anchor="end">en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum</text>
-<circle cx="38" cy="1017" r="4" fill="#6d625b"/>
-<text x="50" y="1022" class="name">Mozaffari &amp; Barry (2022)</text>
-<text x="50" y="1038" class="rel">International Journal of Heritage Studies 28(3) – quoted</text>
-<text x="50" y="1053" class="auth">DOI 10.1080/13527258.2021.1993965 · wd:Q112054891</text>
-<circle cx="38" cy="1072" r="4" fill="#6d625b"/>
-<text x="50" y="1077" class="name">Museum catalogue (2017, 2022)</text>
-<text x="50" y="1093" class="rel">Azerbaijan National Carpet Museum, Baku</text>
-<text x="526" y="1077" class="auth" text-anchor="end">ISBN 978-9952-8349-3-2</text>
-<circle cx="38" cy="1112" r="4" fill="#6d625b"/>
-<text x="50" y="1117" class="name">Taghiyeva (2017)</text>
-<text x="50" y="1133" class="rel">“Музей Ковра: Новое видение традиции”</text>
-<text x="526" y="1117" class="auth" text-anchor="end">museumstudy.ru</text>
-<circle cx="38" cy="1152" r="4" fill="#6d625b"/>
-<text x="50" y="1157" class="name">News articles</text>
-<text x="50" y="1173" class="rel">AzerNews, Azertag, CNN, Curbed…</text>
-<text x="526" y="1157" class="auth" text-anchor="end">51 web sources</text>
-<rect x="580" y="920" width="520" height="429" rx="12" fill="#fffdf9" stroke="#b07512" stroke-width="2"/>
-<path d="M580 932 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#b07512"/>
-<text x="596" y="946" font-size="16" font-weight="700" fill="#fff">Cultural objects</text>
-<circle cx="598" cy="977" r="4" fill="#b07512"/>
-<text x="610" y="982" class="name">The collection</text>
-<text x="610" y="998" class="rel">more than 10,000 items in seven collections</text>
-<circle cx="598" cy="1017" r="4" fill="#b07512"/>
-<text x="610" y="1022" class="name">Ajdahali (Dragon) carpet</text>
-<text x="610" y="1038" class="rel">Karabakh, late 17th c. – donated in 2013</text>
-<circle cx="598" cy="1057" r="4" fill="#b07512"/>
-<text x="610" y="1062" class="name">Salyan Khilasi carpet</text>
-<text x="610" y="1078" class="rel">Shirvan, 19th c. – donated in 2013</text>
-<circle cx="598" cy="1097" r="4" fill="#b07512"/>
-<text x="610" y="1102" class="name">Baghchada Gullar carpet</text>
-<text x="610" y="1118" class="rel">Karabakh group – donated in 2017</text>
-<text x="1086" y="1102" class="auth" text-anchor="end">azcarpetmuseum.az/en/single/993</text>
-<circle cx="598" cy="1137" r="4" fill="#b07512"/>
-<text x="610" y="1142" class="name">Shamakhi carpet</text>
-<text x="610" y="1158" class="rel">late 17th – early 18th c. – bought in 2017</text>
-<circle cx="598" cy="1177" r="4" fill="#b07512"/>
-<text x="610" y="1182" class="name">Sor-sor carpet</text>
-<text x="610" y="1198" class="rel">Shirvan, 1811 – donated in 2020</text>
-<circle cx="598" cy="1217" r="4" fill="#b07512"/>
-<text x="610" y="1222" class="name">Lampa carpet</text>
-<text x="610" y="1238" class="rel">woven in Shusha in the 1930s – 2022</text>
-<circle cx="598" cy="1257" r="4" fill="#b07512"/>
-<text x="610" y="1262" class="name">Garagoyunlu kilim</text>
-<text x="610" y="1278" class="rel">included in 2020</text>
-<text x="1086" y="1262" class="auth" text-anchor="end">wd:Q16415114 (type)</text>
-<circle cx="598" cy="1297" r="4" fill="#b07512"/>
-<text x="610" y="1302" class="name">Carpet with heroes of the Constitutional Revolution</text>
-<text x="610" y="1318" class="rel">depicts an event of Iranian history</text>
-<text x="610" y="1333" class="auth">wd:Q1368440</text>
-<ellipse cx="840" cy="695" rx="210" ry="86" fill="#9b2335" stroke="#c98a1b" stroke-width="5"/>
-<text x="840" y="677" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Azerbaijan National</text>
-<text x="840" y="705" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Carpet Museum</text>
-<text x="840" y="727" text-anchor="middle" font-size="13" font-style="italic" fill="#fbefd6">Azərbaycan Milli Xalça Muzeyi · Baku · 1967</text>
-<text x="840" y="747" text-anchor="middle" font-size="11" fill="#fbefd6" font-family="Consolas, Menlo, monospace">wd:Q1136822 · VIAF 299708668 · LC no2013050084</text>
-<rect x="535" y="502" width="227" height="22" rx="11" fill="#fff" stroke="#9b2335"/>
-<text x="648" y="518" text-anchor="middle" class="edge">founded, directed, donated to</text>
-<rect x="756" y="446" width="169" height="22" rx="11" fill="#fff" stroke="#1f6e73"/>
-<text x="840" y="462" text-anchor="middle" class="edge">is about · classifies</text>
-<rect x="904" y="502" width="256" height="22" rx="11" fill="#fff" stroke="#24406b"/>
-<text x="1032" y="518" text-anchor="middle" class="edge">collaborates with · receives from</text>
-<rect x="541" y="683" width="89" height="22" rx="11" fill="#fff" stroke="#3d6b4a"/>
-<text x="585" y="699" text-anchor="middle" class="edge">located in</text>
-<rect x="1043" y="683" width="103" height="22" rx="11" fill="#fff" stroke="#6b3d73"/>
-<text x="1095" y="699" text-anchor="middle" class="edge">took part in</text>
-<rect x="577" y="833" width="125" height="22" rx="11" fill="#fff" stroke="#6d625b"/>
-<text x="640" y="849" text-anchor="middle" class="edge">is described by</text>
-<rect x="814" y="838" width="52" height="22" rx="11" fill="#fff" stroke="#b07512"/>
-<text x="840" y="854" text-anchor="middle" class="edge">keeps</text>
-<rect x="1140" y="1050" width="520" height="200" rx="12" fill="#fffdf9" stroke="#2a2320" stroke-dasharray="5 4"/>
-<text x="1156" y="1080" font-size="16" font-weight="700" fill="#2a2320">Legend</text>
-<line x1="1158" y1="1106" x2="1200" y2="1106" stroke="#9b2335" stroke-width="3"/>
-<text x="1212" y="1111" class="rel">relation stated in the Wikipedia page</text>
-<line x1="1158" y1="1136" x2="1200" y2="1136" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="1212" y="1141" class="ind">indirect relation (from other sources)</text>
-<text x="1158" y="1171" class="auth">wd: VIAF LC AAT GeoNames ULAN</text>
-<text x="1400" y="1171" class="rel">authority files used for reconciliation</text>
-<text x="1158" y="1201" class="rel">“local entities” have no authority record:</text>
-<text x="1158" y="1219" class="rel">they are identified only by the project URIs.</text>
+<text x="1170" y="82" class="name">Shusha Museum of History</text>
+<text x="1170" y="98" class="rel">its 600 carpets were moved to Baku in 1992</text>
+<text x="1646" y="82" class="auth" text-anchor="end">wd:Q12130612</text>
+<rect x="20" y="330" width="520" height="271" rx="12" fill="#fffdf9" stroke="#3d6b4a" stroke-width="2"/>
+<path d="M20 342 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#3d6b4a"/>
+<text x="36" y="356" font-size="16" font-weight="700" fill="#fff">Places</text>
+<circle cx="38" cy="387" r="4" fill="#3d6b4a"/>
+<text x="50" y="392" class="name">Baku</text>
+<text x="50" y="408" class="rel">city of the museum</text>
+<text x="526" y="392" class="auth" text-anchor="end">wd:Q9248 · GeoNames 587081 · LC n79110308</text>
+<circle cx="38" cy="427" r="4" fill="#3d6b4a"/>
+<text x="50" y="432" class="name">Juma Mosque</text>
+<text x="50" y="448" class="rel">first seat of the museum (1967–1992)</text>
+<text x="526" y="432" class="auth" text-anchor="end">wd:Q4160569</text>
+<line x1="50" y1="461" x2="72" y2="461" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="78" y="465" class="ind">in the Old City, a UNESCO World Heritage Site</text>
+<circle cx="38" cy="484" r="4" fill="#3d6b4a"/>
+<text x="50" y="489" class="name">Baku Museum Center</text>
+<text x="50" y="505" class="rel">second seat (1992–2014), former Lenin Museum</text>
+<text x="526" y="489" class="auth" text-anchor="end">wd:Q14942756</text>
+<circle cx="38" cy="524" r="4" fill="#3d6b4a"/>
+<text x="50" y="529" class="name">New building</text>
+<text x="50" y="545" class="rel">seat since 2014, shaped like a rolled carpet</text>
+<text x="526" y="529" class="auth" text-anchor="end">local entity</text>
+<circle cx="38" cy="564" r="4" fill="#3d6b4a"/>
+<text x="50" y="569" class="name">Shusha</text>
+<text x="50" y="585" class="rel">birthplace of Karimov; city of the Shusha museum</text>
+<text x="526" y="569" class="auth" text-anchor="end">wd:Q158903 · GeoNames 147105</text>
+<rect x="1140" y="330" width="520" height="231" rx="12" fill="#fffdf9" stroke="#6b3d73" stroke-width="2"/>
+<path d="M1140 342 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#6b3d73"/>
+<text x="1156" y="356" font-size="16" font-weight="700" fill="#fff">Events</text>
+<circle cx="1158" cy="387" r="4" fill="#6b3d73"/>
+<text x="1170" y="392" class="name">1967 · foundation</text>
+<text x="1170" y="408" class="rel">the museum is founded in the Juma Mosque</text>
+<circle cx="1158" cy="427" r="4" fill="#6b3d73"/>
+<text x="1170" y="432" class="name">1992 · relocation</text>
+<text x="1170" y="448" class="rel">the collection moves to the Museum Center</text>
+<circle cx="1158" cy="467" r="4" fill="#6b3d73"/>
+<text x="1170" y="472" class="name">1992 · carpets removed from Shusha</text>
+<text x="1170" y="488" class="rel">600 carpets brought to Baku</text>
+<line x1="1170" y1="501" x2="1192" y2="501" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="1198" y="505" class="ind">before the Battle of Shusha, wd:Q2621289</text>
+<circle cx="1158" cy="524" r="4" fill="#6b3d73"/>
+<text x="1170" y="529" class="name">2014 · opening of the new building</text>
+<text x="1170" y="545" class="rel">26 August 2014</text>
+<rect x="20" y="650" width="520" height="134" rx="12" fill="#fffdf9" stroke="#6d625b" stroke-width="2"/>
+<path d="M20 662 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#6d625b"/>
+<text x="36" y="676" font-size="16" font-weight="700" fill="#fff">Sources (not counted as entities)</text>
+<circle cx="38" cy="707" r="4" fill="#6d625b"/>
+<text x="50" y="712" class="name">Wikipedia article</text>
+<text x="50" y="728" class="rel">rev. 1378031691 (2 Oct 2026); cites 55 sources</text>
+<text x="526" y="712" class="auth" text-anchor="end">en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum</text>
+<circle cx="38" cy="747" r="4" fill="#6d625b"/>
+<text x="50" y="752" class="name">Mozaffari &amp; Barry (2022)</text>
+<text x="50" y="768" class="rel">peer-reviewed study quoted in the article</text>
+<text x="526" y="752" class="auth" text-anchor="end">DOI 10.1080/13527258.2021.1993965</text>
+<rect x="580" y="650" width="520" height="214" rx="12" fill="#fffdf9" stroke="#b07512" stroke-width="2"/>
+<path d="M580 662 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#b07512"/>
+<text x="596" y="676" font-size="16" font-weight="700" fill="#fff">Cultural objects</text>
+<circle cx="598" cy="707" r="4" fill="#b07512"/>
+<text x="610" y="712" class="name">The collection</text>
+<text x="610" y="728" class="rel">more than 10,000 items, named after Karimov</text>
+<text x="1086" y="712" class="auth" text-anchor="end">local entity</text>
+<circle cx="598" cy="747" r="4" fill="#b07512"/>
+<text x="610" y="752" class="name">Carpets of the Shusha museum</text>
+<text x="610" y="768" class="rel">about 600 carpets, now kept in Baku</text>
+<text x="1086" y="752" class="auth" text-anchor="end">local entity</text>
+<circle cx="598" cy="787" r="4" fill="#b07512"/>
+<text x="610" y="792" class="name">Ajdahali (Dragon) carpet</text>
+<text x="610" y="808" class="rel">Karabakh, late 17th c. – donated in 2013</text>
+<text x="1086" y="792" class="auth" text-anchor="end">local entity</text>
+<circle cx="598" cy="827" r="4" fill="#b07512"/>
+<text x="610" y="832" class="name">Lampa carpet</text>
+<text x="610" y="848" class="rel">woven in Shusha in the 1930s – exhibited in 2022</text>
+<text x="1086" y="832" class="auth" text-anchor="end">local entity</text>
+<ellipse cx="840" cy="500" rx="210" ry="86" fill="#9b2335" stroke="#c98a1b" stroke-width="5"/>
+<text x="840" y="482" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Azerbaijan National</text>
+<text x="840" y="510" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Carpet Museum</text>
+<text x="840" y="532" text-anchor="middle" font-size="13" font-style="italic" fill="#fbefd6">Azərbaycan Milli Xalça Muzeyi · Baku · 1967</text>
+<text x="840" y="552" text-anchor="middle" font-size="11" fill="#fbefd6" font-family="Consolas, Menlo, monospace">wd:Q1136822 · VIAF 299708668 · LC no2013050084</text>
+<rect x="554" y="283" width="198" height="22" rx="11" fill="#fff" stroke="#9b2335"/>
+<text x="653" y="299" text-anchor="middle" class="edge">named after · designed by</text>
+<rect x="803" y="309" width="74" height="22" rx="11" fill="#fff" stroke="#1f6e73"/>
+<text x="840" y="325" text-anchor="middle" class="edge">is about</text>
+<rect x="941" y="254" width="162" height="22" rx="11" fill="#fff" stroke="#24406b"/>
+<text x="1022" y="270" text-anchor="middle" class="edge">keeps the carpets of</text>
+<rect x="541" y="488" width="89" height="22" rx="11" fill="#fff" stroke="#3d6b4a"/>
+<text x="585" y="504" text-anchor="middle" class="edge">located in</text>
+<rect x="1032" y="488" width="125" height="22" rx="11" fill="#fff" stroke="#6b3d73"/>
+<text x="1095" y="504" text-anchor="middle" class="edge">founded · moved</text>
+<rect x="561" y="596" width="125" height="22" rx="11" fill="#fff" stroke="#6d625b"/>
+<text x="623" y="612" text-anchor="middle" class="edge">is described by</text>
+<rect x="814" y="606" width="52" height="22" rx="11" fill="#fff" stroke="#b07512"/>
+<text x="840" y="622" text-anchor="middle" class="edge">keeps</text>
+<rect x="1140" y="650" width="520" height="200" rx="12" fill="#fffdf9" stroke="#2a2320" stroke-dasharray="5 4"/>
+<text x="1156" y="680" font-size="16" font-weight="700" fill="#2a2320">Legend</text>
+<line x1="1158" y1="706" x2="1200" y2="706" stroke="#9b2335" stroke-width="3"/>
+<text x="1212" y="711" class="rel">relation stated in the Wikipedia page</text>
+<line x1="1158" y1="736" x2="1200" y2="736" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="1212" y="741" class="ind">indirect relation (from other sources)</text>
+<text x="1158" y="771" class="auth">wd: VIAF LC AAT GeoNames ULAN</text>
+<text x="1400" y="771" class="rel">authority files used for reconciliation</text>
+<text x="1158" y="801" class="rel">“local entities” have no authority record:</text>
+<text x="1158" y="819" class="rel">they are identified only by the project URIs.</text>
 </svg>

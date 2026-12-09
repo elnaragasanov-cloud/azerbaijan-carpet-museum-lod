@@ -1,0 +1,20 @@
+# The carpets: when and where they were made, their group in Karimov's classification,
+# and when the museum acquired them
+PREFIX crm:     <http://www.cidoc-crm.org/cidoc-crm/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX edm:     <http://www.europeana.eu/schemas/edm/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema:  <https://schema.org/>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?carpet ?begin ?end ?madeIn ?type ?acquired
+WHERE {
+  ?o a crm:E22_Human-Made_Object ; rdfs:label ?carpet .
+  OPTIONAL { ?o dcterms:temporal [ edm:begin ?begin ; edm:end ?end ] }
+  OPTIONAL { ?o schema:locationCreated ?pl . { ?pl rdfs:label ?madeIn } UNION { ?pl schema:name ?madeIn } }
+  # the most specific type of the object in the classification
+  OPTIONAL { ?o dcterms:type ?t . ?t skos:prefLabel ?type .
+             FILTER NOT EXISTS { ?o dcterms:type ?narrower . ?narrower skos:broader ?t } }
+  OPTIONAL { ?acq crm:P24_transferred_title_of ?o ; dcterms:date ?acquired }
+}
+ORDER BY ?begin
