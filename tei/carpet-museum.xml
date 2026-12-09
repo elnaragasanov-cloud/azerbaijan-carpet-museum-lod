@@ -1274,45 +1274,45 @@
     <!-- ========================= RELATIONS (ontology) ========================= -->
     <listRelation>
       <!-- museum: places and history -->
-      <relation name="located in" ref="schema:location" active="#ancm" passive="#new-building"/>
-      <relation name="contained in place" ref="schema:containedInPlace" active="#new-building" passive="#boulevard"/>
-      <relation name="contained in place" ref="schema:containedInPlace" active="#boulevard" passive="#baku"/>
-      <relation name="contained in place" ref="schema:containedInPlace" active="#juma-mosque" passive="#icherisheher"/>
-      <relation name="contained in place" ref="schema:containedInPlace" active="#icherisheher" passive="#baku"/>
-      <relation name="contained in place" ref="schema:containedInPlace" active="#museum-center" passive="#neftchiler"/>
-      <relation name="contained in place" ref="schema:containedInPlace" active="#neftchiler" passive="#baku"/>
-      <relation name="contained in place" ref="schema:containedInPlace" active="#baku" passive="#azerbaijan"/>
-      <relation name="contained in place" ref="schema:containedInPlace" active="#shusha" passive="#karabakh"/>
-      <relation name="contained in place" ref="schema:containedInPlace" active="#shamakhi" passive="#shirvan"/>
+      <relation name="located-in" ref="schema:location" active="#ancm" passive="#new-building"/>
+      <relation name="contained-in-place" ref="schema:containedInPlace" active="#new-building" passive="#boulevard"/>
+      <relation name="contained-in-place" ref="schema:containedInPlace" active="#boulevard" passive="#baku"/>
+      <relation name="contained-in-place" ref="schema:containedInPlace" active="#juma-mosque" passive="#icherisheher"/>
+      <relation name="contained-in-place" ref="schema:containedInPlace" active="#icherisheher" passive="#baku"/>
+      <relation name="contained-in-place" ref="schema:containedInPlace" active="#museum-center" passive="#neftchiler"/>
+      <relation name="contained-in-place" ref="schema:containedInPlace" active="#neftchiler" passive="#baku"/>
+      <relation name="contained-in-place" ref="schema:containedInPlace" active="#baku" passive="#azerbaijan"/>
+      <relation name="contained-in-place" ref="schema:containedInPlace" active="#shusha" passive="#karabakh"/>
+      <relation name="contained-in-place" ref="schema:containedInPlace" active="#shamakhi" passive="#shirvan"/>
       <relation name="architect" ref="dcterms:creator" active="#new-building" passive="#janz"/>
       <relation name="director" ref="schema:employee" active="#ancm" passive="#malikova"/>
-      <relation name="first director" ref="schema:founder" active="#ancm" passive="#aziz-aliyev"/>
-      <relation name="curator of" ref="crm:P109i_is_current_or_former_curator_of" active="#ancm" passive="#ancm-collection"/>
-      <relation name="collection named after" ref="wdt:P138" active="#ancm-collection" passive="#karimov"/>
-      <relation name="former curator of" ref="crm:P109i_is_current_or_former_curator_of" active="#shusha-museum" passive="#shusha-carpets"/>
-      <relation name="current keeper" ref="crm:P50_has_current_keeper" active="#shusha-carpets" passive="#ancm"/>
-      <relation name="classification created by" ref="dcterms:creator" active="#karimov-classification" passive="#karimov"/>
+      <relation name="first-director" ref="schema:founder" active="#ancm" passive="#aziz-aliyev"/>
+      <relation name="curator-of" ref="crm:P109i_is_current_or_former_curator_of" active="#ancm" passive="#ancm-collection"/>
+      <relation name="collection-named-after" ref="wdt:P138" active="#ancm-collection" passive="#karimov"/>
+      <relation name="former-curator-of" ref="crm:P109i_is_current_or_former_curator_of" active="#shusha-museum" passive="#shusha-carpets"/>
+      <relation name="current-keeper" ref="crm:P50_has_current_keeper" active="#shusha-carpets" passive="#ancm"/>
+      <relation name="classification-created-by" ref="dcterms:creator" active="#karimov-classification" passive="#karimov"/>
       <relation name="subject" ref="dcterms:subject" active="#ancm" passive="#azerbaijani-carpet"/>
       <relation name="subject" ref="dcterms:subject" active="#ancm" passive="#carpet-weaving"/>
-      <relation name="member of" ref="schema:memberOf" active="#grover-schiltz" passive="#corts"/>
-      <relation name="part of" ref="schema:parentOrganization" active="#cidoc" passive="#icom"/>
+      <relation name="member-of" ref="schema:memberOf" active="#grover-schiltz" passive="#corts"/>
+      <relation name="part-of" ref="schema:parentOrganization" active="#cidoc" passive="#icom"/>
 
       <!-- formation and moves -->
-      <relation name="has formed" ref="crm:P95_has_formed" active="#ev-foundation" passive="#ancm"/>
-      <relation name="took place at" ref="crm:P7_took_place_at" active="#ev-foundation" passive="#juma-mosque"/>
-      <relation name="took place at" ref="crm:P7_took_place_at" active="#ev-first-exhibition" passive="#juma-mosque"/>
+      <relation name="has-formed" ref="crm:P95_has_formed" active="#ev-foundation" passive="#ancm"/>
+      <relation name="took-place-at" ref="crm:P7_took_place_at" active="#ev-foundation" passive="#juma-mosque"/>
+      <relation name="took-place-at" ref="crm:P7_took_place_at" active="#ev-first-exhibition" passive="#juma-mosque"/>
       <relation name="organizer" ref="schema:organizer" active="#ev-first-exhibition" passive="#ancm"/>
       <relation name="moved" ref="crm:P25_moved" active="#ev-move-1992 #ev-opening-2014" passive="#ancm-collection"/>
       <relation name="moved" ref="crm:P25_moved" active="#ev-shusha-evacuation" passive="#shusha-carpets"/>
-      <relation name="moved from" ref="crm:P27_moved_from" active="#ev-move-1992" passive="#juma-mosque"/>
-      <relation name="moved to" ref="crm:P26_moved_to" active="#ev-move-1992" passive="#museum-center"/>
-      <relation name="moved from" ref="crm:P27_moved_from" active="#ev-opening-2014" passive="#museum-center"/>
-      <relation name="moved to" ref="crm:P26_moved_to" active="#ev-opening-2014" passive="#new-building"/>
-      <relation name="moved from" ref="crm:P27_moved_from" active="#ev-shusha-evacuation" passive="#shusha"/>
-      <relation name="moved to" ref="crm:P26_moved_to" active="#ev-shusha-evacuation" passive="#baku"/>
-      <relation name="carried out by" ref="crm:P14_carried_out_by" active="#ev-shusha-evacuation" passive="#shusha-museum"/>
-      <relation name="happened before" ref="crm:P183_ends_before_the_start_of" active="#ev-shusha-evacuation" passive="#ev-battle-shusha"/>
-      <relation name="took place at" ref="crm:P7_took_place_at" active="#ev-battle-shusha" passive="#shusha"/>
+      <relation name="moved-from" ref="crm:P27_moved_from" active="#ev-move-1992" passive="#juma-mosque"/>
+      <relation name="moved-to" ref="crm:P26_moved_to" active="#ev-move-1992" passive="#museum-center"/>
+      <relation name="moved-from" ref="crm:P27_moved_from" active="#ev-opening-2014" passive="#museum-center"/>
+      <relation name="moved-to" ref="crm:P26_moved_to" active="#ev-opening-2014" passive="#new-building"/>
+      <relation name="moved-from" ref="crm:P27_moved_from" active="#ev-shusha-evacuation" passive="#shusha"/>
+      <relation name="moved-to" ref="crm:P26_moved_to" active="#ev-shusha-evacuation" passive="#baku"/>
+      <relation name="carried-out-by" ref="crm:P14_carried_out_by" active="#ev-shusha-evacuation" passive="#shusha-museum"/>
+      <relation name="happened-before" ref="crm:P183_ends_before_the_start_of" active="#ev-shusha-evacuation" passive="#ev-battle-shusha"/>
+      <relation name="took-place-at" ref="crm:P7_took_place_at" active="#ev-battle-shusha" passive="#shusha"/>
 
       <!-- exhibitions and events -->
       <relation name="about" ref="schema:about" active="#ev-burned-culture" passive="#shusha-carpets"/>
@@ -1328,7 +1328,7 @@
       <relation name="organizer" ref="schema:organizer" active="#ev-new-pearls" passive="#ancm"/>
       <relation name="about" ref="schema:about" active="#ev-new-pearls" passive="#karimov"/>
       <relation name="sub-event" ref="schema:subEvent" active="#ev-new-pearls" passive="#ev-round-table"/>
-      <relation name="decided by" ref="crm:P14_carried_out_by" active="#ev-national-status" passive="#cabinet"/>
+      <relation name="decided-by" ref="crm:P14_carried_out_by" active="#ev-national-status" passive="#cabinet"/>
       <relation name="concerns" ref="crm:P12_occurred_in_the_presence_of" active="#ev-national-status" passive="#ancm"/>
       <relation name="organizer" ref="schema:organizer" active="#ev-inclusion" passive="#ancm"/>
       <relation name="about" ref="schema:about" active="#ev-inclusion" passive="#braille"/>
@@ -1342,25 +1342,25 @@
       <relation name="location" ref="schema:location" active="#ev-battle-champions" passive="#new-building"/>
 
       <!-- awards -->
-      <relation name="award received" ref="wdt:P166" active="#ancm" passive="#ev-cidoc-award"/>
-      <relation name="conferred by" ref="crm:P14_carried_out_by" active="#ev-cidoc-award" passive="#cidoc"/>
-      <relation name="nominated for" ref="wdt:P1411" active="#ancm" passive="#ev-emya"/>
-      <relation name="award received" ref="wdt:P166" active="#ancm" passive="#ev-umay"/>
-      <relation name="award received" ref="wdt:P166" active="#ancm" passive="#ev-tripadvisor"/>
-      <relation name="conferred by" ref="crm:P14_carried_out_by" active="#ev-tripadvisor" passive="#tripadvisor"/>
+      <relation name="award-received" ref="wdt:P166" active="#ancm" passive="#ev-cidoc-award"/>
+      <relation name="conferred-by" ref="crm:P14_carried_out_by" active="#ev-cidoc-award" passive="#cidoc"/>
+      <relation name="nominated-for" ref="wdt:P1411" active="#ancm" passive="#ev-emya"/>
+      <relation name="award-received" ref="wdt:P166" active="#ancm" passive="#ev-umay"/>
+      <relation name="award-received" ref="wdt:P166" active="#ancm" passive="#ev-tripadvisor"/>
+      <relation name="conferred-by" ref="crm:P14_carried_out_by" active="#ev-tripadvisor" passive="#tripadvisor"/>
 
       <!-- people -->
-      <relation name="worked with the collection" ref="schema:affiliation" active="#karimov" passive="#ancm"/>
-      <relation name="contributed to the collection" ref="schema:affiliation" active="#afandiyev" passive="#ancm"/>
-      <relation name="contributed to the collection" ref="schema:affiliation" active="#guliyev" passive="#ancm"/>
-      <relation name="contributed to the collection" ref="schema:affiliation" active="#abdullayeva" passive="#ancm"/>
-      <relation name="contributed to the collection" ref="schema:affiliation" active="#taghiyeva" passive="#ancm"/>
-      <relation name="contributed to the collection" ref="schema:affiliation" active="#kubra-aliyeva" passive="#ancm"/>
+      <relation name="worked-with-the-collection" ref="schema:affiliation" active="#karimov" passive="#ancm"/>
+      <relation name="contributed-to-the-collection" ref="schema:affiliation" active="#afandiyev" passive="#ancm"/>
+      <relation name="contributed-to-the-collection" ref="schema:affiliation" active="#guliyev" passive="#ancm"/>
+      <relation name="contributed-to-the-collection" ref="schema:affiliation" active="#abdullayeva" passive="#ancm"/>
+      <relation name="contributed-to-the-collection" ref="schema:affiliation" active="#taghiyeva" passive="#ancm"/>
+      <relation name="contributed-to-the-collection" ref="schema:affiliation" active="#kubra-aliyeva" passive="#ancm"/>
       <relation name="spouse" ref="schema:spouse" mutual="#beverly-schiltz #grover-schiltz"/>
-      <relation name="sibling or relative" ref="schema:relatedTo" mutual="#metin-konukchu #huseyn-konukchu"/>
+      <relation name="sibling-or-relative" ref="schema:relatedTo" mutual="#metin-konukchu #huseyn-konukchu"/>
       <relation name="spouse" ref="schema:spouse" mutual="#hillary-jones #jay-jones"/>
-      <relation name="supplier of objects" ref="schema:sponsor" active="#ancm" passive="#anas"/>
-      <relation name="supplier of objects" ref="schema:sponsor" active="#ancm" passive="#azerkhalcha"/>
+      <relation name="supplier-of-objects" ref="schema:sponsor" active="#ancm" passive="#anas"/>
+      <relation name="supplier-of-objects" ref="schema:sponsor" active="#ancm" passive="#azerkhalcha"/>
 
       <!-- classification of the objects (SKOS) -->
       <relation name="type" ref="dcterms:type" active="#ajdahali #achma-yumma #bahmanli #baghchada-gullar" passive="#grp-karabakh"/>
@@ -1374,28 +1374,28 @@
       <relation name="type" ref="dcterms:type" active="#embroidery-18c" passive="#embroidery"/>
       <relation name="type" ref="dcterms:type" active="#qajar-jewellery" passive="#jewellery"/>
       <relation name="depicts" ref="crm:P62_depicts" active="#constitutional-carpet" passive="#ev-constitutional-revolution"/>
-      <relation name="forms part of" ref="crm:P46i_forms_part_of" active="#ajdahali #salyan-khilasi #baghchada-gullar #shamakhi-carpet #embroidery-18c #khatai-carpet #nakhchivan-carpet #hajigayib #sirt-chichi #khila-buta #qajar-jewellery #gonagkend #sor-sor #garagoyunlu-kilim #lampa #pashali #shikhli #achma-yumma #bahmanli #constitutional-carpet" passive="#ancm-collection"/>
-      <relation name="current keeper" ref="crm:P50_has_current_keeper" active="#ajdahali #salyan-khilasi #baghchada-gullar #shamakhi-carpet #embroidery-18c #khatai-carpet #nakhchivan-carpet #hajigayib #sirt-chichi #khila-buta #qajar-jewellery #gonagkend #sor-sor #garagoyunlu-kilim #lampa #pashali #shikhli #achma-yumma #bahmanli #constitutional-carpet" passive="#ancm"/>
+      <relation name="forms-part-of" ref="crm:P46i_forms_part_of" active="#ajdahali #salyan-khilasi #baghchada-gullar #shamakhi-carpet #embroidery-18c #khatai-carpet #nakhchivan-carpet #hajigayib #sirt-chichi #khila-buta #qajar-jewellery #gonagkend #sor-sor #garagoyunlu-kilim #lampa #pashali #shikhli #achma-yumma #bahmanli #constitutional-carpet" passive="#ancm-collection"/>
+      <relation name="current-keeper" ref="crm:P50_has_current_keeper" active="#ajdahali #salyan-khilasi #baghchada-gullar #shamakhi-carpet #embroidery-18c #khatai-carpet #nakhchivan-carpet #hajigayib #sirt-chichi #khila-buta #qajar-jewellery #gonagkend #sor-sor #garagoyunlu-kilim #lampa #pashali #shikhli #achma-yumma #bahmanli #constitutional-carpet" passive="#ancm"/>
 
       <!-- provenance: who transferred the title of the objects to the museum -->
-      <relation name="donated by" ref="crm:P23_transferred_title_from" active="#ajdahali #salyan-khilasi" passive="#beverly-schiltz"/>
-      <relation name="donated by" ref="crm:P23_transferred_title_from" active="#baghchada-gullar" passive="#tahirov"/>
-      <relation name="sold by" ref="crm:P23_transferred_title_from" active="#shamakhi-carpet" passive="#austria-auction"/>
-      <relation name="donated by" ref="crm:P23_transferred_title_from" active="#embroidery-18c #khatai-carpet #nakhchivan-carpet" passive="#ha-foundation"/>
-      <relation name="donated by" ref="crm:P23_transferred_title_from" active="#hajigayib" passive="#cattai"/>
-      <relation name="sold by" ref="crm:P23_transferred_title_from" active="#qajar-jewellery" passive="#sothebys"/>
-      <relation name="donated by" ref="crm:P23_transferred_title_from" active="#gonagkend" passive="#hillary-jones #jay-jones"/>
-      <relation name="donated by" ref="crm:P23_transferred_title_from" active="#sor-sor" passive="#bottini"/>
-      <relation name="donated by" ref="crm:P23_transferred_title_from" active="#pashali #shikhli #achma-yumma #bahmanli" passive="#metin-konukchu #huseyn-konukchu #cattai #abasi"/>
-      <relation name="former owner" ref="crm:P51_has_former_or_current_owner" active="#ajdahali #salyan-khilasi" passive="#grover-schiltz"/>
+      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#ajdahali #salyan-khilasi" passive="#beverly-schiltz"/>
+      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#baghchada-gullar" passive="#tahirov"/>
+      <relation name="sold-by" ref="crm:P23_transferred_title_from" active="#shamakhi-carpet" passive="#austria-auction"/>
+      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#embroidery-18c #khatai-carpet #nakhchivan-carpet" passive="#ha-foundation"/>
+      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#hajigayib" passive="#cattai"/>
+      <relation name="sold-by" ref="crm:P23_transferred_title_from" active="#qajar-jewellery" passive="#sothebys"/>
+      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#gonagkend" passive="#hillary-jones #jay-jones"/>
+      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#sor-sor" passive="#bottini"/>
+      <relation name="donated-by" ref="crm:P23_transferred_title_from" active="#pashali #shikhli #achma-yumma #bahmanli" passive="#metin-konukchu #huseyn-konukchu #cattai #abasi"/>
+      <relation name="former-owner" ref="crm:P51_has_former_or_current_owner" active="#ajdahali #salyan-khilasi" passive="#grover-schiltz"/>
 
       <!-- bibliography -->
       <relation name="author" ref="dcterms:creator" active="#b55" passive="#mozaffari #barry"/>
-      <relation name="published in" ref="dcterms:isPartOf" active="#b55" passive="#ijhs"/>
+      <relation name="published-in" ref="dcterms:isPartOf" active="#b55" passive="#ijhs"/>
       <relation name="author" ref="dcterms:creator" active="#b10" passive="#taghiyeva"/>
       <relation name="publisher" ref="dcterms:publisher" active="#b09 #b12" passive="#ancm"/>
       <relation name="subject" ref="dcterms:subject" active="#wikipedia-page #b09 #b55" passive="#ancm"/>
-      <relation name="includes quotation from" ref="cito:includesQuotationFrom" active="#wikipedia-page" passive="#b55"/>
+      <relation name="includes-quotation-from" ref="cito:includesQuotationFrom" active="#wikipedia-page" passive="#b55"/>
       <relation name="discusses" ref="cito:discusses" active="#b55" passive="#karimov-classification"/>
     </listRelation>
   </standOff>
