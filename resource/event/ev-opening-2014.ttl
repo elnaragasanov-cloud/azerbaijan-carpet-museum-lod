@@ -1,0 +1,14 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-opening-2014> a crm:E9_Move,
+        edm:Event ;
+    rdfs:label "Opening of the new building on the Baku seafront"@en ;
+    dcterms:date "2014-08-26"^^xsd:date ;
+    crm:P25_moved <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection> ;
+    crm:P26_moved_to <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building> ;
+    crm:P27_moved_from <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/museum-center> .
+

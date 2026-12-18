@@ -1,0 +1,12 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b29> a fabio:WebPage ;
+    rdfs:label "2018 was successful for Azerbaijan Carpet Museum"@en ;
+    dcterms:issued "2018-12-28"^^xsd:date ;
+    dcterms:title "2018 was successful for Azerbaijan Carpet Museum"@en ;
+    schema:url "https://www.azernews.az/culture/143324.html"^^xsd:anyURI .
+

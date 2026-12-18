@@ -1,0 +1,10 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets> a crm:E78_Curated_Holding ;
+    rdfs:label "Carpets of the Shusha Museum of History"@en ;
+    dcterms:description "About 600 carpets moved out of the Shusha Museum of History in 1992."@en ;
+    dcterms:title "Carpets of the Shusha Museum of History"@en ;
+    crm:P50_has_current_keeper <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> .
+

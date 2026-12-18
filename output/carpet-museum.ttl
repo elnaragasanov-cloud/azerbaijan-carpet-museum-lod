@@ -178,7 +178,7 @@
 
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b10> a fabio:WebPage ;
     rdfs:label "Музей Ковра: Новое видение традиции, Музей – памятник – наследие"@ru ;
-    dcterms:creator <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/> ;
+    dcterms:creator <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/roya-tagieva> ;
     dcterms:issued "2017"^^xsd:gYear ;
     dcterms:title "Музей Ковра: Новое видение традиции, Музей – памятник – наследие"@ru ;
     schema:url "https://museumstudy.ru/wp-content/uploads/2017/11/Tagieva.pdf"^^xsd:anyURI .
@@ -205,7 +205,8 @@
 
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b14> a fabio:WebPage ;
     rdfs:label "Друг и соратник Лятифа Керимова"@ru ;
-    dcterms:creator <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/> ;
+    dcterms:creator <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/nailya-bannaeva>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/tarana-melikova> ;
     dcterms:title "Друг и соратник Лятифа Керимова"@ru ;
     schema:url "https://www.kaspiy.az/drug-i-soratnik-lyatifa-kerimova"^^xsd:anyURI .
 
@@ -605,13 +606,25 @@
     rdfs:label "James Barry"@en ;
     foaf:name "James Barry" .
 
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/nailya-bannaeva> a foaf:Person ;
+    rdfs:label "Наиля Баннаева"@ru ;
+    foaf:name "Наиля Баннаева" .
+
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/rachel-doyle> a foaf:Person ;
     rdfs:label "Rachel Doyle"@en ;
     foaf:name "Rachel Doyle" .
 
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/roya-tagieva> a foaf:Person ;
+    rdfs:label "Роя Тагиева"@ru ;
+    foaf:name "Роя Тагиева" .
+
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/sara-israfilbayova> a foaf:Person ;
     rdfs:label "Sara Israfilbayova"@en ;
     foaf:name "Sara Israfilbayova" .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/tarana-melikova> a foaf:Person ;
+    rdfs:label "Тарана Меликова"@ru ;
+    foaf:name "Тарана Меликова" .
 
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali> a edm:TimeSpan ;
     edm:begin "1675"^^xsd:gYear ;
@@ -683,14 +696,6 @@
     crm:P109i_is_current_or_former_curator_of <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets> ;
     owl:sameAs wd:Q12130612 ;
     foaf:name "Shusha Museum of History" .
-
-<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/> a foaf:Person ;
-    rdfs:label "Наиля Баннаева"@en,
-        "Роя Тагиева"@en,
-        "Тарана Меликова"@en ;
-    foaf:name "Наиля Баннаева",
-        "Роя Тагиева",
-        "Тарана Меликова" .
 
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz> a crm:E21_Person,
         edm:Agent,

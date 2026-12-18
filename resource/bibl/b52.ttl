@@ -1,0 +1,13 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b52> a fabio:WebPage ;
+    rdfs:label "Carpets Made to Last - A Walk Through Baku's National Carpet Museum"@en ;
+    dcterms:title "Carpets Made to Last - A Walk Through Baku's National Carpet Museum"@en ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-international> ;
+    schema:url "https://azer.com/aiweb/categories/magazine/82_folder/82_articles/82_carpet_museum.html"^^xsd:anyURI .
+

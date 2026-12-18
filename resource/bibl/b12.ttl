@@ -1,0 +1,16 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b12> a fabio:Book ;
+    rdfs:label "Azerbaijan National Carpet Museum"@en ;
+    prism:isbn "978-9952-8349-3-2" ;
+    prism:pageRange "29" ;
+    dcterms:issued "2017"^^xsd:gYear ;
+    dcterms:publisher <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
+    dcterms:title "Azerbaijan National Carpet Museum"@en ;
+    schema:url "http://www.azcarpetmuseum.az/az/library/33?page=2"^^xsd:anyURI .
+

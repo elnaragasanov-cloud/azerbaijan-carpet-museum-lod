@@ -1,0 +1,15 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b19> a fabio:NewspaperArticle ;
+    rdfs:label "2017 fruitful for Azerbaijan Carpet Museum"@en ;
+    dcterms:creator <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/sara-israfilbayova> ;
+    dcterms:issued "2017-12-29"^^xsd:date ;
+    dcterms:title "2017 fruitful for Azerbaijan Carpet Museum"@en ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews> ;
+    schema:url "https://web.archive.org/web/20250000000000*/https://www.azernews.az/culture/124822.html"^^xsd:anyURI .
+

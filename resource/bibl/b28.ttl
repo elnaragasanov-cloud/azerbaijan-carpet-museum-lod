@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b28> a fabio:WebPage ;
+    rdfs:label "A 199-Year-Old Karabakh Carpet was Donated to the Azerbaijan National Carpet Museum"@en ;
+    dcterms:issued "2024-08-17"^^xsd:date ;
+    dcterms:title "A 199-Year-Old Karabakh Carpet was Donated to the Azerbaijan National Carpet Museum"@en ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-innews-media> ;
+    schema:url "https://innews.media/en/news/id-34811"^^xsd:anyURI .
+

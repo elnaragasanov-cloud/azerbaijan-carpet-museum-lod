@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b43> a fabio:NewspaperArticle ;
+    rdfs:label "Azerbaijan to welcome chess stars at \"Battle of the Champions\""@en ;
+    dcterms:issued "2025-04-22"^^xsd:date ;
+    dcterms:title "Azerbaijan to welcome chess stars at \"Battle of the Champions\""@en ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag> ;
+    schema:url "https://azertag.az/en/xeber/azerbaijan_to_welcome_chess_stars_at_battle_of_the_champions-3517247"^^xsd:anyURI .
+

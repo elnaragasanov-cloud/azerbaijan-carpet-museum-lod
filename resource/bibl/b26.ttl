@@ -1,0 +1,13 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b26> a fabio:WebPage ;
+    rdfs:label "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building"@en ;
+    dcterms:title "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building"@en ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azcarpetmuseum> ;
+    schema:url "https://azcarpetmuseum.az/en/single/1543"^^xsd:anyURI .
+

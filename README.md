@@ -24,6 +24,9 @@ Starting from the English Wikipedia page [Azerbaijan Carpet Museum](https://en.w
 | `xslt/tei2html.xsl`, `scripts/tei2html.py` | TEI → HTML transformation → `output/carpet-museum.html` |
 | `scripts/tei2rdf.py` | TEI → RDF transformation → `output/carpet-museum.ttl` / `.jsonld` / `.rdf` |
 | `queries/*.rq`, `scripts/run_queries.py` | example SPARQL queries |
+| `scripts/build_resources.py` | makes the URIs dereferenceable: a page and a Turtle file for every resource in `resource/`, and the data of the knowledge graph (`output/graph.json`) |
+| `resource/` | one page per URI of the dataset (e.g. `resource/person/karimov/`) |
+| `js/graph.js` | the interactive knowledge graph shown on the Knowledge Representation page |
 | `scripts/build_pages.py` | writes the URI list and the items description of the Knowledge Representation page, and the CSV files in `output/items/` |
 | `scripts/helpers/` | helpers: bibliography extraction from the wikitext, drawing of the diagrams |
 
@@ -35,6 +38,7 @@ python scripts/tei2html.py
 python scripts/tei2rdf.py
 python scripts/run_queries.py
 python scripts/build_pages.py
+python scripts/build_resources.py
 ```
 
 ## Licence

@@ -1,0 +1,13 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b37> a fabio:NewspaperArticle ;
+    rdfs:label "Сколько людей посетило музеи в прошлом году?"@ru ;
+    dcterms:title "Сколько людей посетило музеи в прошлом году?"@ru ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azertag> ;
+    schema:url "https://azertag.az/ru/xeber/skolko_lyudei_posetilo_muzei_v_proshlom_godu-2447291"^^xsd:anyURI .
+

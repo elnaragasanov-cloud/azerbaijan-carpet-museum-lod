@@ -1,0 +1,11 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection> a crm:E78_Curated_Holding ;
+    rdfs:label "Collection of the Azerbaijan National Carpet Museum"@en ;
+    dcterms:description "More than 10,000 exhibits in seven collections: pile and flat-woven carpets, carpet products, artistic metalwork, textiles, costumes, embroidery, ceramics, glass, wood, paper and jewellery, from the Bronze Age to the 20th century."@en ;
+    dcterms:title "Collection of the Azerbaijan National Carpet Museum"@en ;
+    wdt:P138 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov> .
+

@@ -1,0 +1,29 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> a crm:E74_Group,
+        edm:Agent,
+        foaf:Organization,
+        schema:Museum ;
+    rdfs:label "Azerbaijan National Carpet Museum"@en ;
+    dcterms:description "Museum in Baku displaying Azerbaijani carpets and rugs; the first carpet museum in the world."@en ;
+    dcterms:subject <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving> ;
+    crm:P109i_is_current_or_former_curator_of <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection> ;
+    owl:sameAs <http://id.loc.gov/authorities/names/no2013050084>,
+        <http://viaf.org/viaf/299708668>,
+        wd:Q1136822 ;
+    skos:altLabel "Azərbaycan Milli Xalça Muzeyi"@az,
+        "Azerbaijan Carpet Museum"@en ;
+    foaf:name "Azerbaijan National Carpet Museum" ;
+    schema:location <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building> ;
+    schema:url "https://azcarpetmuseum.az/"^^xsd:anyURI .
+

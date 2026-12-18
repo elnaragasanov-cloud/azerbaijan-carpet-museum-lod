@@ -1,0 +1,13 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b11> a fabio:WebPage ;
+    rdfs:label "Azerbaijan National Carpet Museum"@en ;
+    dcterms:title "Azerbaijan National Carpet Museum"@en ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azerbaijan-360> ;
+    schema:url "https://azerbaijan360.az/en/what-to-see/museums/azerbaijan-national-carpet-museum/"^^xsd:anyURI .
+

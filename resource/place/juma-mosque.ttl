@@ -1,0 +1,16 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/juma-mosque> a crm:E53_Place,
+        edm:Place,
+        schema:LandmarksOrHistoricalBuildings ;
+    rdfs:label "Juma Mosque"@en ;
+    owl:sameAs wd:Q4160569 ;
+    skos:prefLabel "Juma Mosque"@en ;
+    schema:containedInPlace <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku> .
+

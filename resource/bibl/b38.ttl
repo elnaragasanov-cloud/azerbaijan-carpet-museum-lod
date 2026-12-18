@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b38> a fabio:NewspaperArticle ;
+    rdfs:label "Уникальный \"Шамахы\" и редкие снимки из регионов: Музей ковра отмечает свое 50-летие"@ru ;
+    dcterms:issued "2017-11-16"^^xsd:date ;
+    dcterms:title "Уникальный \"Шамахы\" и редкие снимки из регионов: Музей ковра отмечает свое 50-летие"@ru ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-day> ;
+    schema:url "https://news.day.az/culture/951295.html"^^xsd:anyURI .
+

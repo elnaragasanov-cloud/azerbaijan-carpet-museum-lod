@@ -1,0 +1,12 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b02> a fabio:WebPage ;
+    rdfs:label "Azerbaijan Carpet Museum"@en ;
+    dcterms:issued "2010-07-01"^^xsd:date ;
+    dcterms:title "Azerbaijan Carpet Museum"@en ;
+    schema:url "http://www.azcarpetmuseum.az/index_eng.htm"^^xsd:anyURI .
+

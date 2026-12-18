@@ -1,0 +1,9 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification> a skos:ConceptScheme ;
+    rdfs:label "Classification of Azerbaijani carpets by regional schools, elaborated by Latif Karimov"@en ;
+    dcterms:creator <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov> ;
+    skos:hasTopConcept <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet> .
+

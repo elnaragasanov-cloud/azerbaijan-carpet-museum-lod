@@ -1,0 +1,9 @@
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali> a edm:TimeSpan ;
+    edm:begin "1675"^^xsd:gYear ;
+    edm:end "1699"^^xsd:gYear ;
+    skos:prefLabel "late 17th century"@en .
+

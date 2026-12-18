@@ -1,0 +1,17 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/museum-center> a crm:E53_Place,
+        edm:Place,
+        schema:LandmarksOrHistoricalBuildings ;
+    rdfs:label "Baku Museum Center"@en ;
+    owl:sameAs wd:Q14942756 ;
+    skos:altLabel "Lenin Museum"@en ;
+    skos:prefLabel "Baku Museum Center"@en ;
+    schema:containedInPlace <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku> .
+

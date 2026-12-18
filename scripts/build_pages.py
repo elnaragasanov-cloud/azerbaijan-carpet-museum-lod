@@ -16,7 +16,7 @@ from pathlib import Path
 
 from lxml import etree
 from rdflib import BNode, Graph, Literal, URIRef
-from rdflib.namespace import RDF, RDFS, SKOS
+from rdflib.namespace import DCTERMS, FOAF, RDF, RDFS, SKOS
 
 ROOT = Path(__file__).resolve().parents[1]
 TTL = ROOT / "output" / "carpet-museum.ttl"
@@ -75,14 +75,16 @@ def short(g, node):
 
 def cell(g, node):
     text = escape(short(g, node))
+    if isinstance(node, URIRef) and str(node).startswith(BASE):
+        return f'<a href="resource/{escape(str(node)[len(BASE):])}/">{text}</a>'
     if isinstance(node, URIRef) and str(node).startswith("http"):
         return f'<a href="{escape(str(node))}">{text}</a>'
     return text
 
 
 def label_of(g, uri):
-    """English label first (rdfs:label, then skos:prefLabel), else any label, else the id."""
-    for p in (RDFS.label, SKOS.prefLabel):
+    """English label first (rdfs:label, skos:prefLabel, dcterms:title, foaf:name), else any label, else the id."""
+    for p in (RDFS.label, SKOS.prefLabel, DCTERMS.title, FOAF.name):
         labels = list(g.objects(uri, p))
         for o in labels:
             if getattr(o, "language", None) in ("en", None):
@@ -90,6 +92,10 @@ def label_of(g, uri):
         if labels:
             return str(labels[0])
     return str(uri).rsplit("/", 1)[-1]
+
+
+def segment_path(uri):
+    return escape(str(uri)[len(BASE):])
 
 
 def replace_block(html, name, content):
@@ -112,7 +118,10 @@ def main():
         entities.append((xml_id, key, kind_label, uri, label_of(g, uri)))
 
     # ---------------------------------------------------------- URI production
-    rows = [f'<tr><td>{escape(lbl)}</td><td>{kind}</td><td><code>{escape(str(u))}</code></td></tr>'
+    def uri_link(u):
+        return f'<a href="resource/{escape(str(u)[len(BASE):])}/"><code>{escape(str(u))}</code></a>'
+
+    rows = [f'<tr><td>{escape(lbl)}</td><td>{kind}</td><td>{uri_link(u)}</td></tr>'
             for _, _, kind, u, lbl in entities]
     support = []
     for u in sorted({s for s in g.subjects() if isinstance(s, URIRef) and str(s).startswith(BASE)}, key=str):
@@ -120,7 +129,7 @@ def main():
         if path.startswith(("event/acquisition-", "timespan/", "scheme/", "work/")):
             kind = {"event": "Acquisition (crm:E8)", "timespan": "Time-span (edm:TimeSpan)",
                     "scheme": "Concept scheme (skos:ConceptScheme)", "work": "Source document"}[path.split("/")[0]]
-            support.append(f'<tr><td>{escape(label_of(g, u))}</td><td>{kind}</td><td><code>{escape(str(u))}</code></td></tr>')
+            support.append(f'<tr><td>{escape(label_of(g, u))}</td><td>{kind}</td><td>{uri_link(u)}</td></tr>')
     uris = ('<h4>The 20 core entities</h4>\n<div class="table-wrap"><table>\n'
             '<thead><tr><th>Entity</th><th>Type</th><th>URI</th></tr></thead>\n<tbody>\n' + "\n".join(rows) + '\n</tbody></table></div>\n'
             '<h4>Supporting resources created by the transformation</h4>\n<div class="table-wrap"><table>\n'
@@ -140,7 +149,7 @@ def main():
             w.writerows(csv_rows)
         blocks.append(
             f'<article class="item" id="item-{xml_id}" data-kind="{key}">\n'
-            f'<header><span class="ent {key}">{kind_label}</span> <h4>{escape(lbl)}</h4> <code>{escape(short(g, uri))}</code>'
+            f'<header><span class="ent {key}">{kind_label}</span> <h4>{escape(lbl)}</h4> <a href="resource/{segment_path(uri)}/"><code>{escape(short(g, uri))}</code></a>'
             f' <a class="csv" href="output/items/{xml_id}.csv" download>CSV</a></header>\n'
             f'<div class="table-wrap"><table class="triples">\n<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>\n'
             f'<tbody>\n{trs}\n</tbody></table></div>\n</article>')

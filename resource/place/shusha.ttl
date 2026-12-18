@@ -1,0 +1,17 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha> a crm:E53_Place,
+        edm:Place,
+        schema:City ;
+    rdfs:label "Shusha"@en ;
+    owl:sameAs <http://id.loc.gov/authorities/names/n87876123>,
+        wd:Q158903,
+        <https://sws.geonames.org/147105/> ;
+    skos:prefLabel "Shusha"@en .
+

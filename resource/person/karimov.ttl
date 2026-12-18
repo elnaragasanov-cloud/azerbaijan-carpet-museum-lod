@@ -1,0 +1,26 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov> a crm:E21_Person,
+        edm:Agent,
+        foaf:Person ;
+    rdfs:label "Latif Karimov"@en ;
+    owl:sameAs <http://id.loc.gov/authorities/names/n84159852>,
+        <http://viaf.org/viaf/39812506>,
+        wd:Q4219598,
+        <https://d-nb.info/gnd/104346965> ;
+    foaf:gender "male" ;
+    foaf:name "Latif Karimov" ;
+    schema:affiliation <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
+    schema:birthDate "1906-11-04"^^xsd:date ;
+    schema:birthPlace <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha> ;
+    schema:deathDate "1991"^^xsd:gYear ;
+    schema:deathPlace <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku> ;
+    schema:jobTitle "carpet designer, art historian"@en .
+

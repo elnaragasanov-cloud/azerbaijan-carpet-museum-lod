@@ -1,0 +1,14 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-ajdahali> a crm:E8_Acquisition,
+        edm:Event ;
+    rdfs:label "Acquisition of the Ajdahali (Dragon) carpet"@en ;
+    dcterms:date "2013"^^xsd:gYear ;
+    dcterms:description "Donated by Beverly Schiltz from the collection of Grover Schiltz."@en ;
+    crm:P22_transferred_title_to <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
+    crm:P24_transferred_title_of <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ajdahali> .
+

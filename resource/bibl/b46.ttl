@@ -1,0 +1,15 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b46> a fabio:NewspaperArticle ;
+    rdfs:label "Carpet Museum named Tripadvisor Travelers' Choice"@en ;
+    dcterms:creator <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova> ;
+    dcterms:issued "2020-09-18"^^xsd:date ;
+    dcterms:title "Carpet Museum named Tripadvisor Travelers' Choice"@en ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews> ;
+    schema:url "https://www.azernews.az/culture/169061.html"^^xsd:anyURI .
+

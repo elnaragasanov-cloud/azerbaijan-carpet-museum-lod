@@ -20,6 +20,7 @@ How the TEI is read
   mentions every entity annotated in the text (schema:mentions).
 """
 import re
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -116,8 +117,19 @@ def date_literal(value):
     return Literal(value)
 
 
+CYRILLIC = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюя",
+                    ["a", "b", "v", "g", "d", "e", "yo", "zh", "z", "i", "y", "k", "l", "m", "n", "o", "p", "r", "s", "t",
+                     "u", "f", "kh", "ts", "ch", "sh", "shch", "", "y", "", "e", "yu", "ya"]))
+CYRILLIC.update({"ə": "a", "ı": "i", "ø": "oe", "æ": "ae", "ß": "ss"})
+
+
 def slug(s):
-    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+    """URI-safe identifier of a name: Cyrillic and Azerbaijani letters are transliterated, accents dropped."""
+    s = "".join(CYRILLIC.get(c, c) for c in s.lower())
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    out = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    assert out, f"empty identifier for {s!r}"
+    return out
 
 
 class TeiToRdf:
@@ -345,7 +357,8 @@ class TeiToRdf:
                     person = RES[f"person/{slug(name)}"]
                     self.g.add((person, RDF.type, FOAF.Person))
                     self.g.add((person, FOAF.name, Literal(name)))
-                    self.g.add((person, RDFS.label, Literal(name, lang="en")))
+                    lang_tag = "ru" if re.search("[а-яА-ЯёЁ]", name) else "en"
+                    self.g.add((person, RDFS.label, Literal(name, lang=lang_tag)))
                 self.g.add((n, DCTERMS.creator, person))
             date = bs.find("t:monogr/t:imprint/t:date", NS)
             if date is not None and date.get("when"):

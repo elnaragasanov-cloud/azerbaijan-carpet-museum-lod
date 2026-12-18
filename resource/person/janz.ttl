@@ -1,0 +1,17 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz> a crm:E21_Person,
+        edm:Agent,
+        foaf:Person ;
+    rdfs:label "Franz Janz"@en ;
+    owl:sameAs wd:Q117751882 ;
+    foaf:gender "male" ;
+    foaf:name "Franz Janz" ;
+    schema:jobTitle "architect"@en .
+

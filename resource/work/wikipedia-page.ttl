@@ -1,0 +1,91 @@
+@prefix cito: <http://purl.org/spar/cito/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/work/wikipedia-page> a fabio:WebPage,
+        fabio:Work,
+        schema:WebPage ;
+    rdfs:label "Azerbaijan Carpet Museum (Wikipedia article)"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dcterms:subject <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
+    dcterms:title "Azerbaijan Carpet Museum"@en ;
+    cito:cites <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b01>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b02>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b03>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b04>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b05>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b06>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b07>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b08>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b09>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b10>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b11>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b12>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b13>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b14>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b15>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b16>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b17>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b18>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b19>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b20>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b21>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b22>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b23>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b24>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b25>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b26>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b27>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b28>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b29>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b30>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b31>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b32>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b33>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b34>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b35>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b36>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b37>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b38>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b39>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b40>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b41>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b42>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b43>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b44>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b45>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b46>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b47>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b48>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b49>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b50>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b51>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b52>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b53>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b54>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b55> ;
+    cito:includesQuotationFrom <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b55> ;
+    schema:mentions <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/grp-karabakh>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-foundation>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-move-1992>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-opening-2014>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-shusha-evacuation>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ajdahali>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/shusha-museum>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/karimov>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/juma-mosque>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/museum-center>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification> ;
+    schema:url "https://en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum"^^xsd:anyURI ;
+    schema:version "1378031691" .
+

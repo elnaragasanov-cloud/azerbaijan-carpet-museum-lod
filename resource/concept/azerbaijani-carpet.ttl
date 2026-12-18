@@ -1,0 +1,11 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet> a skos:Concept ;
+    skos:exactMatch <http://vocab.getty.edu/aat/300244674>,
+        wd:Q186413 ;
+    skos:inScheme <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification> ;
+    skos:narrower <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/grp-karabakh> ;
+    skos:prefLabel "Azerbaijani carpet"@en ;
+    skos:topConceptOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification> .
+

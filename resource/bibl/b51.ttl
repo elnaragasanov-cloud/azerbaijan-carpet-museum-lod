@@ -1,0 +1,15 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b51> a fabio:NewspaperArticle ;
+    rdfs:label "Azerbaijan Now Has a Carpet Museum That Looks Like a Carpet"@en ;
+    dcterms:creator <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/rachel-doyle> ;
+    dcterms:issued "2014-10-10"^^xsd:date ;
+    dcterms:title "Azerbaijan Now Has a Carpet Museum That Looks Like a Carpet"@en ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-curbed> ;
+    schema:url "https://www.curbed.com/2014/10/10/10036992/museum-that-looks-like-rolled-up-carpet-opens-in-azerbaijan"^^xsd:anyURI .
+

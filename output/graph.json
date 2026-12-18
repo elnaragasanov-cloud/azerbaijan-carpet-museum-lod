@@ -1,0 +1,2031 @@
+{
+ "nodes": [
+  {
+   "id": "bibl/b01",
+   "label": "History",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b02",
+   "label": "Azerbaijan Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b03",
+   "label": "Azerbaijan: Why carpets need to be the focus of your next international trip",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b04",
+   "label": "The Museum Center ::: General information :::",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b05",
+   "label": "Baku's National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b06",
+   "label": "Unique carpet museum to open in Baku by year-end",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b07",
+   "label": "President Aliyev inspects carpet museum's new building (Update)",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b08",
+   "label": "Carpet museum renamed in Azerbaijan",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b09",
+   "label": "Azerbaijan National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b10",
+   "label": "Музей Ковра: Новое видение традиции, Музей – памятник – наследие",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b11",
+   "label": "Azerbaijan National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b12",
+   "label": "Azerbaijan National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b13",
+   "label": "Collection history",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b14",
+   "label": "Друг и соратник Лятифа Керимова",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b15",
+   "label": "The Carpet Collection at Azerbaijan National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b16",
+   "label": "AZERBAİJAN CARPET MUSEUM",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b17",
+   "label": "Two Azerbaijani carpets return home",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b18",
+   "label": "Rare Azerbaijani Embroidery. Heydar Aliyev Foundation's Gift",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b19",
+   "label": "2017 fruitful for Azerbaijan Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b20",
+   "label": "Carpet Baghchada Guller",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b21",
+   "label": "Karabakh carpets highlighted at int'l conference",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b22",
+   "label": "Year 2018: Country's significant achievements in cultural field",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b23",
+   "label": "Carpet museum in Baku opens its first virtual exhibition",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b24",
+   "label": "Country's most visited museum named",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b25",
+   "label": "Carpet Museum displays works of eminent artist",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b26",
+   "label": "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b27",
+   "label": "199-year-old Karabakh carpet donated to Azerbaijan National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b28",
+   "label": "A 199-Year-Old Karabakh Carpet was Donated to the Azerbaijan National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b29",
+   "label": "2018 was successful for Azerbaijan Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b30",
+   "label": "Museum Without Borders",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b31",
+   "label": "Capture A Trip - Book Tours Packages, Backpacking Adventures, & International Trips",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b32",
+   "label": "Art by the touch: new project at Azerbaijan Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b33",
+   "label": "Azerbaijani National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b34",
+   "label": "Carpet Museum launches project for people with visual disabilities",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b35",
+   "label": "Keeping museums inclusive for people with disabilities",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b36",
+   "label": "Wheelchair-Friendly Adventures in Baku!",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b37",
+   "label": "Сколько людей посетило музеи в прошлом году?",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b38",
+   "label": "Уникальный \"Шамахы\" и редкие снимки из регионов: Музей ковра отмечает свое 50-летие",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b39",
+   "label": "Тур «Знакомство с коллекциями и консервационно-реставрационным отделом Азербайджанского музея ковра»",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b40",
+   "label": "National Carpet Museum enriches its collection with new exhibits",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b41",
+   "label": "National Carpet Museum enriches its collection",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b42",
+   "label": "Contemporary Space for an Ancient Art – Azerbaijan National Carpet Museum Celebrates its 10th Anniversary of Operations in its New Building",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b43",
+   "label": "Azerbaijan to welcome chess stars at \"Battle of the Champions\"",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b44",
+   "label": "National Carpet Museum receives Certificate of Excellence",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b45",
+   "label": "Carpet Museum receives TripAdvisor Certificate of Excellence",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b46",
+   "label": "Carpet Museum named Tripadvisor Travelers' Choice",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b47",
+   "label": "Carpet Museum named popular tourist destination",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b48",
+   "label": "Azerbaijan National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b49",
+   "label": "Carpet Museum receives Humay National Prize",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b50",
+   "label": "Azerbaijan National Carpet Museum marks 10th anniversary of its operations in its new building",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b51",
+   "label": "Azerbaijan Now Has a Carpet Museum That Looks Like a Carpet",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b52",
+   "label": "Carpets Made to Last - A Walk Through Baku's National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b53",
+   "label": "Kilim \"Qaraqoyunlu\"",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b54",
+   "label": "Carpet Museum to present new exhibit",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/b55",
+   "label": "Heritage and territorial disputes in the Armenia–Azerbaijan conflict: a comparative analysis of the carpet museums of Baku and Shusha",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": [
+    {
+     "label": "https://doi.org/10.1080/13527258.2021.1993965",
+     "href": "https://doi.org/10.1080/13527258.2021.1993965"
+    }
+   ]
+  },
+  {
+   "id": "bibl/website-accesstravel-com",
+   "label": "www.accesstravel.com",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-asianartnewspaper-com",
+   "label": "www.asianartnewspaper.com",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-azcarpetmuseum",
+   "label": "www.azcarpetmuseum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-azerbaijan-360",
+   "label": "Azerbaijan 360",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-azerbaijan-international",
+   "label": "Azerbaijan International",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-azerbaijan-national-carpet-museum",
+   "label": "Azerbaijan National Carpet Museum",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-azernews",
+   "label": "AzerNews.az",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-azernews-az",
+   "label": "Azernews.Az",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-azertag",
+   "label": "www.azertag.az",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-capture-a-trip-book-tours-packages-backpacking-adventures-international-trips",
+   "label": "Capture A Trip - Book Tours Packages, Backpacking Adventures, & International Trips",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-cnn",
+   "label": "CNN",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-curbed",
+   "label": "Curbed",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-day",
+   "label": "www.day.az",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-innews-media",
+   "label": "www.innews.media",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-irs-az-com",
+   "label": "irs-az.com",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-jozan-net",
+   "label": "www.jozan.net",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-museumcenter",
+   "label": "www.museumcenter.az",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-museumwnf-org",
+   "label": "www.museumwnf.org",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-nargis-magazine",
+   "label": "Nargis magazine",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-nemo-the-network-of-european-museum-organisations",
+   "label": "NEMO - The Network of European Museum Organisations",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-report",
+   "label": "www.report.az",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-un-today",
+   "label": "UN Today",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-vestnikkavkaza-net",
+   "label": "vestnikkavkaza.net",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "bibl/website-xebertime",
+   "label": "www.xebertime.az",
+   "type": "Bibliographic resource",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "concept/azerbaijani-carpet",
+   "label": "Azerbaijani carpet",
+   "type": "Concept",
+   "group": "concept",
+   "core": true,
+   "same": [
+    {
+     "label": "AAT 300244674",
+     "href": "http://vocab.getty.edu/aat/300244674"
+    },
+    {
+     "label": "Wikidata Q186413",
+     "href": "http://www.wikidata.org/entity/Q186413"
+    }
+   ]
+  },
+  {
+   "id": "concept/carpet-weaving",
+   "label": "Azerbaijani carpet weaving",
+   "type": "Concept",
+   "group": "concept",
+   "core": true,
+   "same": [
+    {
+     "label": "Wikidata Q4203998",
+     "href": "http://www.wikidata.org/entity/Q4203998"
+    }
+   ]
+  },
+  {
+   "id": "concept/grp-karabakh",
+   "label": "Karabakh group",
+   "type": "Concept",
+   "group": "concept",
+   "core": true,
+   "same": [
+    {
+     "label": "Wikidata Q5114646",
+     "href": "http://www.wikidata.org/entity/Q5114646"
+    }
+   ]
+  },
+  {
+   "id": "event/acquisition-ajdahali",
+   "label": "Acquisition of the Ajdahali (Dragon) carpet",
+   "type": "Event",
+   "group": "event",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "event/acquisition-lampa",
+   "label": "Acquisition of the Lampa carpet",
+   "type": "Event",
+   "group": "event",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "event/ev-foundation",
+   "label": "Foundation of the Azerbaijan Carpet Museum",
+   "type": "Event",
+   "group": "event",
+   "core": true,
+   "same": []
+  },
+  {
+   "id": "event/ev-move-1992",
+   "label": "Relocation of the collection to the Baku Museum Center",
+   "type": "Event",
+   "group": "event",
+   "core": true,
+   "same": []
+  },
+  {
+   "id": "event/ev-opening-2014",
+   "label": "Opening of the new building on the Baku seafront",
+   "type": "Event",
+   "group": "event",
+   "core": true,
+   "same": []
+  },
+  {
+   "id": "event/ev-shusha-evacuation",
+   "label": "Removal of 600 carpets from the Shusha Museum of History",
+   "type": "Event",
+   "group": "event",
+   "core": true,
+   "same": []
+  },
+  {
+   "id": "object/ajdahali",
+   "label": "Ajdahali (Dragon) carpet",
+   "type": "Object / collection",
+   "group": "object",
+   "core": true,
+   "same": []
+  },
+  {
+   "id": "object/ancm-collection",
+   "label": "Collection of the Azerbaijan National Carpet Museum",
+   "type": "Object / collection",
+   "group": "object",
+   "core": true,
+   "same": []
+  },
+  {
+   "id": "object/lampa",
+   "label": "Lampa carpet",
+   "type": "Object / collection",
+   "group": "object",
+   "core": true,
+   "same": []
+  },
+  {
+   "id": "object/shusha-carpets",
+   "label": "Carpets of the Shusha Museum of History",
+   "type": "Object / collection",
+   "group": "object",
+   "core": true,
+   "same": []
+  },
+  {
+   "id": "organization/ancm",
+   "label": "Azerbaijan National Carpet Museum",
+   "type": "Organisation",
+   "group": "org",
+   "core": true,
+   "same": [
+    {
+     "label": "LC no2013050084",
+     "href": "http://id.loc.gov/authorities/names/no2013050084"
+    },
+    {
+     "label": "VIAF 299708668",
+     "href": "http://viaf.org/viaf/299708668"
+    },
+    {
+     "label": "Wikidata Q1136822",
+     "href": "http://www.wikidata.org/entity/Q1136822"
+    }
+   ]
+  },
+  {
+   "id": "organization/shusha-museum",
+   "label": "Shusha Museum of History",
+   "type": "Organisation",
+   "group": "org",
+   "core": true,
+   "same": [
+    {
+     "label": "Wikidata Q12130612",
+     "href": "http://www.wikidata.org/entity/Q12130612"
+    }
+   ]
+  },
+  {
+   "id": "person/ali-mozaffari",
+   "label": "Ali Mozaffari",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "person/farida-zeynalova",
+   "label": "Farida Zeynalova",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "person/fariza-ahmadova",
+   "label": "Fariza Ahmadova",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "person/ivan-soenderholm",
+   "label": "Ivan Soenderholm",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "person/james-barry",
+   "label": "James Barry",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "person/janz",
+   "label": "Franz Janz",
+   "type": "Person",
+   "group": "person",
+   "core": true,
+   "same": [
+    {
+     "label": "Wikidata Q117751882",
+     "href": "http://www.wikidata.org/entity/Q117751882"
+    }
+   ]
+  },
+  {
+   "id": "person/karimov",
+   "label": "Latif Karimov",
+   "type": "Person",
+   "group": "person",
+   "core": true,
+   "same": [
+    {
+     "label": "LC n84159852",
+     "href": "http://id.loc.gov/authorities/names/n84159852"
+    },
+    {
+     "label": "VIAF 39812506",
+     "href": "http://viaf.org/viaf/39812506"
+    },
+    {
+     "label": "Wikidata Q4219598",
+     "href": "http://www.wikidata.org/entity/Q4219598"
+    },
+    {
+     "label": "GND 104346965",
+     "href": "https://d-nb.info/gnd/104346965"
+    }
+   ]
+  },
+  {
+   "id": "person/laman-ismayilova",
+   "label": "Laman Ismayilova",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "person/nailya-bannaeva",
+   "label": "Наиля Баннаева",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "person/rachel-doyle",
+   "label": "Rachel Doyle",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "person/roya-tagieva",
+   "label": "Роя Тагиева",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "person/sara-israfilbayova",
+   "label": "Sara Israfilbayova",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "person/tarana-melikova",
+   "label": "Тарана Меликова",
+   "type": "Person",
+   "group": "source",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "place/baku",
+   "label": "Baku",
+   "type": "Place",
+   "group": "place",
+   "core": true,
+   "same": [
+    {
+     "label": "LC n79110308",
+     "href": "http://id.loc.gov/authorities/names/n79110308"
+    },
+    {
+     "label": "Wikidata Q9248",
+     "href": "http://www.wikidata.org/entity/Q9248"
+    },
+    {
+     "label": "GND 4080246-2",
+     "href": "https://d-nb.info/gnd/4080246-2"
+    },
+    {
+     "label": "GeoNames 587081",
+     "href": "https://sws.geonames.org/587081/"
+    }
+   ]
+  },
+  {
+   "id": "place/juma-mosque",
+   "label": "Juma Mosque",
+   "type": "Place",
+   "group": "place",
+   "core": true,
+   "same": [
+    {
+     "label": "Wikidata Q4160569",
+     "href": "http://www.wikidata.org/entity/Q4160569"
+    }
+   ]
+  },
+  {
+   "id": "place/museum-center",
+   "label": "Baku Museum Center",
+   "type": "Place",
+   "group": "place",
+   "core": true,
+   "same": [
+    {
+     "label": "Wikidata Q14942756",
+     "href": "http://www.wikidata.org/entity/Q14942756"
+    }
+   ]
+  },
+  {
+   "id": "place/new-building",
+   "label": "New building of the Azerbaijan National Carpet Museum",
+   "type": "Place",
+   "group": "place",
+   "core": true,
+   "same": []
+  },
+  {
+   "id": "place/shusha",
+   "label": "Shusha",
+   "type": "Place",
+   "group": "place",
+   "core": true,
+   "same": [
+    {
+     "label": "LC n87876123",
+     "href": "http://id.loc.gov/authorities/names/n87876123"
+    },
+    {
+     "label": "Wikidata Q158903",
+     "href": "http://www.wikidata.org/entity/Q158903"
+    },
+    {
+     "label": "GeoNames 147105",
+     "href": "https://sws.geonames.org/147105/"
+    }
+   ]
+  },
+  {
+   "id": "scheme/karimov-classification",
+   "label": "Classification of Azerbaijani carpets by regional schools, elaborated by Latif Karimov",
+   "type": "Concept scheme",
+   "group": "concept",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "scheme/subjects",
+   "label": "Other subjects and concepts",
+   "type": "Concept scheme",
+   "group": "concept",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "timespan/ajdahali",
+   "label": "late 17th century",
+   "type": "Time-span",
+   "group": "date",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "timespan/lampa",
+   "label": "1930s",
+   "type": "Time-span",
+   "group": "date",
+   "core": false,
+   "same": []
+  },
+  {
+   "id": "work/wikipedia-page",
+   "label": "Azerbaijan Carpet Museum (Wikipedia article)",
+   "type": "Source document",
+   "group": "work",
+   "core": false,
+   "same": []
+  }
+ ],
+ "links": [
+  {
+   "source": "bibl/b01",
+   "target": "bibl/website-azerbaijan-national-carpet-museum",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b03",
+   "target": "person/farida-zeynalova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b03",
+   "target": "bibl/website-cnn",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b04",
+   "target": "bibl/website-museumcenter",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b06",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b07",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b08",
+   "target": "bibl/website-vestnikkavkaza-net",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b09",
+   "target": "organization/ancm",
+   "label": "dcterms:publisher"
+  },
+  {
+   "source": "bibl/b09",
+   "target": "organization/ancm",
+   "label": "dcterms:subject"
+  },
+  {
+   "source": "bibl/b10",
+   "target": "person/roya-tagieva",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b11",
+   "target": "bibl/website-azerbaijan-360",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b12",
+   "target": "organization/ancm",
+   "label": "dcterms:publisher"
+  },
+  {
+   "source": "bibl/b14",
+   "target": "person/nailya-bannaeva",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b14",
+   "target": "person/tarana-melikova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b15",
+   "target": "person/ivan-soenderholm",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b15",
+   "target": "bibl/website-jozan-net",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b16",
+   "target": "bibl/website-asianartnewspaper-com",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b17",
+   "target": "bibl/website-irs-az-com",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b18",
+   "target": "bibl/website-azcarpetmuseum",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b19",
+   "target": "person/sara-israfilbayova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b19",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b20",
+   "target": "bibl/website-azcarpetmuseum",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b21",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b21",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b22",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b22",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b23",
+   "target": "bibl/website-report",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b24",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b24",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b25",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b25",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b26",
+   "target": "bibl/website-azcarpetmuseum",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b27",
+   "target": "bibl/website-azertag",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b28",
+   "target": "bibl/website-innews-media",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b30",
+   "target": "bibl/website-nemo-the-network-of-european-museum-organisations",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b31",
+   "target": "bibl/website-capture-a-trip-book-tours-packages-backpacking-adventures-international-trips",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b32",
+   "target": "bibl/website-nargis-magazine",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b33",
+   "target": "bibl/website-azcarpetmuseum",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b34",
+   "target": "bibl/website-azernews-az",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b35",
+   "target": "person/fariza-ahmadova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b35",
+   "target": "bibl/website-un-today",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b36",
+   "target": "bibl/website-accesstravel-com",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b37",
+   "target": "bibl/website-azertag",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b38",
+   "target": "bibl/website-day",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b39",
+   "target": "bibl/website-azcarpetmuseum",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b40",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b40",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b41",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b41",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b42",
+   "target": "bibl/website-xebertime",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b43",
+   "target": "bibl/website-azertag",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b44",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b44",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b45",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b45",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b46",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b46",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b47",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b47",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b48",
+   "target": "bibl/website-museumwnf-org",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b49",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b49",
+   "target": "bibl/website-azernews",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b50",
+   "target": "person/laman-ismayilova",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b50",
+   "target": "bibl/website-azertag",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b51",
+   "target": "person/rachel-doyle",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b51",
+   "target": "bibl/website-curbed",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b52",
+   "target": "bibl/website-azerbaijan-international",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b54",
+   "target": "bibl/website-azernews-az",
+   "label": "frbr:partOf"
+  },
+  {
+   "source": "bibl/b55",
+   "target": "scheme/karimov-classification",
+   "label": "cito:discusses"
+  },
+  {
+   "source": "bibl/b55",
+   "target": "person/ali-mozaffari",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b55",
+   "target": "person/james-barry",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "bibl/b55",
+   "target": "organization/ancm",
+   "label": "dcterms:subject"
+  },
+  {
+   "source": "concept/azerbaijani-carpet",
+   "target": "scheme/karimov-classification",
+   "label": "skos:inScheme"
+  },
+  {
+   "source": "concept/azerbaijani-carpet",
+   "target": "concept/grp-karabakh",
+   "label": "skos:narrower"
+  },
+  {
+   "source": "concept/azerbaijani-carpet",
+   "target": "scheme/karimov-classification",
+   "label": "skos:topConceptOf"
+  },
+  {
+   "source": "concept/carpet-weaving",
+   "target": "scheme/subjects",
+   "label": "skos:inScheme"
+  },
+  {
+   "source": "concept/carpet-weaving",
+   "target": "scheme/subjects",
+   "label": "skos:topConceptOf"
+  },
+  {
+   "source": "concept/grp-karabakh",
+   "target": "concept/azerbaijani-carpet",
+   "label": "skos:broader"
+  },
+  {
+   "source": "concept/grp-karabakh",
+   "target": "scheme/karimov-classification",
+   "label": "skos:inScheme"
+  },
+  {
+   "source": "event/acquisition-ajdahali",
+   "target": "organization/ancm",
+   "label": "crm:P22_transferred_title_to"
+  },
+  {
+   "source": "event/acquisition-ajdahali",
+   "target": "object/ajdahali",
+   "label": "crm:P24_transferred_title_of"
+  },
+  {
+   "source": "event/acquisition-lampa",
+   "target": "organization/ancm",
+   "label": "crm:P22_transferred_title_to"
+  },
+  {
+   "source": "event/acquisition-lampa",
+   "target": "object/lampa",
+   "label": "crm:P24_transferred_title_of"
+  },
+  {
+   "source": "event/ev-foundation",
+   "target": "place/juma-mosque",
+   "label": "crm:P7_took_place_at"
+  },
+  {
+   "source": "event/ev-foundation",
+   "target": "organization/ancm",
+   "label": "crm:P95_has_formed"
+  },
+  {
+   "source": "event/ev-move-1992",
+   "target": "object/ancm-collection",
+   "label": "crm:P25_moved"
+  },
+  {
+   "source": "event/ev-move-1992",
+   "target": "place/museum-center",
+   "label": "crm:P26_moved_to"
+  },
+  {
+   "source": "event/ev-move-1992",
+   "target": "place/juma-mosque",
+   "label": "crm:P27_moved_from"
+  },
+  {
+   "source": "event/ev-opening-2014",
+   "target": "object/ancm-collection",
+   "label": "crm:P25_moved"
+  },
+  {
+   "source": "event/ev-opening-2014",
+   "target": "place/new-building",
+   "label": "crm:P26_moved_to"
+  },
+  {
+   "source": "event/ev-opening-2014",
+   "target": "place/museum-center",
+   "label": "crm:P27_moved_from"
+  },
+  {
+   "source": "event/ev-shusha-evacuation",
+   "target": "organization/shusha-museum",
+   "label": "crm:P14_carried_out_by"
+  },
+  {
+   "source": "event/ev-shusha-evacuation",
+   "target": "object/shusha-carpets",
+   "label": "crm:P25_moved"
+  },
+  {
+   "source": "event/ev-shusha-evacuation",
+   "target": "place/baku",
+   "label": "crm:P26_moved_to"
+  },
+  {
+   "source": "event/ev-shusha-evacuation",
+   "target": "place/shusha",
+   "label": "crm:P27_moved_from"
+  },
+  {
+   "source": "object/ajdahali",
+   "target": "object/ancm-collection",
+   "label": "crm:P46i_forms_part_of"
+  },
+  {
+   "source": "object/ajdahali",
+   "target": "organization/ancm",
+   "label": "crm:P50_has_current_keeper"
+  },
+  {
+   "source": "object/ajdahali",
+   "target": "timespan/ajdahali",
+   "label": "dcterms:temporal"
+  },
+  {
+   "source": "object/ajdahali",
+   "target": "concept/azerbaijani-carpet",
+   "label": "dcterms:type"
+  },
+  {
+   "source": "object/ajdahali",
+   "target": "concept/grp-karabakh",
+   "label": "dcterms:type"
+  },
+  {
+   "source": "object/ancm-collection",
+   "target": "person/karimov",
+   "label": "wdt:P138"
+  },
+  {
+   "source": "object/lampa",
+   "target": "object/ancm-collection",
+   "label": "crm:P46i_forms_part_of"
+  },
+  {
+   "source": "object/lampa",
+   "target": "organization/ancm",
+   "label": "crm:P50_has_current_keeper"
+  },
+  {
+   "source": "object/lampa",
+   "target": "timespan/lampa",
+   "label": "dcterms:temporal"
+  },
+  {
+   "source": "object/lampa",
+   "target": "concept/azerbaijani-carpet",
+   "label": "dcterms:type"
+  },
+  {
+   "source": "object/lampa",
+   "target": "place/shusha",
+   "label": "schema:locationCreated"
+  },
+  {
+   "source": "object/shusha-carpets",
+   "target": "organization/ancm",
+   "label": "crm:P50_has_current_keeper"
+  },
+  {
+   "source": "organization/ancm",
+   "target": "object/ancm-collection",
+   "label": "crm:P109i_is_current_or_former_curator_of"
+  },
+  {
+   "source": "organization/ancm",
+   "target": "concept/azerbaijani-carpet",
+   "label": "dcterms:subject"
+  },
+  {
+   "source": "organization/ancm",
+   "target": "concept/carpet-weaving",
+   "label": "dcterms:subject"
+  },
+  {
+   "source": "organization/ancm",
+   "target": "place/new-building",
+   "label": "schema:location"
+  },
+  {
+   "source": "organization/shusha-museum",
+   "target": "object/shusha-carpets",
+   "label": "crm:P109i_is_current_or_former_curator_of"
+  },
+  {
+   "source": "person/karimov",
+   "target": "organization/ancm",
+   "label": "schema:affiliation"
+  },
+  {
+   "source": "person/karimov",
+   "target": "place/shusha",
+   "label": "schema:birthPlace"
+  },
+  {
+   "source": "person/karimov",
+   "target": "place/baku",
+   "label": "schema:deathPlace"
+  },
+  {
+   "source": "place/juma-mosque",
+   "target": "place/baku",
+   "label": "schema:containedInPlace"
+  },
+  {
+   "source": "place/museum-center",
+   "target": "place/baku",
+   "label": "schema:containedInPlace"
+  },
+  {
+   "source": "place/new-building",
+   "target": "person/janz",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "place/new-building",
+   "target": "place/baku",
+   "label": "schema:containedInPlace"
+  },
+  {
+   "source": "scheme/karimov-classification",
+   "target": "person/karimov",
+   "label": "dcterms:creator"
+  },
+  {
+   "source": "scheme/karimov-classification",
+   "target": "concept/azerbaijani-carpet",
+   "label": "skos:hasTopConcept"
+  },
+  {
+   "source": "scheme/subjects",
+   "target": "concept/carpet-weaving",
+   "label": "skos:hasTopConcept"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b01",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b02",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b03",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b04",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b05",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b06",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b07",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b08",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b09",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b10",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b11",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b12",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b13",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b14",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b15",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b16",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b17",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b18",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b19",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b20",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b21",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b22",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b23",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b24",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b25",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b26",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b27",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b28",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b29",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b30",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b31",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b32",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b33",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b34",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b35",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b36",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b37",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b38",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b39",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b40",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b41",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b42",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b43",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b44",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b45",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b46",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b47",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b48",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b49",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b50",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b51",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b52",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b53",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b54",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b55",
+   "label": "cito:cites"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "bibl/b55",
+   "label": "cito:includesQuotationFrom"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "organization/ancm",
+   "label": "dcterms:subject"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "concept/azerbaijani-carpet",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "concept/grp-karabakh",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "event/ev-foundation",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "event/ev-move-1992",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "event/ev-opening-2014",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "event/ev-shusha-evacuation",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "object/ajdahali",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "object/lampa",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "organization/ancm",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "organization/shusha-museum",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "person/janz",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "person/karimov",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "place/baku",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "place/juma-mosque",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "place/museum-center",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "place/new-building",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "place/shusha",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "scheme/karimov-classification",
+   "label": "schema:mentions"
+  }
+ ]
+}

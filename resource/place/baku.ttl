@@ -1,0 +1,22 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku> a crm:E53_Place,
+        edm:Place,
+        schema:City ;
+    rdfs:label "Baku"@en ;
+    owl:sameAs <http://id.loc.gov/authorities/names/n79110308>,
+        wd:Q9248,
+        <https://d-nb.info/gnd/4080246-2>,
+        <https://sws.geonames.org/587081/> ;
+    geo:lat 40.3667 ;
+    geo:long 49.8352 ;
+    skos:prefLabel "Baku"@en .
+

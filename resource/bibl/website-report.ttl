@@ -1,0 +1,6 @@
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-report> a fabio:WebSite ;
+    rdfs:label "www.report.az" .
+

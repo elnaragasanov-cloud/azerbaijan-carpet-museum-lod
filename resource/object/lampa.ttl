@@ -1,0 +1,17 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix edm: <http://www.europeana.eu/schemas/edm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa> a crm:E22_Human-Made_Object,
+        edm:ProvidedCHO ;
+    rdfs:label "Lampa carpet"@en ;
+    dcterms:created "1930s"@en ;
+    dcterms:temporal <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa> ;
+    dcterms:title "Lampa carpet"@en ;
+    dcterms:type <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet> ;
+    crm:P46i_forms_part_of <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection> ;
+    crm:P50_has_current_keeper <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
+    schema:locationCreated <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha> .
+

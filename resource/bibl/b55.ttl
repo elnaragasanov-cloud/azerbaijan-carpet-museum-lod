@@ -1,0 +1,21 @@
+@prefix cito: <http://purl.org/spar/cito/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prism: <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b55> a fabio:JournalArticle ;
+    rdfs:label "Heritage and territorial disputes in the Armenia–Azerbaijan conflict: a comparative analysis of the carpet museums of Baku and Shusha"@en ;
+    prism:doi "10.1080/13527258.2021.1993965" ;
+    prism:issueIdentifier "3" ;
+    prism:volume "28" ;
+    dcterms:creator <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ali-mozaffari>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/james-barry> ;
+    dcterms:issued "2022"^^xsd:gYear ;
+    dcterms:subject <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
+    dcterms:title "Heritage and territorial disputes in the Armenia–Azerbaijan conflict: a comparative analysis of the carpet museums of Baku and Shusha"@en ;
+    cito:discusses <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification> ;
+    owl:sameAs <https://doi.org/10.1080/13527258.2021.1993965> .
+

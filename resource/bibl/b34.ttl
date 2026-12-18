@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b34> a fabio:NewspaperArticle ;
+    rdfs:label "Carpet Museum launches project for people with visual disabilities"@en ;
+    dcterms:issued "2019-01-29"^^xsd:date ;
+    dcterms:title "Carpet Museum launches project for people with visual disabilities"@en ;
+    frbr:partOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews-az> ;
+    schema:url "https://www.azernews.az/culture/144745.html"^^xsd:anyURI .
+
