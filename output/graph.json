@@ -1944,6 +1944,11 @@
   },
   {
    "source": "work/wikipedia-page",
+   "target": "concept/carpet-weaving",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
    "target": "concept/grp-karabakh",
    "label": "schema:mentions"
   },
@@ -1974,7 +1979,17 @@
   },
   {
    "source": "work/wikipedia-page",
+   "target": "object/ancm-collection",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
    "target": "object/lampa",
+   "label": "schema:mentions"
+  },
+  {
+   "source": "work/wikipedia-page",
+   "target": "object/shusha-carpets",
    "label": "schema:mentions"
   },
   {

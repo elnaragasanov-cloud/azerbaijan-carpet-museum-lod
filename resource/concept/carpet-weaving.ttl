@@ -1,9 +1,11 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
 
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving> a skos:Concept ;
     skos:exactMatch wd:Q4203998 ;
     skos:inScheme <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects> ;
     skos:prefLabel "Azerbaijani carpet weaving"@en ;
-    skos:topConceptOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects> .
+    skos:topConceptOf <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects> ;
+    wdt:P3259 wd:Q110319947 .
 

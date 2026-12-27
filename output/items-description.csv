@@ -16,6 +16,7 @@ res:concept/carpet-weaving,skos:exactMatch,wd:Q4203998
 res:concept/carpet-weaving,skos:inScheme,res:scheme/subjects
 res:concept/carpet-weaving,skos:prefLabel,"""Azerbaijani carpet weaving""@en"
 res:concept/carpet-weaving,skos:topConceptOf,res:scheme/subjects
+res:concept/carpet-weaving,wdt:P3259,wd:Q110319947
 res:person/karimov,rdf:type,crm:E21_Person
 res:person/karimov,rdf:type,edm:Agent
 res:person/karimov,rdf:type,foaf:Person
@@ -82,6 +83,7 @@ res:place/juma-mosque,rdf:type,schema:LandmarksOrHistoricalBuildings
 res:place/juma-mosque,rdfs:label,"""Juma Mosque""@en"
 res:place/juma-mosque,owl:sameAs,wd:Q4160569
 res:place/juma-mosque,schema:containedInPlace,res:place/baku
+res:place/juma-mosque,schema:containedInPlace,wd:Q344569
 res:place/juma-mosque,skos:prefLabel,"""Juma Mosque""@en"
 res:place/museum-center,rdf:type,crm:E53_Place
 res:place/museum-center,rdf:type,edm:Place

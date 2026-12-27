@@ -174,6 +174,7 @@
 <tr><td>res:concept/carpet-weaving</td><td>skos:inScheme</td><td><a href="resource/scheme/subjects/">res:scheme/subjects</a></td></tr>
 <tr><td>res:concept/carpet-weaving</td><td>skos:prefLabel</td><td>&quot;Azerbaijani carpet weaving&quot;@en</td></tr>
 <tr><td>res:concept/carpet-weaving</td><td>skos:topConceptOf</td><td><a href="resource/scheme/subjects/">res:scheme/subjects</a></td></tr>
+<tr><td>res:concept/carpet-weaving</td><td>wdt:P3259</td><td><a href="http://www.wikidata.org/entity/Q110319947">wd:Q110319947</a></td></tr>
 </tbody></table></div>
 </article>
 <article class="item" id="item-karimov" data-kind="person">
@@ -282,6 +283,7 @@
 <tr><td>res:place/juma-mosque</td><td>rdfs:label</td><td>&quot;Juma Mosque&quot;@en</td></tr>
 <tr><td>res:place/juma-mosque</td><td>owl:sameAs</td><td><a href="http://www.wikidata.org/entity/Q4160569">wd:Q4160569</a></td></tr>
 <tr><td>res:place/juma-mosque</td><td>schema:containedInPlace</td><td><a href="resource/place/baku/">res:place/baku</a></td></tr>
+<tr><td>res:place/juma-mosque</td><td>schema:containedInPlace</td><td><a href="http://www.wikidata.org/entity/Q344569">wd:Q344569</a></td></tr>
 <tr><td>res:place/juma-mosque</td><td>skos:prefLabel</td><td>&quot;Juma Mosque&quot;@en</td></tr>
 </tbody></table></div>
 </article>
@@ -456,15 +458,15 @@
       <h2>TEI encoding</h2>
       <p>The file <a href="tei/carpet-museum.xml"><code>tei/carpet-museum.xml</code></a> contains the whole text of the page (revision 1378031691) with:</p>
       <ul>
-        <li><strong>44 annotations</strong> of the 20 core entities in the text: <code>&lt;persName&gt;</code>, <code>&lt;orgName&gt;</code>, <code>&lt;placeName&gt;</code>, <code>&lt;objectName&gt;</code>,
-          <code>&lt;rs type="event"&gt;</code>, each with a <code>@ref</code> pointing to its description; the other names are left as plain text;</li>
+        <li><strong>51 annotations</strong> of the 20 core entities in the text, all of them annotated at least once: <code>&lt;persName&gt;</code>, <code>&lt;orgName&gt;</code>, <code>&lt;placeName&gt;</code>, <code>&lt;objectName&gt;</code>,
+          <code>&lt;rs type="event"&gt;</code>, <code>&lt;rs type="collection"&gt;</code>, each with a <code>@ref</code> pointing to its description; the other names are left as plain text;</li>
         <li><strong>concepts</strong> annotated with <code>&lt;term&gt;</code> and organised in two <code>&lt;taxonomy&gt;</code> elements (Karimov's classification, subjects);</li>
         <li><strong>textual phenomena</strong>: 55 normalised <code>&lt;date&gt;</code>s, numbers (<code>&lt;num&gt;</code>), <strong>6 quotations</strong>
           (<code>&lt;cit&gt;</code>/<code>&lt;quote&gt;</code>) and <strong>86 citations</strong> (<code>&lt;ptr type="citation"&gt;</code>) pointing to the bibliography;</li>
         <li>a <code>&lt;standOff&gt;</code> with <code>&lt;listPerson&gt;</code>, <code>&lt;listOrg&gt;</code>, <code>&lt;listPlace&gt;</code>, <code>&lt;listObject&gt;</code>, <code>&lt;listEvent&gt;</code> and
           <code>&lt;listBibl&gt;</code> (55 <code>&lt;biblStruct&gt;</code>), where the entities are reconciled with <code>&lt;idno&gt;</code>s from Wikidata, VIAF, LC, GND, GeoNames and Getty AAT (11 of the 20 have an authority record);</li>
-        <li>a <code>&lt;listRelation&gt;</code> of <strong>30 relations</strong> that encodes the ontology: every <code>@ref</code> is a property of an existing vocabulary,
-          declared with <code>&lt;listPrefixDef&gt;</code> in the header.</li>
+        <li>a <code>&lt;listRelation&gt;</code> of <strong>33 relations</strong> that encodes the ontology: every <code>@ref</code> is a property of an existing vocabulary,
+          declared with <code>&lt;listPrefixDef&gt;</code> in the header. Three of them are the indirect relations with the UNESCO lists: they point to Wikidata and give their source in a <code>&lt;desc&gt;</code>.</li>
       </ul>
 <pre><span class="c">&lt;!-- in the text --&gt;</span>
 <span class="t">&lt;p&gt;</span>…the <span class="t">&lt;objectName</span> <span class="k">ref</span>=<span class="s">"#lampa"</span><span class="t">&gt;</span>Lampa carpet<span class="t">&lt;/objectName&gt;</span>, originally woven in
@@ -525,7 +527,7 @@
         <li>the acquisitions of the carpets become <code>crm:E8_Acquisition</code> events; the article cites all its sources and mentions all annotated entities.</li>
       </ul>
       <div class="stats">
-        <div class="stat"><b>701</b><span>triples</span></div>
+        <div class="stat"><b>710</b><span>triples</span></div>
         <div class="stat"><b>117</b><span>resources with a URI</span></div>
         <div class="stat"><b>23</b><span>external links</span></div>
         <div class="stat"><b>20</b><span>core entities</span></div>

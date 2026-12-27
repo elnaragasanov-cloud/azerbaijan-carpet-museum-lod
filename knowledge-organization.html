@@ -75,9 +75,9 @@
             <tr><td><strong>schema.org</strong> <code>schema:</code></td><td>museum, locations, place of creation, birth and death data</td><td>Widely used on the Web; it has specific classes and properties (<code>schema:Museum</code>, <code>schema:locationCreated</code>) missing in the other vocabularies.</td></tr>
             <tr><td><strong>FOAF</strong> <code>foaf:</code></td><td>people and organisations, names</td><td>The standard vocabulary for agents in Linked Data.</td></tr>
             <tr><td><strong>Dublin Core Terms</strong> <code>dcterms:</code></td><td>titles, creators, dates, subjects, types, publishers</td><td>Generic descriptive metadata, understood by every library and archive system.</td></tr>
-            <tr><td><strong>SKOS</strong> <code>skos:</code></td><td>Karimov's classification, object types, subjects; links to AAT and LCSH</td><td>A classification is a knowledge-organisation system, not a set of real objects: SKOS concept schemes with <code>skos:broader</code> express its hierarchy.</td></tr>
+            <tr><td><strong>SKOS</strong> <code>skos:</code></td><td>Karimov's classification, object types, subjects; links to Getty AAT and Wikidata</td><td>A classification is a knowledge-organisation system, not a set of real objects: SKOS concept schemes with <code>skos:broader</code> express its hierarchy.</td></tr>
             <tr><td><strong>SPAR</strong> (FaBiO, CiTO) + PRISM</td><td>the Wikipedia article and its 55 sources, citations, quotations, DOI, ISBN</td><td>Ontologies designed for bibliographic and citation data; CiTO expresses the <em>kind</em> of citation (<code>cito:cites</code>, <code>cito:includesQuotationFrom</code>).</td></tr>
-            <tr><td><strong>Wikidata properties</strong> <code>wdt:</code></td><td><code>wdt:P138</code> named after</td><td>No property of the other ontologies expresses this relation; reusing Wikidata's avoids creating a new term.</td></tr>
+            <tr><td><strong>Wikidata properties</strong> <code>wdt:</code></td><td><code>wdt:P138</code> named after, <code>wdt:P3259</code> intangible heritage register, <code>wdt:P1435</code> heritage designation</td><td>No property of the other ontologies expresses these relations; reusing Wikidata's avoids creating new terms.</td></tr>
             <tr><td><strong>WGS84 Geo</strong>, <strong>OWL</strong></td><td>coordinates; <code>owl:sameAs</code> to authority files</td><td>Standard ways to give coordinates and to align local URIs with external ones.</td></tr>
           </tbody>
         </table>
@@ -102,6 +102,12 @@
             <tr><td>is located in / is inside</td><td><code>schema:location</code>, <code>schema:containedInPlace</code></td></tr>
             <tr><td>designed by</td><td><code>dcterms:creator</code></td></tr>
             <tr><td>named after</td><td><code>wdt:P138</code></td></tr>
+            <tr><td>is on the UNESCO list of Intangible Cultural Heritage <small>(indirect)</small></td><td><code>wdt:P3259</code> → <code>wd:Q110319947</code></td></tr>
+            <tr><td>stands in the Old City of Baku, a World Heritage Site <small>(indirect)</small></td><td><code>schema:containedInPlace</code> → <code>wd:Q344569</code>, <code>wdt:P1435</code> → <code>wd:Q9259</code></td></tr>
+            <tr><td>was born / died in</td><td><code>schema:birthPlace</code>, <code>schema:birthDate</code>, <code>schema:deathPlace</code>, <code>schema:deathDate</code></td></tr>
+            <tr><td>a source discusses Karimov's classification</td><td><code>cito:discusses</code></td></tr>
+            <tr><td>was published by / in</td><td><code>dcterms:publisher</code>, <code>frbr:partOf</code>, <code>prism:volume</code>, <code>prism:issueIdentifier</code>, <code>prism:pageRange</code></td></tr>
+            <tr><td>is described as / also called / has the address</td><td><code>dcterms:description</code>, <code>skos:altLabel</code>, <code>schema:address</code></td></tr>
             <tr><td>the page cites / quotes / mentions</td><td><code>cito:cites</code>, <code>cito:includesQuotationFrom</code>, <code>schema:mentions</code></td></tr>
             <tr><td>is the same as (authority file)</td><td><code>owl:sameAs</code> (entities), <code>skos:exactMatch</code> (concepts)</td></tr>
           </tbody>

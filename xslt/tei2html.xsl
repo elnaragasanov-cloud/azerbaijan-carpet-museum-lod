@@ -268,14 +268,17 @@
     <xsl:variable name="target" select="key('id', substring-after(@ref, '#'))"/>
     <xsl:variable name="kind"><xsl:call-template name="kind"><xsl:with-param name="e" select="$target"/></xsl:call-template></xsl:variable>
     <xsl:variable name="label"><xsl:call-template name="label"><xsl:with-param name="e" select="$target"/></xsl:call-template></xsl:variable>
-    <a class="ent {$kind}" href="#ent-{substring-after(@ref, '#')}">
+    <!-- HTML links cannot be nested: an entity that contains other entities becomes a span -->
+    <xsl:variable name="tag"><xsl:choose><xsl:when test="descendant::*[@ref or @target]">span</xsl:when><xsl:otherwise>a</xsl:otherwise></xsl:choose></xsl:variable>
+    <xsl:element name="{$tag}">
+      <xsl:attribute name="class">ent <xsl:value-of select="$kind"/><xsl:if test="self::tei:title"> ent-title</xsl:if></xsl:attribute>
+      <xsl:if test="$tag = 'a'"><xsl:attribute name="href">#ent-<xsl:value-of select="substring-after(@ref, '#')"/></xsl:attribute></xsl:if>
       <xsl:attribute name="title">
         <xsl:value-of select="$label"/>
         <xsl:for-each select="$target//tei:idno[@type='Wikidata'][1]"> · Wikidata <xsl:value-of select="."/></xsl:for-each>
       </xsl:attribute>
-      <xsl:if test="self::tei:title"><xsl:attribute name="class">ent <xsl:value-of select="$kind"/> ent-title</xsl:attribute></xsl:if>
       <xsl:apply-templates/>
-    </a>
+    </xsl:element>
   </xsl:template>
 
   <xsl:template match="tei:title[not(@ref)]"><cite><xsl:apply-templates/></cite></xsl:template>
@@ -393,6 +396,11 @@
       <xsl:variable name="id" select="substring-after($head, '#')"/>
       <xsl:variable name="e" select="key('id', $id)"/>
       <xsl:variable name="kind"><xsl:call-template name="kind"><xsl:with-param name="e" select="$e"/></xsl:call-template></xsl:variable>
+      <xsl:choose>
+      <xsl:when test="starts-with($head, 'http')">
+        <a href="{$head}"><xsl:value-of select="(//tei:relation/tei:desc/tei:name[@ref = $head])[1]"/></a>
+      </xsl:when>
+      <xsl:otherwise>
       <a class="ent {$kind}">
         <xsl:attribute name="href">
           <xsl:choose>
@@ -402,6 +410,8 @@
         </xsl:attribute>
         <xsl:call-template name="label"><xsl:with-param name="e" select="$e"/></xsl:call-template>
       </a>
+      </xsl:otherwise>
+      </xsl:choose>
       <xsl:if test="contains($list, ' ')">
         <xsl:text>, </xsl:text>
         <xsl:call-template name="ptr-list"><xsl:with-param name="list" select="substring-after($list, ' ')"/></xsl:call-template>

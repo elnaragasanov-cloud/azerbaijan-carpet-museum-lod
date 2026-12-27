@@ -151,7 +151,7 @@
 <text x="1212" y="711" class="rel">relation stated in the Wikipedia page</text>
 <line x1="1158" y1="736" x2="1200" y2="736" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
 <text x="1212" y="741" class="ind">indirect relation (from other sources)</text>
-<text x="1158" y="771" class="auth">wd: VIAF LC AAT GeoNames ULAN</text>
+<text x="1158" y="771" class="auth">wd: VIAF LC AAT GeoNames</text>
 <text x="1400" y="771" class="rel">authority files used for reconciliation</text>
 <text x="1158" y="801" class="rel">“local entities” have no authority record:</text>
 <text x="1158" y="819" class="rel">they are identified only by the project URIs.</text>

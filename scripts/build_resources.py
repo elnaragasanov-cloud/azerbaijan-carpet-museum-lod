@@ -20,7 +20,7 @@ from html import escape
 from pathlib import Path
 
 from rdflib import BNode, Graph, Literal, URIRef
-from rdflib.namespace import OWL, RDF, SKOS
+from rdflib.namespace import OWL, RDF, RDFS, SKOS
 
 from build_pages import BASE, KINDS, ROOT, TTL, core_entities, label_of, short
 
@@ -131,6 +131,9 @@ def value_html(g, node, root, label=True):
         lab = escape(label_of(g, node)) if label else ""
         return f'<a href="{root}resource/{local(node)}/">{lab or "res:" + escape(local(node))}</a> <code class="res-id">res:{escape(local(node))}</code>'
     qn = short(g, node)
+    known = next(iter(g.objects(node, RDFS.label)), None)  # external entities of the indirect relations
+    if known:
+        return f'<a href="{escape(str(node))}">{escape(str(known))}</a> <code class="res-id">{escape(qn)}</code>'
     return f'<a href="{escape(str(node))}">{escape(qn)}</a>'
 
 

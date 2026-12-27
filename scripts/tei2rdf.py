@@ -148,6 +148,8 @@ class TeiToRdf:
 
     # ---------------------------------------------------------------- helpers
     def uri(self, xml_id):
+        if xml_id.startswith("http"):  # external entity, e.g. of Wikidata
+            return URIRef(xml_id)
         el = self.ids[xml_id.lstrip("#")]
         return RES[f"{SEGMENT[etree.QName(el).localname]}/{xml_id.lstrip('#')}"]
 
@@ -383,6 +385,8 @@ class TeiToRdf:
     def relations(self):
         for rel in self.doc.iterfind(".//t:listRelation/t:relation", namespaces=NS):
             prop = self.expand(rel.get("ref"))
+            for name in rel.iterfind("t:desc/t:name[@ref]", namespaces=NS):  # external entities get a label
+                self.g.add((self.uri(name.get("ref")), RDFS.label, Literal(text(name), lang="en")))
             if rel.get("mutual"):
                 members = rel.get("mutual").split()
                 for a in members:

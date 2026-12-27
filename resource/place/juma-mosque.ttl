@@ -12,5 +12,6 @@
     rdfs:label "Juma Mosque"@en ;
     owl:sameAs wd:Q4160569 ;
     skos:prefLabel "Juma Mosque"@en ;
-    schema:containedInPlace <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku> .
+    schema:containedInPlace wd:Q344569,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku> .
 

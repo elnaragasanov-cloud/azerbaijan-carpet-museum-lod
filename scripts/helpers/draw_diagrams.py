@@ -149,7 +149,7 @@ def draw_mindmap():
               f'<text x="{lx + 72}" y="{ly + 61}" class="rel">relation stated in the Wikipedia page</text>',
               f'<line x1="{lx + 18}" y1="{ly + 86}" x2="{lx + 60}" y2="{ly + 86}" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>',
               f'<text x="{lx + 72}" y="{ly + 91}" class="ind">indirect relation (from other sources)</text>',
-              f'<text x="{lx + 18}" y="{ly + 121}" class="auth">wd: VIAF LC AAT GeoNames ULAN</text>',
+              f'<text x="{lx + 18}" y="{ly + 121}" class="auth">wd: VIAF LC AAT GeoNames</text>',
               f'<text x="{lx + 260}" y="{ly + 121}" class="rel">authority files used for reconciliation</text>',
               f'<text x="{lx + 18}" y="{ly + 151}" class="rel">“local entities” have no authority record:</text>',
               f'<text x="{lx + 18}" y="{ly + 169}" class="rel">they are identified only by the project URIs.</text>']
@@ -165,34 +165,58 @@ NODES = {
     "lit_cho": (["rdfs:Literal"], 860, 70, "datatype"),
     "timespan": (["edm:TimeSpan"], 470, 200, "class"),
     "year": (["xsd:gYear"], 470, 70, "datatype"),
-    "extvoc": (["external concept", "Getty AAT · LCSH · Wikidata"], 1300, 70, "external"),
+    "extvoc": (["external concept", "Getty AAT · Wikidata"], 1300, 70, "external"),
     "cho": (["edm:ProvidedCHO", "crm:E22_Human-Made_Object"], 860, 200, "class"),
     "concept": (["skos:Concept"], 1300, 200, "class"),
     "scheme": (["skos:ConceptScheme"], 1640, 200, "class"),
-    "date_acq": (["xsd:date | xsd:gYear"], 1730, 310, "datatype"),
+    "date_acq": (["xsd:gYear | rdfs:Literal"], 1730, 310, "datatype"),
     "coll": (["crm:E78_Curated_Holding"], 860, 420, "class"),
-    "acq": (["crm:E8_Acquisition"], 1640, 420, "class"),
-    "formation": (["crm:E66_Formation"], 300, 520, "class"),
+    "acq": (["crm:E8_Acquisition", "edm:Event"], 1640, 420, "class"),
+    "formation": (["crm:E66_Formation", "edm:Event"], 300, 520, "class"),
     "museum": (["schema:Museum"], 860, 640, "class"),
     "agent": (["edm:Agent", "foaf:Person | foaf:Organization", "crm:E21_Person | crm:E74_Group"], 1260, 640, "class"),
-    "lit_agent": (["rdfs:Literal | xsd:date"], 1700, 700, "datatype"),
-    "move": (["crm:E9_Move"], 300, 800, "class"),
-    "ext": (["external entity", "Wikidata · VIAF · LC · GND · GeoNames · ULAN"], 1672, 860, "external"),
-    "place": (["edm:Place", "crm:E53_Place", "schema:City | schema:LandmarksOrHistoricalBuildings"], 860, 930, "class"),
+    "lit_agent": (["rdfs:Literal | xsd:date"], 1790, 555, "datatype"),
+    "move": (["crm:E9_Move", "edm:Event"], 300, 800, "class"),
+    "ext": (["external entity", "Wikidata · VIAF · LC · GND · GeoNames"], 1672, 860, "external"),
+    "place": (["edm:Place", "crm:E53_Place | schema:Place", "schema:City | schema:LandmarksOrHistoricalBuildings"], 860, 930, "class"),
     "dec": (["xsd:decimal"], 720, 1140, "datatype"),
-    "page": (["fabio:WebPage", "(the Wikipedia article)"], 420, 1250, "class"),
+    "page": (["fabio:WebPage", "fabio:Work | schema:WebPage", "(the Wikipedia article)"], 420, 1250, "class"),
     "expr": (["fabio:JournalArticle | fabio:Book", "fabio:WebPage | fabio:NewspaperArticle"], 1100, 1250, "class"),
-    "cont": (["fabio:Journal | fabio:WebSite"], 1580, 1250, "class"),
-    "lit_expr": (["rdfs:Literal | xsd:date"], 1100, 1370, "datatype"),
+    "cont": (["fabio:WebSite"], 1580, 1250, "class"),
+    "lit_expr": (["rdfs:Literal | xsd:date | xsd:gYear"], 1100, 1390, "datatype"),
+    "lit_concept": (["rdfs:Literal"], 1660, 70, "datatype"),
+    "lit_coll": (["rdfs:Literal"], 560, 330, "datatype"),
+    "lit_museum": (["rdfs:Literal"], 585, 672, "datatype"),
+    "lit_event": (["xsd:gYear | xsd:date"], 100, 660, "datatype"),
+    "lit_place": (["rdfs:Literal"], 1060, 1145, "datatype"),
+    "lit_page": (["rdfs:Literal"], 100, 1250, "datatype"),
+    "licence": (["external resource", "CC BY-SA 4.0"], 680, 1390, "external"),
+    "ich": (["external resource", "UNESCO Intangible Heritage"], 1070, 70, "external"),
+    "oldcity": (["external place", "Old City of Baku"], 330, 1000, "external"),
+    "whs": (["external resource", "World Heritage Site"], 330, 1125, "external"),
 }
 
 # edges: (from, to, label, kind, control point(s) or loop name or None, label position t)
 # kind: obj = object property, data = datatype property, sub = rdfs:subClassOf
 EDGES = [
     ("concept", "extvoc", "skos:exactMatch", "obj", None, .5),
-    ("concept", "scheme", "skos:inScheme", "obj", None, .5),
-    ("concept", "concept", "skos:broader", "obj", "loop-top", .5),
+    ("concept", "scheme", "skos:inScheme\nskos:topConceptOf", "obj", None, .5),
+    ("concept", "concept", "skos:broader\nskos:narrower", "obj", "loop-top", .5),
     ("scheme", "agent", "dcterms:creator", "obj", None, .5),
+    ("scheme", "concept", "skos:hasTopConcept", "obj", (1500, 290), .5),
+    ("concept", "lit_concept", "skos:prefLabel", "data", None, .75),
+    ("concept", "ich", "wdt:P3259", "obj", None, .5),
+    ("coll", "lit_coll", "dcterms:title\ndcterms:description", "data", None, .5),
+    ("museum", "lit_museum", "skos:altLabel\ndcterms:description", "data", None, .5),
+    ("formation", "lit_event", "dcterms:date", "data", None, .5),
+    ("move", "lit_event", "dcterms:date", "data", None, .5),
+    ("place", "oldcity", "schema:containedInPlace", "obj", None, .5),
+    ("oldcity", "whs", "wdt:P1435", "obj", None, .5),
+    ("place", "lit_place", "skos:prefLabel · skos:altLabel\nschema:address · schema:name", "data", None, .75),
+    ("page", "lit_page", "dcterms:title\nschema:version\nschema:url", "data", None, .5),
+    ("page", "licence", "dcterms:license", "obj", None, .5),
+    ("expr", "museum", "dcterms:publisher\ndcterms:subject", "obj", (1350, 1165), .5),
+    ("expr", "scheme", "cito:discusses", "obj", (1980, 1150, 1960, 420), .5),
     ("cho", "concept", "dcterms:type", "obj", None, .5),
     ("cho", "lit_cho", "dcterms:title · dcterms:created", "data", None, .5),
     ("cho", "timespan", "dcterms:temporal", "obj", None, .5),
@@ -202,29 +226,29 @@ EDGES = [
     ("cho", "place", "schema:locationCreated", "obj", (600, 300, 600, 900), .5),
     ("acq", "cho", "crm:P24_transferred_title_of", "obj", None, .5),
     ("acq", "museum", "crm:P22_transferred_title_to", "obj", None, .56),
-    ("acq", "date_acq", "dcterms:date", "data", None, .5),
+    ("acq", "date_acq", "dcterms:date · dcterms:description", "data", None, .5),
     ("museum", "coll", "crm:P109i_is_current_or_former_curator_of", "obj", None, .5),
     ("coll", "agent", "wdt:P138 (named after)", "obj", None, .3),
     ("museum", "agent", "", "sub", None, .5),
     ("museum", "place", "schema:location", "obj", None, .5),
     ("museum", "concept", "dcterms:subject", "obj", (1200, 480), .5),
-    ("move", "coll", "crm:P25_moved", "obj", None, .3),
-    ("move", "place", "crm:P26_moved_to · crm:P27_moved_from", "obj", None, .3),
+    ("move", "coll", "crm:P25_moved", "obj", None, .2),
+    ("move", "place", "crm:P26_moved_to · crm:P27_moved_from", "obj", None, .4),
     ("formation", "museum", "crm:P95_has_formed", "obj", None, .3),
     ("move", "agent", "crm:P14_carried_out_by", "obj", (1100, 760), .55),
-    ("formation", "place", "crm:P7_took_place_at", "obj", None, .3),
-    ("agent", "place", "schema:birthPlace", "obj", None, .5),
-    ("agent", "lit_agent", "foaf:name · schema:birthDate", "data", None, .5),
+    ("formation", "place", "crm:P7_took_place_at", "obj", None, .2),
+    ("agent", "place", "schema:birthPlace · schema:deathPlace", "obj", None, .5),
+    ("agent", "lit_agent", "foaf:name · foaf:gender\nschema:jobTitle\nschema:birthDate · schema:deathDate", "data", None, .5),
     ("agent", "ext", "owl:sameAs", "obj", None, .5),
     ("agent", "agent", "schema:affiliation", "obj", "loop-right", .5),
     ("place", "place", "schema:containedInPlace", "obj", "loop-below", .5),
-    ("place", "dec", "wgs84:lat · wgs84:long", "data", None, .5),
+    ("place", "dec", "geo:lat · geo:long", "data", None, .5),
     ("place", "ext", "owl:sameAs", "obj", None, .5),
     ("page", "expr", "cito:cites · cito:includesQuotationFrom", "obj", None, .5),
     ("page", "museum", "dcterms:subject · schema:mentions", "obj", None, .33),
     ("expr", "agent", "dcterms:creator", "obj", None, .5),
     ("expr", "cont", "frbr:partOf", "obj", None, .5),
-    ("expr", "lit_expr", "dcterms:title · dcterms:issued · prism:doi", "data", None, .5),
+    ("expr", "lit_expr", "dcterms:title · dcterms:issued · schema:url\nprism:doi · prism:isbn · prism:volume\nprism:issueIdentifier · prism:pageRange", "data", None, .5),
 ]
 
 STYLE = {
@@ -251,15 +275,21 @@ def border_point(n, tx, ty):
     return cx + dx * t, cy + dy * t
 
 
+def label_size(label):
+    rows = label.split("\n")
+    return max(text_width(r, 11) for r in rows) + 14, 5 + 14 * len(rows)
+
+
 def label_box(x, y, label, color):
-    tw = text_width(label, 11) + 14
-    return (f'<rect x="{x - tw / 2:.0f}" y="{y - 10:.0f}" width="{tw:.0f}" height="19" rx="4" fill="#fff" stroke="{color}" stroke-width="1.2"/>'
-            f'<text x="{x:.0f}" y="{y + 4:.0f}" text-anchor="middle" font-size="11" fill="{color}" font-weight="600">{escape(label)}</text>')
+    tw, th = label_size(label)
+    return (f'<rect x="{x - tw / 2:.0f}" y="{y - th / 2:.0f}" width="{tw:.0f}" height="{th}" rx="4" fill="#fff" stroke="{color}" stroke-width="1.2"/>'
+            + "".join(f'<text x="{x:.0f}" y="{y - th / 2 + 13.5 + 14 * i:.0f}" text-anchor="middle" font-size="11" fill="{color}" font-weight="600">{escape(l)}</text>'
+                      for i, l in enumerate(label.split("\n"))))
 
 
 def check_overlaps(boxes):
     """Warn about property labels that overlap each other or a node."""
-    rects = [(f"label {l!r}", x - (text_width(l, 11) + 14) / 2, y - 10, text_width(l, 11) + 14, 19) for l, x, y in boxes]
+    rects = [(f"label {l!r}", x - label_size(l)[0] / 2, y - label_size(l)[1] / 2, *label_size(l)) for l, x, y in boxes]
     rects += [(f"node {n}", cx - w / 2, cy - h / 2, w, h) for n in NODES for cx, cy, w, h in [node_box(n)]]
     for i, (na, xa, ya, wa, ha) in enumerate(rects):
         for nb, xb, yb, wb, hb in rects[i + 1:]:
@@ -270,7 +300,7 @@ def check_overlaps(boxes):
 
 
 def draw_graffoo():
-    W, H = 1840, 1520
+    W, H = 1960, 1540
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="{FONT}">',
            "<defs>"]
     for k, c in EDGE_COLOR.items():
@@ -351,7 +381,7 @@ def draw_graffoo():
               f'<line x1="{legend_x + 14}" y1="{legend_y + 104}" x2="{legend_x + 60}" y2="{legend_y + 104}" stroke="#2a2320" stroke-width="2" marker-end="url(#m-sub)"/><text x="{legend_x + 70}" y="{legend_y + 108}" font-size="11.5">rdfs:subClassOf</text>',
               f'<text x="{legend_x + 200}" y="{legend_y + 108}" font-size="11.5">“A | B” = the resource has both types</text>']
     title = [f'<text x="24" y="34" font-size="20" font-weight="700" fill="#9b2335">Conceptual model – Azerbaijan National Carpet Museum (Graffoo)</text>',
-             f'<text x="24" y="56" font-size="12.5" fill="#555">Prefixes: crm = CIDOC-CRM 7.1 · edm = Europeana · schema = schema.org · foaf · dcterms · skos · fabio, cito = SPAR · prism · wdt = Wikidata properties · wgs84</text>']
+             f'<text x="24" y="56" font-size="12.5" fill="#555">Prefixes: crm = CIDOC-CRM 7.1 · edm = Europeana · schema = schema.org · foaf · dcterms · skos · fabio, cito = SPAR · prism · wdt = Wikidata properties (P138 named after, P3259 heritage register, P1435 heritage designation) · geo = WGS84. Every resource also has an rdfs:label.</text>']
     out += ['<g transform="translate(0 50)">'] + edges + nodes + labels + legend + ["</g>"] + title + ["</svg>"]
     (OUT / "conceptual-model-graffoo.svg").write_text("\n".join(out), encoding="utf-8")
 

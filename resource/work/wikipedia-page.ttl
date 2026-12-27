@@ -69,13 +69,16 @@
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b55> ;
     cito:includesQuotationFrom <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/b55> ;
     schema:mentions <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/carpet-weaving>,
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/grp-karabakh>,
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-foundation>,
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-move-1992>,
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-opening-2014>,
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/ev-shusha-evacuation>,
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ajdahali>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection>,
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa>,
+        <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/shusha-carpets>,
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm>,
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/shusha-museum>,
         <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/janz>,
