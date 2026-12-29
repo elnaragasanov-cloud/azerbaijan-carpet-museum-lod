@@ -1,158 +1,168 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 890" width="1680" height="890" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-<style>.name{font-size:14px;font-weight:700;fill:#2a2320}.rel{font-size:12.5px;fill:#5b514b}.auth{font-size:11px;fill:#7a6e66;font-family:Consolas, Menlo, monospace}.ind{font-size:12px;fill:#b0441b;font-style:italic}.edge{font-size:13px;font-style:italic;fill:#2a2320}</style>
-<rect width="1680" height="890" fill="#faf6ef"/>
-<line x1="767" y1="419" x2="540" y2="171" stroke="#9b2335" stroke-width="3"/>
-<circle cx="540" cy="171" r="5" fill="#9b2335"/>
-<line x1="840" y1="414" x2="840" y2="228" stroke="#1f6e73" stroke-width="3"/>
-<circle cx="840" cy="228" r="5" fill="#1f6e73"/>
-<line x1="904" y1="418" x2="1140" y2="114" stroke="#24406b" stroke-width="3"/>
-<circle cx="1140" cy="114" r="5" fill="#24406b"/>
-<line x1="630" y1="500" x2="540" y2="500" stroke="#3d6b4a" stroke-width="3"/>
-<circle cx="540" cy="500" r="5" fill="#3d6b4a"/>
-<line x1="1050" y1="500" x2="1140" y2="500" stroke="#6b3d73" stroke-width="3"/>
-<circle cx="1140" cy="500" r="5" fill="#6b3d73"/>
-<line x1="707" y1="567" x2="540" y2="650" stroke="#6d625b" stroke-width="3"/>
-<circle cx="540" cy="650" r="5" fill="#6d625b"/>
-<line x1="840" y1="586" x2="840" y2="650" stroke="#b07512" stroke-width="3"/>
-<circle cx="840" cy="650" r="5" fill="#b07512"/>
-<rect x="20" y="20" width="520" height="151" rx="12" fill="#fffdf9" stroke="#9b2335" stroke-width="2"/>
-<path d="M20 32 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#9b2335"/>
-<text x="36" y="46" font-size="16" font-weight="700" fill="#fff">People</text>
-<circle cx="38" cy="77" r="4" fill="#9b2335"/>
-<text x="50" y="82" class="name">Latif Karimov</text>
-<text x="50" y="98" class="rel">the collection is named after him; author of the classification</text>
-<text x="526" y="82" class="auth" text-anchor="end">wd:Q4219598 · VIAF 39812506 · LC n84159852</text>
-<line x1="50" y1="111" x2="72" y2="111" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="78" y="115" class="ind">born in Shusha (1906), died in Baku (1991)</text>
-<circle cx="38" cy="134" r="4" fill="#9b2335"/>
-<text x="50" y="139" class="name">Franz Janz</text>
-<text x="50" y="155" class="rel">Austrian architect of the new building (2014)</text>
-<text x="526" y="139" class="auth" text-anchor="end">wd:Q117751882</text>
-<rect x="580" y="20" width="520" height="208" rx="12" fill="#fffdf9" stroke="#1f6e73" stroke-width="2"/>
-<path d="M580 32 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#1f6e73"/>
-<text x="596" y="46" font-size="16" font-weight="700" fill="#fff">Concepts</text>
-<circle cx="598" cy="77" r="4" fill="#1f6e73"/>
-<text x="610" y="82" class="name">Azerbaijani carpet</text>
-<text x="610" y="98" class="rel">main subject of the museum</text>
-<text x="1086" y="82" class="auth" text-anchor="end">wd:Q186413 · AAT 300244674</text>
-<circle cx="598" cy="117" r="4" fill="#1f6e73"/>
-<text x="610" y="122" class="name">Karabakh group</text>
-<text x="610" y="138" class="rel">a group of Karimov's classification of carpets</text>
-<text x="1086" y="122" class="auth" text-anchor="end">wd:Q5114646</text>
-<line x1="610" y1="151" x2="632" y2="151" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="638" y="155" class="ind">the classification is criticised by Mozaffari &amp; Barry (2022)</text>
-<circle cx="598" cy="174" r="4" fill="#1f6e73"/>
-<text x="610" y="179" class="name">Azerbaijani carpet weaving</text>
-<text x="610" y="195" class="rel">the tradition the museum preserves</text>
-<text x="1086" y="179" class="auth" text-anchor="end">wd:Q4203998</text>
-<line x1="610" y1="208" x2="632" y2="208" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="638" y="212" class="ind">UNESCO Intangible Cultural Heritage (2010)</text>
-<rect x="1140" y="20" width="520" height="94" rx="12" fill="#fffdf9" stroke="#24406b" stroke-width="2"/>
-<path d="M1140 32 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#24406b"/>
-<text x="1156" y="46" font-size="16" font-weight="700" fill="#fff">Organisations</text>
-<circle cx="1158" cy="77" r="4" fill="#24406b"/>
-<text x="1170" y="82" class="name">Shusha Museum of History</text>
-<text x="1170" y="98" class="rel">its 600 carpets were moved to Baku in 1992</text>
-<text x="1646" y="82" class="auth" text-anchor="end">wd:Q12130612</text>
-<rect x="20" y="330" width="520" height="271" rx="12" fill="#fffdf9" stroke="#3d6b4a" stroke-width="2"/>
-<path d="M20 342 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#3d6b4a"/>
-<text x="36" y="356" font-size="16" font-weight="700" fill="#fff">Places</text>
-<circle cx="38" cy="387" r="4" fill="#3d6b4a"/>
-<text x="50" y="392" class="name">Baku</text>
-<text x="50" y="408" class="rel">city of the museum</text>
-<text x="526" y="392" class="auth" text-anchor="end">wd:Q9248 · GeoNames 587081 · LC n79110308</text>
-<circle cx="38" cy="427" r="4" fill="#3d6b4a"/>
-<text x="50" y="432" class="name">Juma Mosque</text>
-<text x="50" y="448" class="rel">first seat of the museum (1967–1992)</text>
-<text x="526" y="432" class="auth" text-anchor="end">wd:Q4160569</text>
-<line x1="50" y1="461" x2="72" y2="461" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="78" y="465" class="ind">in the Old City, a UNESCO World Heritage Site</text>
-<circle cx="38" cy="484" r="4" fill="#3d6b4a"/>
-<text x="50" y="489" class="name">Baku Museum Center</text>
-<text x="50" y="505" class="rel">second seat (1992–2014), former Lenin Museum</text>
-<text x="526" y="489" class="auth" text-anchor="end">wd:Q14942756</text>
-<circle cx="38" cy="524" r="4" fill="#3d6b4a"/>
-<text x="50" y="529" class="name">New building</text>
-<text x="50" y="545" class="rel">seat since 2014, shaped like a rolled carpet</text>
-<text x="526" y="529" class="auth" text-anchor="end">local entity</text>
-<circle cx="38" cy="564" r="4" fill="#3d6b4a"/>
-<text x="50" y="569" class="name">Shusha</text>
-<text x="50" y="585" class="rel">birthplace of Karimov; city of the Shusha museum</text>
-<text x="526" y="569" class="auth" text-anchor="end">wd:Q158903 · GeoNames 147105</text>
-<rect x="1140" y="330" width="520" height="231" rx="12" fill="#fffdf9" stroke="#6b3d73" stroke-width="2"/>
-<path d="M1140 342 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#6b3d73"/>
-<text x="1156" y="356" font-size="16" font-weight="700" fill="#fff">Events</text>
-<circle cx="1158" cy="387" r="4" fill="#6b3d73"/>
-<text x="1170" y="392" class="name">1967 · foundation</text>
-<text x="1170" y="408" class="rel">the museum is founded in the Juma Mosque</text>
-<circle cx="1158" cy="427" r="4" fill="#6b3d73"/>
-<text x="1170" y="432" class="name">1992 · relocation</text>
-<text x="1170" y="448" class="rel">the collection moves to the Museum Center</text>
-<circle cx="1158" cy="467" r="4" fill="#6b3d73"/>
-<text x="1170" y="472" class="name">1992 · carpets removed from Shusha</text>
-<text x="1170" y="488" class="rel">600 carpets brought to Baku</text>
-<line x1="1170" y1="501" x2="1192" y2="501" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="1198" y="505" class="ind">before the Battle of Shusha, wd:Q2621289</text>
-<circle cx="1158" cy="524" r="4" fill="#6b3d73"/>
-<text x="1170" y="529" class="name">2014 · opening of the new building</text>
-<text x="1170" y="545" class="rel">26 August 2014</text>
-<rect x="20" y="650" width="520" height="134" rx="12" fill="#fffdf9" stroke="#6d625b" stroke-width="2"/>
-<path d="M20 662 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#6d625b"/>
-<text x="36" y="676" font-size="16" font-weight="700" fill="#fff">Sources (not counted as entities)</text>
-<circle cx="38" cy="707" r="4" fill="#6d625b"/>
-<text x="50" y="712" class="name">Wikipedia article</text>
-<text x="50" y="728" class="rel">rev. 1378031691 (2 Oct 2026); cites 55 sources</text>
-<text x="526" y="712" class="auth" text-anchor="end">en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum</text>
-<circle cx="38" cy="747" r="4" fill="#6d625b"/>
-<text x="50" y="752" class="name">Mozaffari &amp; Barry (2022)</text>
-<text x="50" y="768" class="rel">peer-reviewed study quoted in the article</text>
-<text x="526" y="752" class="auth" text-anchor="end">DOI 10.1080/13527258.2021.1993965</text>
-<rect x="580" y="650" width="520" height="214" rx="12" fill="#fffdf9" stroke="#b07512" stroke-width="2"/>
-<path d="M580 662 a12 12 0 0 1 12 -12 h496 a12 12 0 0 1 12 12 v26 h-520 z" fill="#b07512"/>
-<text x="596" y="676" font-size="16" font-weight="700" fill="#fff">Cultural objects</text>
-<circle cx="598" cy="707" r="4" fill="#b07512"/>
-<text x="610" y="712" class="name">The collection</text>
-<text x="610" y="728" class="rel">more than 10,000 items, named after Karimov</text>
-<text x="1086" y="712" class="auth" text-anchor="end">local entity</text>
-<circle cx="598" cy="747" r="4" fill="#b07512"/>
-<text x="610" y="752" class="name">Carpets of the Shusha museum</text>
-<text x="610" y="768" class="rel">about 600 carpets, now kept in Baku</text>
-<text x="1086" y="752" class="auth" text-anchor="end">local entity</text>
-<circle cx="598" cy="787" r="4" fill="#b07512"/>
-<text x="610" y="792" class="name">Ajdahali (Dragon) carpet</text>
-<text x="610" y="808" class="rel">Karabakh, late 17th c. – donated in 2013</text>
-<text x="1086" y="792" class="auth" text-anchor="end">local entity</text>
-<circle cx="598" cy="827" r="4" fill="#b07512"/>
-<text x="610" y="832" class="name">Lampa carpet</text>
-<text x="610" y="848" class="rel">woven in Shusha in the 1930s – exhibited in 2022</text>
-<text x="1086" y="832" class="auth" text-anchor="end">local entity</text>
-<ellipse cx="840" cy="500" rx="210" ry="86" fill="#9b2335" stroke="#c98a1b" stroke-width="5"/>
-<text x="840" y="482" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Azerbaijan National</text>
-<text x="840" y="510" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Carpet Museum</text>
-<text x="840" y="532" text-anchor="middle" font-size="13" font-style="italic" fill="#fbefd6">Azərbaycan Milli Xalça Muzeyi · Baku · 1967</text>
-<text x="840" y="552" text-anchor="middle" font-size="11" fill="#fbefd6" font-family="Consolas, Menlo, monospace">wd:Q1136822 · VIAF 299708668 · LC no2013050084</text>
-<rect x="554" y="283" width="198" height="22" rx="11" fill="#fff" stroke="#9b2335"/>
-<text x="653" y="299" text-anchor="middle" class="edge">named after · designed by</text>
-<rect x="803" y="309" width="74" height="22" rx="11" fill="#fff" stroke="#1f6e73"/>
-<text x="840" y="325" text-anchor="middle" class="edge">is about</text>
-<rect x="941" y="254" width="162" height="22" rx="11" fill="#fff" stroke="#24406b"/>
-<text x="1022" y="270" text-anchor="middle" class="edge">keeps the carpets of</text>
-<rect x="541" y="488" width="89" height="22" rx="11" fill="#fff" stroke="#3d6b4a"/>
-<text x="585" y="504" text-anchor="middle" class="edge">located in</text>
-<rect x="1032" y="488" width="125" height="22" rx="11" fill="#fff" stroke="#6b3d73"/>
-<text x="1095" y="504" text-anchor="middle" class="edge">founded · moved</text>
-<rect x="561" y="596" width="125" height="22" rx="11" fill="#fff" stroke="#6d625b"/>
-<text x="623" y="612" text-anchor="middle" class="edge">is described by</text>
-<rect x="814" y="606" width="52" height="22" rx="11" fill="#fff" stroke="#b07512"/>
-<text x="840" y="622" text-anchor="middle" class="edge">keeps</text>
-<rect x="1140" y="650" width="520" height="200" rx="12" fill="#fffdf9" stroke="#2a2320" stroke-dasharray="5 4"/>
-<text x="1156" y="680" font-size="16" font-weight="700" fill="#2a2320">Legend</text>
-<line x1="1158" y1="706" x2="1200" y2="706" stroke="#9b2335" stroke-width="3"/>
-<text x="1212" y="711" class="rel">relation stated in the Wikipedia page</text>
-<line x1="1158" y1="736" x2="1200" y2="736" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<text x="1212" y="741" class="ind">indirect relation (from other sources)</text>
-<text x="1158" y="771" class="auth">wd: VIAF LC AAT GeoNames</text>
-<text x="1400" y="771" class="rel">authority files used for reconciliation</text>
-<text x="1158" y="801" class="rel">“local entities” have no authority record:</text>
-<text x="1158" y="819" class="rel">they are identified only by the project URIs.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 60 1900 1430" width="1900" height="1430" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b514b"/></marker><marker id="arr-ind" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b0441b"/></marker></defs>
+<style>a:hover circle{stroke:#d8b679;stroke-width:5}</style>
+<rect width="1900" height="1490" fill="#faf6ef"/>
+<line x1="880" y1="760" x2="767" y2="873" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="880" y1="760" x2="728" y2="809" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="880" y1="760" x2="722" y2="735" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="760" y1="420" x2="687" y2="333" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="760" y1="420" x2="770" y2="306" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="500" y1="460" x2="393" y2="499" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1010" y1="280" x2="971" y2="173" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1370" y1="390" x2="1374" y2="276" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1370" y1="390" x2="1442" y2="301" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1370" y1="390" x2="1481" y2="362" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1370" y1="390" x2="1401" y2="500" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1370" y1="390" x2="1260" y2="420" stroke="#a89c90" stroke-width="1.4"/>
+<line x1="565" y1="875" x2="526" y2="768" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1720" y1="800" x2="1827" y2="839" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1215" y1="720" x2="1205" y2="834" stroke="#a89c90" stroke-width="1.4"/>
+<line x1="1130" y1="495" x2="1237" y2="534" stroke="#a89c90" stroke-width="1.4"/>
+<line x1="1485" y1="700" x2="1485" y2="814" stroke="#a89c90" stroke-width="1.4"/>
+<line x1="1000" y1="1230" x2="1108" y2="1265" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1000" y1="1230" x2="1064" y2="1325" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1000" y1="1230" x2="992" y2="1344" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1000" y1="1230" x2="924" y2="1315" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="390" y1="790" x2="333" y2="691" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="390" y1="1220" x2="276" y2="1220" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="390" y1="1220" x2="309" y2="1301" stroke="#a89c90" stroke-width="1.4"/>
+<line x1="760" y1="1020" x2="760" y2="1134" stroke="#a89c90" stroke-width="1.4"/>
+<line x1="1650" y1="550" x2="1642" y2="436" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1650" y1="550" x2="1714" y2="455" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="1650" y1="550" x2="1758" y2="515" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="930" y1="540" x2="916" y2="439" stroke="#a89c90" stroke-width="1.4"/>
+<line x1="1200" y1="160" x2="1104" y2="125" stroke="#a89c90" stroke-width="1.4" stroke-dasharray="4 3"/>
+<line x1="848" y1="669" x2="781" y2="480" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="805" y1="701" x2="550" y2="500" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="975" y1="749" x2="1151" y2="728" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="840" y1="847" x2="787" y2="962" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1241" y1="666" x2="1343" y2="448" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="958" y1="309" x2="816" y2="389" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1101" y1="443" x2="1041" y2="336" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1151" y1="551" x2="1192" y2="660" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1425" y1="704" x2="1279" y2="715" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1529" y1="660" x2="1603" y2="593" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1422" y1="420" x2="1594" y2="518" stroke="#b0441b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr-ind)"/>
+<line x1="1196" y1="914" x2="970" y2="804" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="624" y1="640" x2="789" y2="718" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="527" y1="657" x2="436" y2="745" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="390" y1="945" x2="390" y2="854" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="390" y1="1065" x2="390" y2="1156" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="523" y1="1141" x2="445" y2="1187" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="629" y1="1084" x2="702" y2="1048" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="712" y1="984" x2="616" y2="913" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="805" y1="1060" x2="952" y2="1188" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="450" y1="1221" x2="936" y2="1229" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1470" y1="964" x2="1314" y2="947" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1546" y1="912" x2="1632" y2="612" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1476" y1="996" x2="1057" y2="1202" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1575" y1="930" x2="1672" y2="843" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="919" y1="587" x2="902" y2="662" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="958" y1="501" x2="1170" y2="202" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="1229" y1="199" x2="1332" y2="339" stroke="#5b514b" stroke-width="2" marker-end="url(#arr)"/>
+<line x1="447" y1="432" x2="320" y2="366" stroke="#b0441b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr-ind)"/>
+<line x1="332" y1="806" x2="224" y2="835" stroke="#b0441b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr-ind)"/>
+<line x1="170" y1="902" x2="170" y2="1014" stroke="#b0441b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr-ind)"/>
+<line x1="1576" y1="1008" x2="1682" y2="1094" stroke="#b0441b" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arr-ind)"/>
+<rect x="780" y="565" width="68" height="20" rx="4" fill="#faf6ef"/><text x="815" y="579" font-size="13.5" font-style="italic" fill="#5b514b">is about</text>
+<rect x="630" y="580" width="68" height="20" rx="4" fill="#faf6ef"/><text x="665" y="595" font-size="13.5" font-style="italic" fill="#5b514b">is about</text>
+<rect x="1040" y="728" width="46" height="20" rx="4" fill="#faf6ef"/><text x="1063" y="743" font-size="13.5" font-style="italic" fill="#5b514b">keeps</text>
+<rect x="749" y="920" width="106" height="20" rx="4" fill="#faf6ef"/><text x="802" y="934" font-size="13.5" font-style="italic" fill="#5b514b">is located in</text>
+<rect x="1211" y="597" width="114" height="20" rx="4" fill="#faf6ef"/><text x="1268" y="611" font-size="13.5" font-style="italic" fill="#5b514b">is named after</text>
+<rect x="834" y="339" width="106" height="20" rx="4" fill="#faf6ef"/><text x="887" y="354" font-size="13.5" font-style="italic" fill="#5b514b">is a group of</text>
+<rect x="1029" y="379" width="84" height="20" rx="4" fill="#faf6ef"/><text x="1071" y="394" font-size="13.5" font-style="italic" fill="#5b514b">belongs to</text>
+<rect x="1130" y="596" width="84" height="20" rx="4" fill="#faf6ef"/><text x="1172" y="610" font-size="13.5" font-style="italic" fill="#5b514b">is part of</text>
+<rect x="1310" y="700" width="84" height="20" rx="4" fill="#faf6ef"/><text x="1352" y="714" font-size="13.5" font-style="italic" fill="#5b514b">is part of</text>
+<rect x="1517" y="616" width="99" height="20" rx="4" fill="#faf6ef"/><text x="1566" y="631" font-size="13.5" font-style="italic" fill="#5b514b">was woven in</text>
+<rect x="1463" y="459" width="91" height="20" rx="4" fill="#faf6ef"/><text x="1508" y="474" font-size="13.5" font-style="italic" fill="#b0441b">was born in</text>
+<rect x="1037" y="849" width="91" height="20" rx="4" fill="#faf6ef"/><text x="1083" y="863" font-size="13.5" font-style="italic" fill="#5b514b">are kept by</text>
+<rect x="676" y="669" width="61" height="20" rx="4" fill="#faf6ef"/><text x="707" y="684" font-size="13.5" font-style="italic" fill="#5b514b">founded</text>
+<rect x="428" y="691" width="106" height="20" rx="4" fill="#faf6ef"/><text x="481" y="706" font-size="13.5" font-style="italic" fill="#5b514b">took place in</text>
+<rect x="371" y="890" width="38" height="20" rx="4" fill="#faf6ef"/><text x="390" y="904" font-size="13.5" font-style="italic" fill="#5b514b">from</text>
+<rect x="378" y="1100" width="23" height="20" rx="4" fill="#faf6ef"/><text x="390" y="1115" font-size="13.5" font-style="italic" fill="#5b514b">to</text>
+<rect x="465" y="1154" width="38" height="20" rx="4" fill="#faf6ef"/><text x="484" y="1168" font-size="13.5" font-style="italic" fill="#5b514b">from</text>
+<rect x="654" y="1056" width="23" height="20" rx="4" fill="#faf6ef"/><text x="666" y="1070" font-size="13.5" font-style="italic" fill="#5b514b">to</text>
+<rect x="603" y="939" width="121" height="20" rx="4" fill="#faf6ef"/><text x="664" y="953" font-size="13.5" font-style="italic" fill="#5b514b">was designed by</text>
+<rect x="856" y="1114" width="46" height="20" rx="4" fill="#faf6ef"/><text x="878" y="1128" font-size="13.5" font-style="italic" fill="#5b514b">is in</text>
+<rect x="670" y="1215" width="46" height="20" rx="4" fill="#faf6ef"/><text x="693" y="1229" font-size="13.5" font-style="italic" fill="#5b514b">is in</text>
+<rect x="1369" y="945" width="46" height="20" rx="4" fill="#faf6ef"/><text x="1392" y="960" font-size="13.5" font-style="italic" fill="#5b514b">moved</text>
+<rect x="1570" y="752" width="38" height="20" rx="4" fill="#faf6ef"/><text x="1589" y="766" font-size="13.5" font-style="italic" fill="#5b514b">from</text>
+<rect x="1255" y="1089" width="23" height="20" rx="4" fill="#faf6ef"/><text x="1267" y="1104" font-size="13.5" font-style="italic" fill="#5b514b">to</text>
+<rect x="1567" y="876" width="114" height="20" rx="4" fill="#faf6ef"/><text x="1624" y="891" font-size="13.5" font-style="italic" fill="#5b514b">carried out by</text>
+<rect x="873" y="615" width="76" height="20" rx="4" fill="#faf6ef"/><text x="911" y="629" font-size="13.5" font-style="italic" fill="#5b514b">describes</text>
+<rect x="1088" y="270" width="53" height="20" rx="4" fill="#faf6ef"/><text x="1115" y="284" font-size="13.5" font-style="italic" fill="#5b514b">quotes</text>
+<rect x="1217" y="236" width="106" height="20" rx="4" fill="#faf6ef"/><text x="1270" y="250" font-size="13.5" font-style="italic" fill="#5b514b">discusses his</text>
+<rect x="1213" y="254" width="114" height="20" rx="4" fill="#faf6ef"/><text x="1270" y="268" font-size="13.5" font-style="italic" fill="#5b514b">classification</text>
+<rect x="315" y="389" width="137" height="20" rx="4" fill="#faf6ef"/><text x="383" y="404" font-size="13.5" font-style="italic" fill="#b0441b">is on, since 2010</text>
+<rect x="240" y="811" width="76" height="20" rx="4" fill="#faf6ef"/><text x="278" y="825" font-size="13.5" font-style="italic" fill="#b0441b">stands in</text>
+<rect x="151" y="948" width="38" height="20" rx="4" fill="#faf6ef"/><text x="170" y="962" font-size="13.5" font-style="italic" fill="#b0441b">is a</text>
+<rect x="1568" y="1041" width="121" height="20" rx="4" fill="#faf6ef"/><text x="1629" y="1056" font-size="13.5" font-style="italic" fill="#b0441b">happened before</text>
+<a href="http://www.wikidata.org/entity/Q1136822"><title>Wikidata Q1136822</title><circle cx="767" cy="873" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="767" y="870" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="767" y="883" font-size="10.5" font-weight="600" fill="#24406b">Q1136822</text></a>
+<a href="http://viaf.org/viaf/299708668"><title>VIAF 299708668</title><circle cx="728" cy="809" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="728" y="807" font-size="10.5" font-weight="600" fill="#24406b">VIAF</text><text x="728" y="820" font-size="10.5" font-weight="600" fill="#24406b">299708668</text></a>
+<a href="http://id.loc.gov/authorities/names/no2013050084"><title>LC no20130 50084</title><circle cx="722" cy="735" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="722" y="732" font-size="10.5" font-weight="600" fill="#24406b">LC no20130</text><text x="722" y="745" font-size="10.5" font-weight="600" fill="#24406b">50084</text></a>
+<a href="http://www.wikidata.org/entity/Q186413"><title>Wikidata Q186413</title><circle cx="687" cy="333" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="687" y="330" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="687" y="343" font-size="10.5" font-weight="600" fill="#24406b">Q186413</text></a>
+<a href="http://vocab.getty.edu/aat/300244674"><title>Getty AAT 300244674</title><circle cx="770" cy="306" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="770" y="304" font-size="10.5" font-weight="600" fill="#24406b">Getty AAT</text><text x="770" y="317" font-size="10.5" font-weight="600" fill="#24406b">300244674</text></a>
+<a href="http://www.wikidata.org/entity/Q4203998"><title>Wikidata Q4203998</title><circle cx="393" cy="499" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="393" y="496" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="393" y="509" font-size="10.5" font-weight="600" fill="#24406b">Q4203998</text></a>
+<a href="http://www.wikidata.org/entity/Q5114646"><title>Wikidata Q5114646</title><circle cx="971" cy="173" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="971" y="170" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="971" y="183" font-size="10.5" font-weight="600" fill="#24406b">Q5114646</text></a>
+<a href="http://www.wikidata.org/entity/Q4219598"><title>Wikidata Q4219598</title><circle cx="1374" cy="276" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1374" y="273" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="1374" y="286" font-size="10.5" font-weight="600" fill="#24406b">Q4219598</text></a>
+<a href="http://viaf.org/viaf/39812506"><title>VIAF 39812506</title><circle cx="1442" cy="301" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1442" y="299" font-size="10.5" font-weight="600" fill="#24406b">VIAF</text><text x="1442" y="311" font-size="10.5" font-weight="600" fill="#24406b">39812506</text></a>
+<a href="http://id.loc.gov/authorities/names/n84159852"><title>LC n84159852</title><circle cx="1481" cy="362" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1481" y="360" font-size="10.5" font-weight="600" fill="#24406b">LC</text><text x="1481" y="373" font-size="10.5" font-weight="600" fill="#24406b">n84159852</text></a>
+<a href="https://d-nb.info/gnd/104346965"><title>GND 104346965</title><circle cx="1401" cy="500" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1401" y="497" font-size="10.5" font-weight="600" fill="#24406b">GND</text><text x="1401" y="510" font-size="10.5" font-weight="600" fill="#24406b">104346965</text></a>
+<circle cx="1260" cy="420" r="34" fill="#fffdf9" stroke="#a89c90" stroke-width="1.4"/><text x="1260" y="417" font-size="10.5" font-weight="600" fill="#2a2320">died in</text><text x="1260" y="430" font-size="10.5" font-weight="600" fill="#2a2320">Baku, 1991</text>
+<a href="http://www.wikidata.org/entity/Q117751882"><title>Wikidata Q117751882</title><circle cx="526" cy="768" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="526" y="765" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="526" y="778" font-size="10.5" font-weight="600" fill="#24406b">Q117751882</text></a>
+<a href="http://www.wikidata.org/entity/Q12130612"><title>Wikidata Q12130612</title><circle cx="1827" cy="839" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1827" y="836" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="1827" y="849" font-size="10.5" font-weight="600" fill="#24406b">Q12130612</text></a>
+<circle cx="1205" cy="834" r="34" fill="#fffdf9" stroke="#a89c90" stroke-width="1.4"/><text x="1205" y="831" font-size="10.5" font-weight="600" fill="#2a2320">10,000+</text><text x="1205" y="844" font-size="10.5" font-weight="600" fill="#2a2320">items</text>
+<circle cx="1237" cy="534" r="34" fill="#fffdf9" stroke="#a89c90" stroke-width="1.4"/><text x="1237" y="531" font-size="10.5" font-weight="600" fill="#2a2320">late 17th</text><text x="1237" y="544" font-size="10.5" font-weight="600" fill="#2a2320">century</text>
+<circle cx="1485" cy="814" r="34" fill="#fffdf9" stroke="#a89c90" stroke-width="1.4"/><text x="1485" y="818" font-size="10.5" font-weight="600" fill="#2a2320">1930s</text>
+<a href="http://www.wikidata.org/entity/Q9248"><title>Wikidata Q9248</title><circle cx="1108" cy="1265" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1108" y="1262" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="1108" y="1275" font-size="10.5" font-weight="600" fill="#24406b">Q9248</text></a>
+<a href="https://sws.geonames.org/587081/"><title>GeoNames 587081</title><circle cx="1064" cy="1325" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1064" y="1322" font-size="10.5" font-weight="600" fill="#24406b">GeoNames</text><text x="1064" y="1335" font-size="10.5" font-weight="600" fill="#24406b">587081</text></a>
+<a href="http://id.loc.gov/authorities/names/n79110308"><title>LC n79110308</title><circle cx="992" cy="1344" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="992" y="1341" font-size="10.5" font-weight="600" fill="#24406b">LC</text><text x="992" y="1354" font-size="10.5" font-weight="600" fill="#24406b">n79110308</text></a>
+<a href="https://d-nb.info/gnd/4080246-2"><title>GND 4080246-2</title><circle cx="924" cy="1315" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="924" y="1312" font-size="10.5" font-weight="600" fill="#24406b">GND</text><text x="924" y="1325" font-size="10.5" font-weight="600" fill="#24406b">4080246-2</text></a>
+<a href="http://www.wikidata.org/entity/Q4160569"><title>Wikidata Q4160569</title><circle cx="333" cy="691" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="333" y="689" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="333" y="701" font-size="10.5" font-weight="600" fill="#24406b">Q4160569</text></a>
+<a href="http://www.wikidata.org/entity/Q14942756"><title>Wikidata Q14942756</title><circle cx="276" cy="1220" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="276" y="1217" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="276" y="1230" font-size="10.5" font-weight="600" fill="#24406b">Q14942756</text></a>
+<circle cx="309" cy="1301" r="34" fill="#fffdf9" stroke="#a89c90" stroke-width="1.4"/><text x="309" y="1291" font-size="10.5" font-weight="600" fill="#2a2320">former</text><text x="309" y="1304" font-size="10.5" font-weight="600" fill="#2a2320">Lenin</text><text x="309" y="1317" font-size="10.5" font-weight="600" fill="#2a2320">Museum</text>
+<circle cx="760" cy="1134" r="34" fill="#fffdf9" stroke="#a89c90" stroke-width="1.4"/><text x="760" y="1131" font-size="10.5" font-weight="600" fill="#2a2320">shaped like</text><text x="760" y="1144" font-size="10.5" font-weight="600" fill="#2a2320">a carpet</text>
+<a href="http://www.wikidata.org/entity/Q158903"><title>Wikidata Q158903</title><circle cx="1642" cy="436" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1642" y="434" font-size="10.5" font-weight="600" fill="#24406b">Wikidata</text><text x="1642" y="446" font-size="10.5" font-weight="600" fill="#24406b">Q158903</text></a>
+<a href="https://sws.geonames.org/147105/"><title>GeoNames 147105</title><circle cx="1714" cy="455" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1714" y="453" font-size="10.5" font-weight="600" fill="#24406b">GeoNames</text><text x="1714" y="466" font-size="10.5" font-weight="600" fill="#24406b">147105</text></a>
+<a href="http://id.loc.gov/authorities/names/n87876123"><title>LC n87876123</title><circle cx="1758" cy="515" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1758" y="512" font-size="10.5" font-weight="600" fill="#24406b">LC</text><text x="1758" y="525" font-size="10.5" font-weight="600" fill="#24406b">n87876123</text></a>
+<circle cx="916" cy="439" r="34" fill="#fffdf9" stroke="#a89c90" stroke-width="1.4"/><text x="916" y="436" font-size="10.5" font-weight="600" fill="#2a2320">cites 55</text><text x="916" y="449" font-size="10.5" font-weight="600" fill="#2a2320">sources</text>
+<a href="https://doi.org/10.1080/13527258.2021.1993965"><title>DOI …1993965</title><circle cx="1104" cy="125" r="34" fill="#e4eaf3" stroke="#24406b" stroke-width="1.4"/><text x="1104" y="122" font-size="10.5" font-weight="600" fill="#24406b">DOI</text><text x="1104" y="135" font-size="10.5" font-weight="600" fill="#24406b">…1993965</text></a>
+<a href="../resource/organization/ancm/"><title>Azerbaijan National Carpet Museum</title><circle cx="880" cy="760" r="96" fill="#5a0f1c" stroke="#d8b679" stroke-width="5"/><text x="880" y="743" font-size="20" font-weight="600" fill="#fff">Azerbaijan</text><text x="880" y="767" font-size="20" font-weight="600" fill="#fff">National Carpet</text><text x="880" y="791" font-size="20" font-weight="600" fill="#fff">Museum</text></a>
+<a href="../resource/concept/azerbaijani-carpet/"><title>Azerbaijani carpet</title><circle cx="760" cy="420" r="60" fill="#1f6e73" stroke="#fffdf9" stroke-width="2"/><text x="760" y="416" font-size="15" font-weight="600" fill="#fff">Azerbaijani</text><text x="760" y="434" font-size="15" font-weight="600" fill="#fff">carpet</text></a>
+<a href="../resource/concept/carpet-weaving/"><title>Azerbaijani carpet weaving</title><circle cx="500" cy="460" r="60" fill="#1f6e73" stroke="#fffdf9" stroke-width="2"/><text x="500" y="447" font-size="15" font-weight="600" fill="#fff">Azerbaijani</text><text x="500" y="465" font-size="15" font-weight="600" fill="#fff">carpet</text><text x="500" y="484" font-size="15" font-weight="600" fill="#fff">weaving</text></a>
+<a href="../resource/concept/grp-karabakh/"><title>Karabakh group</title><circle cx="1010" cy="280" r="60" fill="#1f6e73" stroke="#fffdf9" stroke-width="2"/><text x="1010" y="276" font-size="15" font-weight="600" fill="#fff">Karabakh</text><text x="1010" y="294" font-size="15" font-weight="600" fill="#fff">group</text></a>
+<a href="../resource/person/karimov/"><title>Latif Karimov</title><circle cx="1370" cy="390" r="60" fill="#9b2335" stroke="#fffdf9" stroke-width="2"/><text x="1370" y="386" font-size="15" font-weight="600" fill="#fff">Latif</text><text x="1370" y="404" font-size="15" font-weight="600" fill="#fff">Karimov</text></a>
+<a href="../resource/person/janz/"><title>Franz Janz architect</title><circle cx="565" cy="875" r="60" fill="#9b2335" stroke="#fffdf9" stroke-width="2"/><text x="565" y="871" font-size="15" font-weight="600" fill="#fff">Franz Janz</text><text x="565" y="889" font-size="15" font-weight="600" fill="#fff">architect</text></a>
+<a href="../resource/organization/shusha-museum/"><title>Shusha Museum of History</title><circle cx="1720" cy="800" r="60" fill="#24406b" stroke="#fffdf9" stroke-width="2"/><text x="1720" y="787" font-size="15" font-weight="600" fill="#fff">Shusha</text><text x="1720" y="805" font-size="15" font-weight="600" fill="#fff">Museum</text><text x="1720" y="824" font-size="15" font-weight="600" fill="#fff">of History</text></a>
+<a href="../resource/object/ancm-collection/"><title>The museum collection</title><circle cx="1215" cy="720" r="60" fill="#a56a0c" stroke="#fffdf9" stroke-width="2"/><text x="1215" y="716" font-size="15" font-weight="600" fill="#fff">The museum</text><text x="1215" y="734" font-size="15" font-weight="600" fill="#fff">collection</text></a>
+<a href="../resource/object/ajdahali/"><title>Ajdahali (Dragon) carpet</title><circle cx="1130" cy="495" r="60" fill="#a56a0c" stroke="#fffdf9" stroke-width="2"/><text x="1130" y="482" font-size="15" font-weight="600" fill="#fff">Ajdahali</text><text x="1130" y="500" font-size="15" font-weight="600" fill="#fff">(Dragon)</text><text x="1130" y="519" font-size="15" font-weight="600" fill="#fff">carpet</text></a>
+<a href="../resource/object/lampa/"><title>Lampa carpet</title><circle cx="1485" cy="700" r="60" fill="#a56a0c" stroke="#fffdf9" stroke-width="2"/><text x="1485" y="696" font-size="15" font-weight="600" fill="#fff">Lampa</text><text x="1485" y="714" font-size="15" font-weight="600" fill="#fff">carpet</text></a>
+<a href="../resource/object/shusha-carpets/"><title>Carpets of the Shusha museum</title><circle cx="1250" cy="940" r="60" fill="#a56a0c" stroke="#fffdf9" stroke-width="2"/><text x="1250" y="927" font-size="15" font-weight="600" fill="#fff">Carpets of</text><text x="1250" y="945" font-size="15" font-weight="600" fill="#fff">the Shusha</text><text x="1250" y="964" font-size="15" font-weight="600" fill="#fff">museum</text></a>
+<a href="../resource/place/baku/"><title>Baku</title><circle cx="1000" cy="1230" r="60" fill="#3d6b4a" stroke="#fffdf9" stroke-width="2"/><text x="1000" y="1235" font-size="15" font-weight="600" fill="#fff">Baku</text></a>
+<a href="../resource/place/juma-mosque/"><title>Juma Mosque</title><circle cx="390" cy="790" r="60" fill="#3d6b4a" stroke="#fffdf9" stroke-width="2"/><text x="390" y="786" font-size="15" font-weight="600" fill="#fff">Juma</text><text x="390" y="804" font-size="15" font-weight="600" fill="#fff">Mosque</text></a>
+<a href="../resource/place/museum-center/"><title>Baku Museum Center</title><circle cx="390" cy="1220" r="60" fill="#3d6b4a" stroke="#fffdf9" stroke-width="2"/><text x="390" y="1207" font-size="15" font-weight="600" fill="#fff">Baku</text><text x="390" y="1225" font-size="15" font-weight="600" fill="#fff">Museum</text><text x="390" y="1244" font-size="15" font-weight="600" fill="#fff">Center</text></a>
+<a href="../resource/place/new-building/"><title>New building of the museum</title><circle cx="760" cy="1020" r="60" fill="#3d6b4a" stroke="#fffdf9" stroke-width="2"/><text x="760" y="1007" font-size="15" font-weight="600" fill="#fff">New building</text><text x="760" y="1025" font-size="15" font-weight="600" fill="#fff">of the</text><text x="760" y="1044" font-size="15" font-weight="600" fill="#fff">museum</text></a>
+<a href="../resource/place/shusha/"><title>Shusha</title><circle cx="1650" cy="550" r="60" fill="#3d6b4a" stroke="#fffdf9" stroke-width="2"/><text x="1650" y="555" font-size="15" font-weight="600" fill="#fff">Shusha</text></a>
+<a href="../resource/event/ev-foundation/"><title>1967 foundation of the museum</title><circle cx="570" cy="615" r="60" fill="#6b3d73" stroke="#fffdf9" stroke-width="2"/><text x="570" y="602" font-size="15" font-weight="600" fill="#fff">1967</text><text x="570" y="620" font-size="15" font-weight="600" fill="#fff">foundation of</text><text x="570" y="639" font-size="15" font-weight="600" fill="#fff">the museum</text></a>
+<a href="../resource/event/ev-move-1992/"><title>1992 relocation of the collection</title><circle cx="390" cy="1005" r="60" fill="#6b3d73" stroke="#fffdf9" stroke-width="2"/><text x="390" y="992" font-size="15" font-weight="600" fill="#fff">1992</text><text x="390" y="1010" font-size="15" font-weight="600" fill="#fff">relocation of</text><text x="390" y="1029" font-size="15" font-weight="600" fill="#fff">the collection</text></a>
+<a href="../resource/event/ev-opening-2014/"><title>2014 opening of the new building</title><circle cx="575" cy="1110" r="60" fill="#6b3d73" stroke="#fffdf9" stroke-width="2"/><text x="575" y="1097" font-size="15" font-weight="600" fill="#fff">2014</text><text x="575" y="1115" font-size="15" font-weight="600" fill="#fff">opening of the</text><text x="575" y="1134" font-size="15" font-weight="600" fill="#fff">new building</text></a>
+<a href="../resource/event/ev-shusha-evacuation/"><title>1992 removal of 600 carpets</title><circle cx="1530" cy="970" r="60" fill="#6b3d73" stroke="#fffdf9" stroke-width="2"/><text x="1530" y="957" font-size="15" font-weight="600" fill="#fff">1992</text><text x="1530" y="975" font-size="15" font-weight="600" fill="#fff">removal of</text><text x="1530" y="994" font-size="15" font-weight="600" fill="#fff">600 carpets</text></a>
+<a href="../resource/work/wikipedia-page/"><title>Wikipedia article</title><circle cx="930" cy="540" r="48" fill="#6d625b" stroke="#fffdf9" stroke-width="2"/><text x="930" y="536" font-size="13.5" font-weight="600" fill="#fff">Wikipedia</text><text x="930" y="553" font-size="13.5" font-weight="600" fill="#fff">article</text></a>
+<a href="../resource/bibl/b55/"><title>Mozaffari &amp; Barry (2022)</title><circle cx="1200" cy="160" r="48" fill="#6d625b" stroke="#fffdf9" stroke-width="2"/><text x="1200" y="148" font-size="13.5" font-weight="600" fill="#fff">Mozaffari</text><text x="1200" y="165" font-size="13.5" font-weight="600" fill="#fff">&amp; Barry</text><text x="1200" y="181" font-size="13.5" font-weight="600" fill="#fff">(2022)</text></a>
+<a href="http://www.wikidata.org/entity/Q110319947"><title>UNESCO list of Intangible Heritage</title><circle cx="270" cy="340" r="52" fill="#fffdf9" stroke="#b0441b" stroke-width="2" stroke-dasharray="6 4"/><text x="270" y="328" font-size="13.5" font-weight="600" fill="#b0441b">UNESCO list</text><text x="270" y="345" font-size="13.5" font-weight="600" fill="#b0441b">of Intangible</text><text x="270" y="361" font-size="13.5" font-weight="600" fill="#b0441b">Heritage</text></a>
+<a href="http://www.wikidata.org/entity/Q344569"><title>Old City of Baku</title><circle cx="170" cy="850" r="52" fill="#fffdf9" stroke="#b0441b" stroke-width="2" stroke-dasharray="6 4"/><text x="170" y="846" font-size="13.5" font-weight="600" fill="#b0441b">Old City</text><text x="170" y="863" font-size="13.5" font-weight="600" fill="#b0441b">of Baku</text></a>
+<a href="http://www.wikidata.org/entity/Q9259"><title>World Heritage Site</title><circle cx="170" cy="1070" r="52" fill="#fffdf9" stroke="#b0441b" stroke-width="2" stroke-dasharray="6 4"/><text x="170" y="1058" font-size="13.5" font-weight="600" fill="#b0441b">World</text><text x="170" y="1075" font-size="13.5" font-weight="600" fill="#b0441b">Heritage</text><text x="170" y="1091" font-size="13.5" font-weight="600" fill="#b0441b">Site</text></a>
+<a href="http://www.wikidata.org/entity/Q2621289"><title>Battle of Shusha</title><circle cx="1725" cy="1130" r="52" fill="#fffdf9" stroke="#b0441b" stroke-width="2" stroke-dasharray="6 4"/><text x="1725" y="1126" font-size="13.5" font-weight="600" fill="#b0441b">Battle</text><text x="1725" y="1143" font-size="13.5" font-weight="600" fill="#b0441b">of Shusha</text></a>
+<line x1="30" y1="1412" x2="1870" y2="1412" stroke="#d9cbb5"/>
+<circle cx="60" cy="1450" r="11" fill="#5a0f1c" stroke="#5a0f1c" stroke-width="1.6"/><text x="79" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Museum</text>
+<circle cx="166.4" cy="1450" r="11" fill="#9b2335" stroke="#9b2335" stroke-width="1.6"/><text x="185.4" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Person</text>
+<circle cx="272.8" cy="1450" r="11" fill="#24406b" stroke="#24406b" stroke-width="1.6"/><text x="291.8" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Organisation</text>
+<circle cx="429.6" cy="1450" r="11" fill="#3d6b4a" stroke="#3d6b4a" stroke-width="1.6"/><text x="448.6" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Place</text>
+<circle cx="527.6" cy="1450" r="11" fill="#6b3d73" stroke="#6b3d73" stroke-width="1.6"/><text x="546.6" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Event</text>
+<circle cx="625.6" cy="1450" r="11" fill="#a56a0c" stroke="#a56a0c" stroke-width="1.6"/><text x="644.6" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Cultural object</text>
+<circle cx="807.6" cy="1450" r="11" fill="#1f6e73" stroke="#1f6e73" stroke-width="1.6"/><text x="826.6" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Concept</text>
+<circle cx="922.4000000000001" cy="1450" r="11" fill="#6d625b" stroke="#6d625b" stroke-width="1.6"/><text x="941.4000000000001" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Source</text>
+<circle cx="1028.8000000000002" cy="1450" r="11" fill="#e4eaf3" stroke="#24406b" stroke-width="1.6"/><text x="1047.8000000000002" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Authority record</text>
+<circle cx="1219.2000000000003" cy="1450" r="11" fill="#fffdf9" stroke="#a89c90" stroke-width="1.6"/><text x="1238.2000000000003" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Attribute</text>
+<circle cx="1350.8000000000002" cy="1450" r="11" fill="#fffdf9" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/><text x="1369.8000000000002" y="1455" font-size="15" text-anchor="start" fill="#2a2320">Indirect relation (not in the page, from other sources)</text>
 </svg>

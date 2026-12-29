@@ -17,7 +17,7 @@ Starting from the English Wikipedia page [Azerbaijan Carpet Museum](https://en.w
 | `knowledge-representation.html` | E/R model, URI production, items description, TEI encoding, RDF production |
 | `contacts.html` | contacts |
 | `source/wikitext.txt` | source of the Wikipedia page |
-| `models/theoretical-model.svg` | theoretical model (mind map) |
+| `models/theoretical-model.svg` | theoretical model (entities as circles) |
 | `models/conceptual-model-graffoo.svg` | conceptual model (Graffoo) |
 | `models/er-model.svg` | E/R model (Chen notation) |
 | `tei/carpet-museum.xml` | TEI document: text, annotated entities, standOff descriptions reconciled with authority files, relations |

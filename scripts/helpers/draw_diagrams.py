@@ -1,6 +1,6 @@
-"""Helper: draw the two diagrams of the project as SVG.
+"""Helper: draw the three diagrams of the project as SVG.
 
-* models/theoretical-model.svg      – mind map of the theoretical model (natural language)
+* models/theoretical-model.svg      – the theoretical model in natural language, drawn with circles
 * models/conceptual-model-graffoo.svg – the conceptual model in Graffoo notation
 * models/er-model.svg               – the E/R model (Chen notation)
 
@@ -22,139 +22,184 @@ def text_width(s, size=11, mono=False):
 
 
 # =====================================================================
-# 1. Theoretical model: mind map
+# 1. Theoretical model: circles
 # =====================================================================
-COLORS = {"people": "#9b2335", "concepts": "#1f6e73", "orgs": "#24406b", "places": "#3d6b4a",
-          "events": "#6b3d73", "objects": "#b07512", "sources": "#6d625b", "legend": "#2a2320"}
+COLORS = {"museum": "#5a0f1c", "person": "#9b2335", "org": "#24406b", "place": "#3d6b4a", "event": "#6b3d73",
+          "object": "#a56a0c", "concept": "#1f6e73", "source": "#6d625b"}
+RADIUS = {"museum": 96, "source": 48, "indirect": 52, "auth": 34, "attr": 34}  # the entities: 60
 
-# (title, color key, x, y, items); item = (name, relation, authority, indirect)
-PANELS = [
-    ("People", "people", 20, 20, [
-        ("Latif Karimov", "the collection is named after him; author of the classification", "wd:Q4219598 · VIAF 39812506 · LC n84159852", "born in Shusha (1906), died in Baku (1991)"),
-        ("Franz Janz", "Austrian architect of the new building (2014)", "wd:Q117751882", None),
-    ]),
-    ("Concepts", "concepts", 580, 20, [
-        ("Azerbaijani carpet", "main subject of the museum", "wd:Q186413 · AAT 300244674", None),
-        ("Karabakh group", "a group of Karimov's classification of carpets", "wd:Q5114646", "the classification is criticised by Mozaffari & Barry (2022)"),
-        ("Azerbaijani carpet weaving", "the tradition the museum preserves", "wd:Q4203998", "UNESCO Intangible Cultural Heritage (2010)"),
-    ]),
-    ("Organisations", "orgs", 1140, 20, [
-        ("Shusha Museum of History", "its 600 carpets were moved to Baku in 1992", "wd:Q12130612", None),
-    ]),
-    ("Places", "places", 20, 330, [
-        ("Baku", "city of the museum", "wd:Q9248 · GeoNames 587081 · LC n79110308", None),
-        ("Juma Mosque", "first seat of the museum (1967–1992)", "wd:Q4160569", "in the Old City, a UNESCO World Heritage Site"),
-        ("Baku Museum Center", "second seat (1992–2014), former Lenin Museum", "wd:Q14942756", None),
-        ("New building", "seat since 2014, shaped like a rolled carpet", "local entity", None),
-        ("Shusha", "birthplace of Karimov; city of the Shusha museum", "wd:Q158903 · GeoNames 147105", None),
-    ]),
-    ("Events", "events", 1140, 330, [
-        ("1967 · foundation", "the museum is founded in the Juma Mosque", "", None),
-        ("1992 · relocation", "the collection moves to the Museum Center", "", None),
-        ("1992 · carpets removed from Shusha", "600 carpets brought to Baku", "", "before the Battle of Shusha, wd:Q2621289"),
-        ("2014 · opening of the new building", "26 August 2014", "", None),
-    ]),
-    ("Sources (not counted as entities)", "sources", 20, 650, [
-        ("Wikipedia article", "rev. 1378031691 (2 Oct 2026); cites 55 sources", "en.wikipedia.org/wiki/Azerbaijan_Carpet_Museum", None),
-        ("Mozaffari & Barry (2022)", "peer-reviewed study quoted in the article", "DOI 10.1080/13527258.2021.1993965", None),
-    ]),
-    ("Cultural objects", "objects", 580, 650, [
-        ("The collection", "more than 10,000 items, named after Karimov", "local entity", None),
-        ("Carpets of the Shusha museum", "about 600 carpets, now kept in Baku", "local entity", None),
-        ("Ajdahali (Dragon) carpet", "Karabakh, late 17th c. – donated in 2013", "local entity", None),
-        ("Lampa carpet", "woven in Shusha in the 1930s – exhibited in 2022", "local entity", None),
-    ]),
+# id -> (lines, x, y, kind, page of the entity or link)
+BUBBLES = {
+    "ancm": (["Azerbaijan", "National Carpet", "Museum"], 880, 760, "museum", "organization/ancm"),
+    "azerbaijani-carpet": (["Azerbaijani", "carpet"], 760, 420, "concept", "concept/azerbaijani-carpet"),
+    "carpet-weaving": (["Azerbaijani", "carpet", "weaving"], 500, 460, "concept", "concept/carpet-weaving"),
+    "grp-karabakh": (["Karabakh", "group"], 1010, 280, "concept", "concept/grp-karabakh"),
+    "karimov": (["Latif", "Karimov"], 1370, 390, "person", "person/karimov"),
+    "janz": (["Franz Janz", "architect"], 565, 875, "person", "person/janz"),
+    "shusha-museum": (["Shusha", "Museum", "of History"], 1720, 800, "org", "organization/shusha-museum"),
+    "ancm-collection": (["The museum", "collection"], 1215, 720, "object", "object/ancm-collection"),
+    "ajdahali": (["Ajdahali", "(Dragon)", "carpet"], 1130, 495, "object", "object/ajdahali"),
+    "lampa": (["Lampa", "carpet"], 1485, 700, "object", "object/lampa"),
+    "shusha-carpets": (["Carpets of", "the Shusha", "museum"], 1250, 940, "object", "object/shusha-carpets"),
+    "baku": (["Baku"], 1000, 1230, "place", "place/baku"),
+    "juma-mosque": (["Juma", "Mosque"], 390, 790, "place", "place/juma-mosque"),
+    "museum-center": (["Baku", "Museum", "Center"], 390, 1220, "place", "place/museum-center"),
+    "new-building": (["New building", "of the", "museum"], 760, 1020, "place", "place/new-building"),
+    "shusha": (["Shusha"], 1650, 550, "place", "place/shusha"),
+    "ev-foundation": (["1967", "foundation of", "the museum"], 570, 615, "event", "event/ev-foundation"),
+    "ev-move-1992": (["1992", "relocation of", "the collection"], 390, 1005, "event", "event/ev-move-1992"),
+    "ev-opening-2014": (["2014", "opening of the", "new building"], 575, 1110, "event", "event/ev-opening-2014"),
+    "ev-shusha-evacuation": (["1992", "removal of", "600 carpets"], 1530, 970, "event", "event/ev-shusha-evacuation"),
+    "page": (["Wikipedia", "article"], 930, 540, "source", "work/wikipedia-page"),
+    "b55": (["Mozaffari", "& Barry", "(2022)"], 1200, 160, "source", "bibl/b55"),
+    "ich": (["UNESCO list", "of Intangible", "Heritage"], 270, 340, "indirect", "http://www.wikidata.org/entity/Q110319947"),
+    "old-city": (["Old City", "of Baku"], 170, 850, "indirect", "http://www.wikidata.org/entity/Q344569"),
+    "whs": (["World", "Heritage", "Site"], 170, 1070, "indirect", "http://www.wikidata.org/entity/Q9259"),
+    "battle": (["Battle", "of Shusha"], 1725, 1130, "indirect", "http://www.wikidata.org/entity/Q2621289"),
+}
+
+# (from, to, relation in natural language, position of the label along the line)
+RELATIONS = [
+    ("ancm", "azerbaijani-carpet", "is about", .5), ("ancm", "carpet-weaving", "is about", .55),
+    ("ancm", "ancm-collection", "keeps", .5), ("ancm", "new-building", "is located in", .72),
+    ("ancm-collection", "karimov", "is named after", .27),
+    ("grp-karabakh", "azerbaijani-carpet", "is a group of", .5),
+    ("ajdahali", "grp-karabakh", "belongs to", .5), ("ajdahali", "ancm-collection", "is part of", .5),
+    ("lampa", "ancm-collection", "is part of", .5), ("lampa", "shusha", "was woven in", .5),
+    ("karimov", "shusha", "was born in", .5),
+    ("shusha-carpets", "ancm", "are kept by", .5),
+    ("ev-foundation", "ancm", "founded", .5), ("ev-foundation", "juma-mosque", "took place in", .5),
+    ("ev-move-1992", "juma-mosque", "from", .5), ("ev-move-1992", "museum-center", "to", .5),
+    ("ev-opening-2014", "museum-center", "from", .5), ("ev-opening-2014", "new-building", "to", .5),
+    ("new-building", "janz", "was designed by", .5), ("new-building", "baku", "is in", .5),
+    ("museum-center", "baku", "is in", .5),
+    ("ev-shusha-evacuation", "shusha-carpets", "moved", .5), ("ev-shusha-evacuation", "shusha", "from", .5),
+    ("ev-shusha-evacuation", "baku", "to", .5), ("ev-shusha-evacuation", "shusha-museum", "carried out by", .5),
+    ("page", "ancm", "describes", .5), ("page", "b55", "quotes", .74),
+    ("b55", "karimov", "discusses his\nclassification", .4),
+    ("carpet-weaving", "ich", "is on, since 2010", .5),
+    ("juma-mosque", "old-city", "stands in", .5), ("old-city", "whs", "is a", .5),
+    ("ev-shusha-evacuation", "battle", "happened before", .5),
 ]
 
-PANEL_W = 520
-CENTER = (840, 500)
+# relations between two entities of the page that the page itself does not state
+INDIRECT = {("karimov", "shusha")}
+
+WD, LC = "http://www.wikidata.org/entity/", "http://id.loc.gov/authorities/names/"
+# small circles around an entity: (entity, angle, lines, link); no link = a fact about the entity
+SATELLITES = [
+    ("ancm", 135, ["Wikidata", "Q1136822"], WD + "Q1136822"), ("ancm", 162, ["VIAF", "299708668"], "http://viaf.org/viaf/299708668"),
+    ("ancm", 189, ["LC no20130", "50084"], LC + "no2013050084"),
+    ("azerbaijani-carpet", 230, ["Wikidata", "Q186413"], WD + "Q186413"),
+    ("azerbaijani-carpet", 275, ["Getty AAT", "300244674"], "http://vocab.getty.edu/aat/300244674"),
+    ("carpet-weaving", 160, ["Wikidata", "Q4203998"], WD + "Q4203998"),
+    ("grp-karabakh", 250, ["Wikidata", "Q5114646"], WD + "Q5114646"),
+    ("karimov", 272, ["Wikidata", "Q4219598"], WD + "Q4219598"), ("karimov", 309, ["VIAF", "39812506"], "http://viaf.org/viaf/39812506"),
+    ("karimov", 346, ["LC", "n84159852"], LC + "n84159852"), ("karimov", 74, ["GND", "104346965"], "https://d-nb.info/gnd/104346965"),
+    ("karimov", 165, ["died in", "Baku, 1991"], None),
+    ("janz", 250, ["Wikidata", "Q117751882"], WD + "Q117751882"),
+    ("shusha-museum", 20, ["Wikidata", "Q12130612"], WD + "Q12130612"),
+    ("ancm-collection", 95, ["10,000+", "items"], None), ("ajdahali", 20, ["late 17th", "century"], None),
+    ("lampa", 90, ["1930s"], None),
+    ("baku", 18, ["Wikidata", "Q9248"], WD + "Q9248"), ("baku", 56, ["GeoNames", "587081"], "https://sws.geonames.org/587081/"),
+    ("baku", 94, ["LC", "n79110308"], LC + "n79110308"), ("baku", 132, ["GND", "4080246-2"], "https://d-nb.info/gnd/4080246-2"),
+    ("juma-mosque", 240, ["Wikidata", "Q4160569"], WD + "Q4160569"),
+    ("museum-center", 180, ["Wikidata", "Q14942756"], WD + "Q14942756"), ("museum-center", 135, ["former", "Lenin", "Museum"], None),
+    ("new-building", 90, ["shaped like", "a carpet"], None),
+    ("shusha", 266, ["Wikidata", "Q158903"], WD + "Q158903"), ("shusha", 304, ["GeoNames", "147105"], "https://sws.geonames.org/147105/"),
+    ("shusha", 342, ["LC", "n87876123"], LC + "n87876123"),
+    ("page", 262, ["cites 55", "sources"], None), ("b55", 200, ["DOI", "…1993965"], "https://doi.org/10.1080/13527258.2021.1993965"),
+]
 
 
-def layout_items(x, y, items):
-    """Return the SVG of the items of a panel and the y where the panel ends."""
-    parts, cy = [], y + 62
-    for name, rel, auth, indirect in items:
-        parts.append(f'<circle cx="{x + 18}" cy="{cy - 5}" r="4" fill="COLOR"/>')
-        parts.append(f'<text x="{x + 30}" y="{cy}" class="name">{escape(name)}</text>')
-        parts.append(f'<text x="{x + 30}" y="{cy + 16}" class="rel">{escape(rel)}</text>')
-        last = cy + 16
-        if auth:
-            fits = text_width(auth, 11, True) + text_width(name, 14) + 70 < PANEL_W
-            if fits:
-                parts.append(f'<text x="{x + PANEL_W - 14}" y="{cy}" class="auth" text-anchor="end">{escape(auth)}</text>')
-            else:
-                last += 15
-                parts.append(f'<text x="{x + 30}" y="{last}" class="auth">{escape(auth)}</text>')
-        if indirect:
-            last += 17
-            parts.append(f'<line x1="{x + 30}" y1="{last - 4}" x2="{x + 52}" y2="{last - 4}" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>')
-            parts.append(f'<text x="{x + 58}" y="{last}" class="ind">{escape(indirect)}</text>')
-        cy = last + 24
-    return parts, cy - 8
+def bubble_check(circles, edges, labels):
+    """Warn about circles, lines and labels that touch each other."""
+    for i, (a, xa, ya, ra) in enumerate(circles):
+        for b, xb, yb, rb in circles[i + 1:]:
+            if math.hypot(xa - xb, ya - yb) < ra + rb + 4:
+                print(f"  overlap: circle {a} / {b}")
+    for a, b, x1, y1, x2, y2 in edges:
+        for c, x, y, r in circles:
+            t = max(0, min(1, ((x - x1) * (x2 - x1) + (y - y1) * (y2 - y1)) / ((x2 - x1) ** 2 + (y2 - y1) ** 2)))
+            if c not in (a, b) and math.hypot(x - x1 - t * (x2 - x1), y - y1 - t * (y2 - y1)) < r + 3:
+                print(f"  overlap: line {a} -> {b} / circle {c}")
+    for i, (n, x, y, w) in enumerate(labels):
+        for c, cx, cy, r in circles:
+            if math.hypot(max(abs(cx - x) - w / 2, 0), max(abs(cy - y) - 11, 0)) < r:
+                print(f"  overlap: label {n!r} / circle {c}")
+        for m, x2, y2, w2 in labels[i + 1:]:
+            if abs(x - x2) < (w + w2) / 2 and abs(y - y2) < 22:
+                print(f"  overlap: label {n!r} / label {m!r}")
 
 
-def draw_mindmap():
-    W, H = 1680, 890
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="{FONT}">',
-           "<style>.name{font-size:14px;font-weight:700;fill:#2a2320}.rel{font-size:12.5px;fill:#5b514b}"
-           ".auth{font-size:11px;fill:#7a6e66;font-family:" + MONO + "}.ind{font-size:12px;fill:#b0441b;font-style:italic}"
-           ".edge{font-size:13px;font-style:italic;fill:#2a2320}</style>",
+def draw_theoretical():
+    W, H, TOP = 1900, 1490, 60
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {TOP} {W} {H - TOP}" width="{W}" height="{H - TOP}" font-family="{FONT}" text-anchor="middle">',
+           '<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b514b"/></marker>'
+           '<marker id="arr-ind" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b0441b"/></marker></defs>',
+           "<style>a:hover circle{stroke:#d8b679;stroke-width:5}</style>",
            f'<rect width="{W}" height="{H}" fill="#faf6ef"/>']
-    anchors = {}
-    body = []
-    for title, key, x, y, items in PANELS:
-        color = COLORS[key]
-        parts, end = layout_items(x, y, items)
-        h = end - y
-        anchors[key] = (x, y, PANEL_W, h)
-        print(f"  panel {title!r}: y {y}–{end}")
-        body.append(f'<rect x="{x}" y="{y}" width="{PANEL_W}" height="{h}" rx="12" fill="#fffdf9" stroke="{color}" stroke-width="2"/>')
-        body.append(f'<path d="M{x} {y + 12} a12 12 0 0 1 12 -12 h{PANEL_W - 24} a12 12 0 0 1 12 12 v26 h-{PANEL_W} z" fill="{color}"/>')
-        body.append(f'<text x="{x + 16}" y="{y + 26}" font-size="16" font-weight="700" fill="#fff">{escape(title)}</text>')
-        body += [p.replace("COLOR", color) for p in parts]
-    # connectors from the centre
-    cx, cyc = CENTER
-    links = [("people", "named after · designed by"), ("concepts", "is about"),
-             ("orgs", "keeps the carpets of"), ("places", "located in"),
-             ("events", "founded · moved"), ("sources", "is described by"), ("objects", "keeps")]
-    edges, edge_labels = [], []
-    for key, label in links:
-        x, y, w, h = anchors[key]
-        tx = min(max(cx, x), x + w)
-        ty = min(max(cyc, y), y + h)
-        if key == "concepts":
-            tx, ty = x + w / 2, y + h
-        if key == "objects":
-            tx, ty = x + w / 2, y
-        dx, dy = tx - cx, ty - cyc
-        rx, ry = 210, 86
-        t = 1 / math.sqrt((dx / rx) ** 2 + (dy / ry) ** 2)
-        sx, sy = cx + dx * t, cyc + dy * t
-        edges.append(f'<line x1="{sx:.0f}" y1="{sy:.0f}" x2="{tx:.0f}" y2="{ty:.0f}" stroke="{COLORS[key]}" stroke-width="3"/>')
-        edges.append(f'<circle cx="{tx:.0f}" cy="{ty:.0f}" r="5" fill="{COLORS[key]}"/>')
-        mx, my = (sx + tx) / 2, (sy + ty) / 2
-        tw = text_width(label, 13) + 16
-        edge_labels.append(f'<rect x="{mx - tw / 2:.0f}" y="{my - 12:.0f}" width="{tw:.0f}" height="22" rx="11" fill="#fff" stroke="{COLORS[key]}"/>')
-        edge_labels.append(f'<text x="{mx:.0f}" y="{my + 4:.0f}" text-anchor="middle" class="edge">{escape(label)}</text>')
-    centre = [f'<ellipse cx="{cx}" cy="{cyc}" rx="210" ry="86" fill="#9b2335" stroke="#c98a1b" stroke-width="5"/>',
-              f'<text x="{cx}" y="{cyc - 18}" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Azerbaijan National</text>',
-              f'<text x="{cx}" y="{cyc + 10}" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Carpet Museum</text>',
-              f'<text x="{cx}" y="{cyc + 32}" text-anchor="middle" font-size="13" font-style="italic" fill="#fbefd6">Azərbaycan Milli Xalça Muzeyi · Baku · 1967</text>',
-              f'<text x="{cx}" y="{cyc + 52}" text-anchor="middle" font-size="11" fill="#fbefd6" font-family="{MONO}">wd:Q1136822 · VIAF 299708668 · LC no2013050084</text>']
-    # legend
-    lx, ly = 1140, 650
-    legend = [f'<rect x="{lx}" y="{ly}" width="{PANEL_W}" height="200" rx="12" fill="#fffdf9" stroke="#2a2320" stroke-dasharray="5 4"/>',
-              f'<text x="{lx + 16}" y="{ly + 30}" font-size="16" font-weight="700" fill="#2a2320">Legend</text>',
-              f'<line x1="{lx + 18}" y1="{ly + 56}" x2="{lx + 60}" y2="{ly + 56}" stroke="#9b2335" stroke-width="3"/>',
-              f'<text x="{lx + 72}" y="{ly + 61}" class="rel">relation stated in the Wikipedia page</text>',
-              f'<line x1="{lx + 18}" y1="{ly + 86}" x2="{lx + 60}" y2="{ly + 86}" stroke="#b0441b" stroke-width="1.6" stroke-dasharray="4 3"/>',
-              f'<text x="{lx + 72}" y="{ly + 91}" class="ind">indirect relation (from other sources)</text>',
-              f'<text x="{lx + 18}" y="{ly + 121}" class="auth">wd: VIAF LC AAT GeoNames</text>',
-              f'<text x="{lx + 260}" y="{ly + 121}" class="rel">authority files used for reconciliation</text>',
-              f'<text x="{lx + 18}" y="{ly + 151}" class="rel">“local entities” have no authority record:</text>',
-              f'<text x="{lx + 18}" y="{ly + 169}" class="rel">they are identified only by the project URIs.</text>']
-    out += edges + body + centre + edge_labels + legend + ["</svg>"]
-    (OUT / "theoretical-model.svg").write_text("\n".join(out), encoding="utf-8")
+
+    def circle(lines, x, y, r, fill, stroke, color, size, link=None, dash="", bold=600, sw=2):
+        step = size * 1.22
+        top = y - step * (len(lines) - 1) / 2 + size * .35
+        svg = f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"' + (f' stroke-dasharray="{dash}"' if dash else "") + "/>"
+        svg += "".join(f'<text x="{x:.0f}" y="{top + i * step:.0f}" font-size="{size}" font-weight="{bold}" fill="{color}">{escape(l)}</text>' for i, l in enumerate(lines))
+        if link:
+            href = link if link.startswith("http") else f"../resource/{link}/"
+            return f'<a href="{escape(href)}"><title>{escape(" ".join(lines))}</title>{svg}</a>'
+        return svg
+
+    lines_svg, labels_svg, sats_svg, nodes_svg, circles, edges, labels = [], [], [], [], [], [], []
+    for n, (text, x, y, kind, link) in BUBBLES.items():
+        r = RADIUS.get(kind, 60)
+        circles.append((n, x, y, r))
+        if kind == "indirect":
+            nodes_svg.append(circle(text, x, y, r, "#fffdf9", "#b0441b", "#b0441b", 13.5, link, "6 4"))
+        elif kind == "museum":
+            nodes_svg.append(circle(text, x, y, r, COLORS[kind], "#d8b679", "#fff", 20, link, sw=5))
+        else:
+            nodes_svg.append(circle(text, x, y, r, COLORS[kind], "#fffdf9", "#fff", 13.5 if kind == "source" else 15, link))
+    for n, angle, text, link in SATELLITES:
+        _, x, y, kind, _ = BUBBLES[n]
+        r, rs = RADIUS.get(kind, 60), RADIUS["auth"]
+        d = r + rs + (30 if kind == "museum" else 20)
+        sx, sy = x + d * math.cos(math.radians(angle)), y + d * math.sin(math.radians(angle))
+        circles.append((f"{n} {text[0]}", sx, sy, rs))
+        lines_svg.append(f'<line x1="{x}" y1="{y}" x2="{sx:.0f}" y2="{sy:.0f}" stroke="#a89c90" stroke-width="1.4"' + (' stroke-dasharray="4 3"' if link else "") + "/>")
+        sats_svg.append(circle(text, sx, sy, rs, "#e4eaf3" if link else "#fffdf9", "#24406b" if link else "#a89c90", "#24406b" if link else "#2a2320", 10.5, link, sw=1.4))
+    for a, b, label, t in RELATIONS:
+        (_, x1, y1, ka, _), (_, x2, y2, kb, _) = BUBBLES[a], BUBBLES[b]
+        d = math.hypot(x2 - x1, y2 - y1)
+        ux, uy = (x2 - x1) / d, (y2 - y1) / d
+        ra, rb = RADIUS.get(ka, 60), RADIUS.get(kb, 60) + 4
+        sx, sy, ex, ey = x1 + ux * ra, y1 + uy * ra, x2 - ux * rb, y2 - uy * rb
+        ind = kb == "indirect" or (a, b) in INDIRECT
+        color = "#b0441b" if ind else "#5b514b"
+        lines_svg.append(f'<line x1="{sx:.0f}" y1="{sy:.0f}" x2="{ex:.0f}" y2="{ey:.0f}" stroke="{color}" stroke-width="2"' + (' stroke-dasharray="7 5"' if ind else "") + f' marker-end="url(#arr{"-ind" if ind else ""})"/>')
+        edges.append((a, b, sx, sy, ex, ey))
+        for i, row in enumerate(label.split("\n")):
+            lx, w = sx + (ex - sx) * t, text_width(row, 13.5) + 8
+            ly = sy + (ey - sy) * t + 18 * i - 9 * label.count("\n")
+            if i == 0:
+                labels.append((label, lx, ly, w))
+            labels_svg.append(f'<rect x="{lx - w / 2:.0f}" y="{ly - 10:.0f}" width="{w:.0f}" height="20" rx="4" fill="#faf6ef"/>'
+                              f'<text x="{lx:.0f}" y="{ly + 4.5:.0f}" font-size="13.5" font-style="italic" fill="{color}">{escape(row)}</text>')
+    bubble_check(circles, edges, labels)
+    # legend: a strip at the bottom
+    y, x = 1450, 60
+    legend = [f'<line x1="30" y1="1412" x2="{W - 30}" y2="1412" stroke="#d9cbb5"/>']
+    keys = [("museum", COLORS["museum"], "", "Museum"), ("person", COLORS["person"], "", "Person"), ("org", COLORS["org"], "", "Organisation"),
+            ("place", COLORS["place"], "", "Place"), ("event", COLORS["event"], "", "Event"), ("object", COLORS["object"], "", "Cultural object"),
+            ("concept", COLORS["concept"], "", "Concept"), ("source", COLORS["source"], "", "Source"), ("auth", "#e4eaf3", "#24406b", "Authority record"),
+            ("attr", "#fffdf9", "#a89c90", "Attribute"), ("ind", "#fffdf9", "#b0441b", "Indirect relation (not in the page, from other sources)")]
+    for key, fill, stroke, name in keys:
+        dash = ' stroke-dasharray="4 3"' if key == "ind" else ""
+        legend.append(f'<circle cx="{x}" cy="{y}" r="11" fill="{fill}" stroke="{stroke or fill}" stroke-width="1.6"{dash}/>'
+                      f'<text x="{x + 19}" y="{y + 5}" font-size="15" text-anchor="start" fill="#2a2320">{escape(name)}</text>')
+        x += text_width(name, 15) + 56
+    print(f"  legend ends at {x:.0f} of {W}")
+    (OUT / "theoretical-model.svg").write_text("\n".join(out + lines_svg + labels_svg + sats_svg + nodes_svg + legend + ["</svg>"]), encoding="utf-8")
 
 
 # =====================================================================
@@ -468,7 +513,7 @@ def draw_er():
 
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
-    draw_mindmap()
+    draw_theoretical()
     draw_graffoo()
     draw_er()
     print("diagrams written to", OUT)
