@@ -55,7 +55,6 @@ BUBBLES = {
     "ich": (["UNESCO list", "of Intangible", "Heritage"], 270, 340, "indirect", "http://www.wikidata.org/entity/Q110319947"),
     "old-city": (["Old City", "of Baku"], 170, 850, "indirect", "http://www.wikidata.org/entity/Q344569"),
     "whs": (["World", "Heritage", "Site"], 170, 1070, "indirect", "http://www.wikidata.org/entity/Q9259"),
-    "battle": (["Battle", "of Shusha"], 1725, 1130, "indirect", "http://www.wikidata.org/entity/Q2621289"),
 }
 
 # (from, to, relation in natural language, position of the label along the line)
@@ -79,7 +78,6 @@ RELATIONS = [
     ("b55", "karimov", "discusses his\nclassification", .4),
     ("carpet-weaving", "ich", "is on, since 2010", .5),
     ("juma-mosque", "old-city", "stands in", .5), ("old-city", "whs", "is a", .5),
-    ("ev-shusha-evacuation", "battle", "happened before", .5),
 ]
 
 # relations between two entities of the page that the page itself does not state
