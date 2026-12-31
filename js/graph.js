@@ -141,7 +141,7 @@
   function fit() {
     if (!nodes.length) return;
     let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
-    nodes.forEach(n => { x0 = Math.min(x0, n.x); y0 = Math.min(y0, n.y); x1 = Math.max(x1, n.x + 150); y1 = Math.max(y1, n.y); });
+    nodes.forEach(n => { x0 = Math.min(x0, n.x); y0 = Math.min(y0, n.y); x1 = Math.max(x1, n.x + (n.labelW || 20)); y1 = Math.max(y1, n.y); });
     const pad = 30, w = W(), h = H();
     scale = Math.min(1.4, Math.max(0.3, Math.min((w - 2 * pad) / (x1 - x0 || 1), (h - 2 * pad) / (y1 - y0 || 1))));
     tx = (w - (x0 + x1) * scale) / 2; ty = (h - (y0 + y1) * scale) / 2;
@@ -235,6 +235,23 @@
   finder.addEventListener('change', () => select(byId[finder.value] || null));
   showSources.addEventListener('change', build);
   resetBtn.addEventListener('click', () => { place(); select(null); settle(); });
+
+  // full screen: the tools, the graph and the panel fill the window, and the screen where the browser allows it
+  const full = document.getElementById('kg-full'), fullBtn = document.getElementById('kg-fullscreen');
+  function setFull(on) {
+    if (full.classList.contains('is-full') === on) return;
+    full.classList.toggle('is-full', on);
+    document.documentElement.classList.toggle('kg-locked', on);
+    fullBtn.textContent = on ? 'Exit full screen' : 'Full screen';
+    if (on && full.requestFullscreen) full.requestFullscreen().catch(() => {});
+    if (!on && document.fullscreenElement) document.exitFullscreen();
+    if (!on) full.scrollIntoView({ block: 'start', behavior: 'instant' });
+    requestAnimationFrame(fit);
+  }
+  fullBtn.addEventListener('click', () => setFull(!full.classList.contains('is-full')));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setFull(false); });
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) setFull(false); });
+  window.addEventListener('resize', () => { if (full.classList.contains('is-full')) requestAnimationFrame(fit); });
 
   fetch('output/graph.json').then(r => r.json()).then(data => {
     all = data;

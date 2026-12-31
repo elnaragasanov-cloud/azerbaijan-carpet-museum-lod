@@ -506,6 +506,11 @@
         <a href="https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng"><code>tei_all.rng</code></a> (checked with <code>lxml</code>).</p>
       <p class="note">The bibliography was extracted from the citation templates of the Wikipedia source by a helper script
         (<a href="scripts/helpers/build_listbibl.py">build_listbibl.py</a>) so that the 55 references are complete and consistent; ids <code>b01–b55</code> follow the order of first citation.</p>
+      <details class="file-view" data-src="tei/carpet-museum.xml">
+        <summary>Show the complete TEI file</summary>
+        <p class="file-bar"><code>tei/carpet-museum.xml</code> <span class="file-lines"></span> <a class="csv" href="tei/carpet-museum.xml" download>Download</a></p>
+        <pre tabindex="0">Loading…</pre>
+      </details>
     </section>
 
     <section id="html">
@@ -557,6 +562,11 @@
         <a class="btn ghost" href="output/carpet-museum.jsonld">JSON-LD</a>
         <a class="btn ghost" href="output/carpet-museum.rdf">RDF/XML</a>
       </div>
+      <details class="file-view" data-src="output/carpet-museum.ttl">
+        <summary>Show the complete Turtle file</summary>
+        <p class="file-bar"><code>output/carpet-museum.ttl</code> <span class="file-lines"></span> <a class="csv" href="output/carpet-museum.ttl" download>Download</a></p>
+        <pre tabindex="0">Loading…</pre>
+      </details>
 <pre><span class="t">res:object/ajdahali</span> a <span class="k">crm:E22_Human-Made_Object</span>, <span class="k">edm:ProvidedCHO</span> ;
     <span class="k">dcterms:title</span> <span class="s">"Ajdahali (Dragon) carpet"@en</span> ;
     <span class="k">dcterms:type</span> <span class="t">res:concept/grp-karabakh</span>, <span class="t">res:concept/azerbaijani-carpet</span> ;
@@ -635,10 +645,12 @@
         (the property is shown when a node is selected). By default the graph shows the 20 entities and the resources created by the transformation
         (acquisitions, time-spans, the concept schemes and the Wikipedia page); the 55 sources of the page and their authors can be added.
         Click a node to see its relations and to open the page of its URI.</p>
+      <div class="kg-full" id="kg-full">
       <div class="kg-tools">
         <select id="kg-find" aria-label="Find an entity in the graph"></select>
         <label><input type="checkbox" id="kg-sources"> Show the sources and their authors</label>
         <button type="button" class="chip" id="kg-reset">Reset the layout</button>
+        <button type="button" class="chip" id="kg-fullscreen">Full screen</button>
         <div class="kg-legend" id="kg-legend"></div>
       </div>
       <div class="kg" id="kg">
@@ -648,26 +660,28 @@
         </div>
         <aside class="kg-panel" aria-live="polite"></aside>
       </div>
+      </div>
       <p class="note">Data: <a href="output/graph.json">output/graph.json</a>, generated from the Turtle file by <code>scripts/build_resources.py</code>.</p>
     </section>
 
     <section id="files">
       <p class="section-kicker">08 — Files</p>
       <h2>Files and reproducibility</h2>
+      <p>Click a file to open or download it.</p>
       <ul class="files">
-        <li><code>source/wikitext.txt</code><span>the Wikipedia source (wikitext) of revision 1378031691</span></li>
-        <li><code>models/theoretical-model.svg</code><span>theoretical model (entities as circles)</span></li>
-        <li><code>models/conceptual-model-graffoo.svg</code><span>conceptual model (Graffoo)</span></li>
-        <li><code>models/er-model.svg</code><span>E/R model</span></li>
-        <li><code>tei/carpet-museum.xml</code><span>the TEI document</span></li>
-        <li><code>xslt/tei2html.xsl</code><span>XSLT stylesheet TEI → HTML</span></li>
-        <li><code>scripts/tei2html.py</code><span>applies the XSLT → <code>output/carpet-museum.html</code></span></li>
-        <li><code>scripts/tei2rdf.py</code><span>TEI → RDF → <code>output/carpet-museum.ttl</code>, <code>.jsonld</code>, <code>.rdf</code></span></li>
-        <li><code>queries/*.rq</code>, <code>scripts/run_queries.py</code><span>SPARQL queries on the dataset</span></li>
-        <li><code>scripts/build_pages.py</code><span>writes the URI list and the items description of this page from the RDF</span></li>
-        <li><code>scripts/build_resources.py</code><span>writes a page (and a Turtle file) for every URI in <code>resource/</code>, and the data of the knowledge graph</span></li>
-        <li><code>js/graph.js</code><span>the interactive knowledge graph</span></li>
-        <li><code>scripts/helpers/</code><span>helpers used while building the project: bibliography extraction, reduction to the 20 core entities, diagram drawing</span></li>
+        <li><a href="source/wikitext.txt"><code>source/wikitext.txt</code></a><span>the Wikipedia source (wikitext) of revision 1378031691</span></li>
+        <li><a href="models/theoretical-model.svg"><code>models/theoretical-model.svg</code></a><span>theoretical model (entities as circles)</span></li>
+        <li><a href="models/conceptual-model-graffoo.svg"><code>models/conceptual-model-graffoo.svg</code></a><span>conceptual model (Graffoo)</span></li>
+        <li><a href="models/er-model.svg"><code>models/er-model.svg</code></a><span>E/R model</span></li>
+        <li><a href="tei/carpet-museum.xml"><code>tei/carpet-museum.xml</code></a><span>the TEI document</span></li>
+        <li><a href="xslt/tei2html.xsl"><code>xslt/tei2html.xsl</code></a><span>XSLT stylesheet TEI → HTML</span></li>
+        <li><a href="scripts/tei2html.py"><code>scripts/tei2html.py</code></a><span>applies the XSLT → <a href="output/carpet-museum.html"><code>output/carpet-museum.html</code></a></span></li>
+        <li><a href="scripts/tei2rdf.py"><code>scripts/tei2rdf.py</code></a><span>TEI → RDF → <a href="output/carpet-museum.ttl"><code>output/carpet-museum.ttl</code></a>, <a href="output/carpet-museum.jsonld"><code>.jsonld</code></a>, <a href="output/carpet-museum.rdf"><code>.rdf</code></a></span></li>
+        <li><a href="queries/1-history.rq"><code>queries/1-history.rq</code></a> <a href="queries/2-objects.rq"><code>queries/2-objects.rq</code></a> <a href="queries/3-shusha.rq"><code>queries/3-shusha.rq</code></a> <a href="queries/4-authority-links.rq"><code>queries/4-authority-links.rq</code></a> <a href="scripts/run_queries.py"><code>scripts/run_queries.py</code></a><span>SPARQL queries on the dataset</span></li>
+        <li><a href="scripts/build_pages.py"><code>scripts/build_pages.py</code></a><span>writes the URI list and the items description of this page from the RDF</span></li>
+        <li><a href="scripts/build_resources.py"><code>scripts/build_resources.py</code></a><span>writes a page (and a Turtle file) for every URI in <a href="resource/"><code>resource/</code></a>, and the data of the knowledge graph</span></li>
+        <li><a href="js/graph.js"><code>js/graph.js</code></a><span>the interactive knowledge graph</span></li>
+        <li><a href="https://github.com/elnaragasanov-cloud/azerbaijan-carpet-museum-lod/tree/main/scripts/helpers"><code>scripts/helpers/</code></a><span>helpers used while building the project: bibliography extraction, reduction to the 20 core entities, diagram drawing</span></li>
       </ul>
       <p>To rebuild everything (Python 3 with <code>lxml</code> and <code>rdflib</code>):</p>
 <pre>pip install lxml rdflib
@@ -697,6 +711,24 @@ python scripts/build_resources.py</pre>
         document.querySelectorAll('.filters [data-filter]').forEach(function (x) { x.classList.toggle('active', x === b); });
         var f = b.dataset.filter;
         document.querySelectorAll('.item').forEach(function (it) { it.hidden = f !== 'all' && it.dataset.kind !== f; });
+      });
+    });
+    // the complete TEI and Turtle files are read from the server when their block is opened
+    document.querySelectorAll('.file-view').forEach(function (d) {
+      d.addEventListener('toggle', function () {
+        if (!d.open || d.dataset.loaded) return;
+        d.dataset.loaded = 'yes';
+        var pre = d.querySelector('pre');
+        fetch(d.dataset.src).then(function (r) {
+          if (!r.ok) throw new Error(r.status);
+          return r.text();
+        }).then(function (text) {
+          pre.textContent = text;
+          d.querySelector('.file-lines').textContent = text.trimEnd().split('\n').length + ' lines';
+        }).catch(function () {
+          delete d.dataset.loaded;
+          pre.textContent = 'The file could not be loaded: use the download link.';
+        });
       });
     });
     // open or close all the tables
