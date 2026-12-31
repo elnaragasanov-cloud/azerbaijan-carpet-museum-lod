@@ -148,11 +148,12 @@ def main():
             w.writerow(["subject", "predicate", "object"])
             w.writerows(csv_rows)
         blocks.append(
-            f'<article class="item" id="item-{xml_id}" data-kind="{key}">\n'
-            f'<header><span class="ent {key}">{kind_label}</span> <h4>{escape(lbl)}</h4> <a href="resource/{segment_path(uri)}/"><code>{escape(short(g, uri))}</code></a>'
-            f' <a class="csv" href="output/items/{xml_id}.csv" download>CSV</a></header>\n'
+            f'<details class="item" id="item-{xml_id}" data-kind="{key}">\n'
+            f'<summary><span class="ent {key}">{kind_label}</span> <h4>{escape(lbl)}</h4> <span class="triple-count">{len(triples)} triples</span></summary>\n'
+            f'<p class="item-links"><a href="resource/{segment_path(uri)}/"><code>{escape(short(g, uri))}</code></a>'
+            f' <a class="csv" href="output/items/{xml_id}.csv" download>CSV</a></p>\n'
             f'<div class="table-wrap"><table class="triples">\n<thead><tr><th>Subject</th><th>Predicate</th><th>Object</th></tr></thead>\n'
-            f'<tbody>\n{trs}\n</tbody></table></div>\n</article>')
+            f'<tbody>\n{trs}\n</tbody></table></div>\n</details>')
     with open(ROOT / "output" / "items-description.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["subject", "predicate", "object"])
@@ -161,6 +162,7 @@ def main():
         f'<button type="button" class="chip" data-filter="{k}">{lab}</button>'
         for k, lab, _ in KINDS.values()]
     items = (f'<div class="filters" role="group" aria-label="Filter by type">{"".join(filters)}'
+             f'<button type="button" class="chip" id="toggle-items">Open all</button>'
              f'<a class="csv" href="output/items-description.csv" download>All triples (CSV)</a></div>\n' + "\n".join(blocks))
 
     html = PAGE.read_text(encoding="utf-8")
