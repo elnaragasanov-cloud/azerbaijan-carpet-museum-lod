@@ -73,12 +73,12 @@
       <ul>
         <li><strong>one path segment for the type</strong> of the resource: <code>person/</code>, <code>organization/</code>, <code>place/</code>, <code>object/</code>,
           <code>event/</code>, <code>concept/</code>, <code>scheme/</code>, <code>timespan/</code>, <code>work/</code>, <code>bibl/</code>;</li>
-        <li><strong>the identifier is the <code>xml:id</code> of the entity in the TEI</strong>, written in lower case with hyphens and without dates or numbers that
-          could change (for example <code>person/karimov</code>, <code>place/juma-mosque</code>);</li>
+        <li><strong>the identifier is the <code>xml:id</code> of the entity in the TEI</strong>, written in lower case with hyphens (for example <code>person/karimov</code>,
+          <code>place/juma-mosque</code>); two events also have their year, which cannot change (<code>event/ev-move-1992</code>, <code>event/ev-opening-2014</code>);</li>
         <li><strong>resources created by the transformation</strong> take the identifier of the entity they depend on: the acquisition of the Ajdahali carpet is
           <code>event/acquisition-ajdahali</code>, its period of creation <code>timespan/ajdahali</code>.</li>
       </ul>
-      <p>The URIs are opaque and stable, and they are linked with <code>owl:sameAs</code> (or <code>skos:exactMatch</code> for concepts) to the URIs of the
+      <p>The URIs are readable and stable, and they are linked with <code>owl:sameAs</code> (or <code>skos:exactMatch</code> for concepts) to the URIs of the
         same entities in Wikidata, VIAF, the Library of Congress, GND, GeoNames and Getty AAT.</p>
       <h3>Dereferenceable URIs</h3>
       <p>Every URI of the dataset can be opened in a browser. For each resource, <code>scripts/build_resources.py</code> writes a static page
