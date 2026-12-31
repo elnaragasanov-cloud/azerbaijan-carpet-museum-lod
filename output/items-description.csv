@@ -138,6 +138,7 @@ res:object/lampa,rdfs:label,"""Lampa carpet""@en"
 res:object/lampa,crm:P46i_forms_part_of,res:object/ancm-collection
 res:object/lampa,crm:P50_has_current_keeper,res:organization/ancm
 res:object/lampa,dcterms:created,"""1930s""@en"
+res:object/lampa,dcterms:description,"""Presented by the museum as its newest exhibit in July 2022. The page does not say when the museum acquired it.""@en"
 res:object/lampa,dcterms:temporal,res:timespan/lampa
 res:object/lampa,dcterms:title,"""Lampa carpet""@en"
 res:object/lampa,dcterms:type,res:concept/azerbaijani-carpet

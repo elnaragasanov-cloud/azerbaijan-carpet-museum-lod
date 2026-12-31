@@ -689,14 +689,6 @@
    "same": []
   },
   {
-   "id": "event/acquisition-lampa",
-   "label": "Acquisition of the Lampa carpet",
-   "type": "Event",
-   "group": "event",
-   "core": false,
-   "same": []
-  },
-  {
    "id": "event/ev-foundation",
    "label": "Foundation of the Azerbaijan Carpet Museum",
    "type": "Event",
@@ -1445,16 +1437,6 @@
   {
    "source": "event/acquisition-ajdahali",
    "target": "object/ajdahali",
-   "label": "crm:P24_transferred_title_of"
-  },
-  {
-   "source": "event/acquisition-lampa",
-   "target": "organization/ancm",
-   "label": "crm:P22_transferred_title_to"
-  },
-  {
-   "source": "event/acquisition-lampa",
-   "target": "object/lampa",
    "label": "crm:P24_transferred_title_of"
   },
   {

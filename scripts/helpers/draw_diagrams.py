@@ -201,231 +201,288 @@ def draw_theoretical():
 
 
 # =====================================================================
-# 2. Conceptual model: Graffoo
+# 2. Conceptual model: Graffoo (https://essepuntato.it/graffoo/)
 # =====================================================================
-# node: id -> (label lines, cx, cy, kind) ; kind: class | datatype | external
+# node: id -> (label lines, cx, cy, kind) ; kind: class | datatype | entity (Graffoo's grey "any entity")
 NODES = {
-    "lit_cho": (["rdfs:Literal"], 860, 70, "datatype"),
-    "timespan": (["edm:TimeSpan"], 470, 200, "class"),
-    "year": (["xsd:gYear"], 470, 70, "datatype"),
-    "extvoc": (["external concept", "Getty AAT · Wikidata"], 1300, 70, "external"),
-    "cho": (["edm:ProvidedCHO", "crm:E22_Human-Made_Object"], 860, 200, "class"),
-    "concept": (["skos:Concept"], 1300, 200, "class"),
-    "scheme": (["skos:ConceptScheme"], 1640, 200, "class"),
-    "date_acq": (["xsd:gYear | rdfs:Literal"], 1730, 310, "datatype"),
-    "coll": (["crm:E78_Curated_Holding"], 860, 420, "class"),
-    "acq": (["crm:E8_Acquisition", "edm:Event"], 1640, 420, "class"),
-    "formation": (["crm:E66_Formation", "edm:Event"], 300, 520, "class"),
-    "museum": (["schema:Museum"], 860, 640, "class"),
-    "agent": (["edm:Agent", "foaf:Person | foaf:Organization", "crm:E21_Person | crm:E74_Group"], 1260, 640, "class"),
-    "lit_agent": (["rdfs:Literal | xsd:date"], 1790, 555, "datatype"),
-    "move": (["crm:E9_Move", "edm:Event"], 300, 800, "class"),
-    "ext": (["external entity", "Wikidata · VIAF · LC · GND · GeoNames"], 1672, 860, "external"),
-    "place": (["edm:Place", "crm:E53_Place | schema:Place", "schema:City | schema:LandmarksOrHistoricalBuildings"], 860, 930, "class"),
-    "dec": (["xsd:decimal"], 720, 1140, "datatype"),
-    "page": (["fabio:WebPage", "fabio:Work | schema:WebPage", "(the Wikipedia article)"], 420, 1250, "class"),
-    "expr": (["fabio:JournalArticle | fabio:Book", "fabio:WebPage | fabio:NewspaperArticle"], 1100, 1250, "class"),
-    "cont": (["fabio:WebSite"], 1580, 1250, "class"),
-    "lit_expr": (["rdfs:Literal | xsd:date | xsd:gYear"], 1100, 1390, "datatype"),
-    "lit_concept": (["rdfs:Literal"], 1660, 70, "datatype"),
-    "lit_coll": (["rdfs:Literal"], 560, 330, "datatype"),
-    "lit_museum": (["rdfs:Literal"], 585, 672, "datatype"),
-    "lit_event": (["xsd:gYear | xsd:date"], 100, 660, "datatype"),
-    "lit_place": (["rdfs:Literal"], 1060, 1145, "datatype"),
-    "lit_page": (["rdfs:Literal"], 100, 1250, "datatype"),
-    "licence": (["external resource", "CC BY-SA 4.0"], 680, 1390, "external"),
-    "ich": (["external resource", "UNESCO Intangible Heritage"], 1070, 70, "external"),
-    "oldcity": (["external place", "Old City of Baku"], 330, 1000, "external"),
-    "whs": (["external resource", "World Heritage Site"], 330, 1125, "external"),
+    "scheme": (["skos:ConceptScheme"], 230, 420, "class"),
+    "expr": (["fabio:JournalArticle | fabio:Book", "fabio:NewspaperArticle | fabio:WebPage"], 800, 420, "class"),
+    "cont": (["fabio:WebSite"], 1290, 420, "class"),
+    "concept": (["skos:Concept"], 230, 720, "class"),
+    "page": (["fabio:WebPage", "fabio:Work", "schema:WebPage"], 800, 720, "class"),
+    "formation": (["crm:E66_Formation", "edm:Event"], 1290, 720, "class"),
+    "place": (["edm:Place", "crm:E53_Place", "schema:City | schema:Place |", "schema:LandmarksOrHistoricalBuildings"], 1790, 720, "class"),
+    "person": (["foaf:Person", "edm:Agent", "crm:E21_Person"], 2330, 720, "class"),
+    "acq": (["crm:E8_Acquisition", "edm:Event"], 800, 1090, "class"),
+    "museum": (["schema:Museum", "foaf:Organization", "edm:Agent", "crm:E74_Group"], 1290, 1090, "class"),
+    "move": (["crm:E9_Move", "edm:Event"], 1790, 1090, "class"),
+    "timespan": (["edm:TimeSpan"], 300, 1460, "class"),
+    "cho": (["edm:ProvidedCHO", "crm:E22_Human-Made_Object"], 800, 1460, "class"),
+    "coll": (["crm:E78_Curated_Holding"], 1790, 1460, "class"),
+    # datatypes
+    "lit_expr": (["rdfs:Literal | xsd:date | xsd:gYear | xsd:anyURI"], 690, 225, "datatype"),
+    "lit_concept": (["rdfs:Literal"], 110, 890, "datatype"),
+    "lit_page": (["rdfs:Literal |", "xsd:anyURI"], 500, 658, "datatype"),
+    "lit_formation": (["xsd:gYear"], 1290, 560, "datatype"),
+    "lit_place": (["rdfs:Literal"], 1520, 520, "datatype"),
+    "dec": (["xsd:decimal"], 1750, 400, "datatype"),
+    "lit_person": (["rdfs:Literal | xsd:date | xsd:gYear"], 2460, 970, "datatype"),
+    "lit_acq": (["rdfs:Literal | xsd:gYear"], 640, 960, "datatype"),
+    "lit_museum": (["rdfs:Literal | xsd:anyURI"], 1335, 1335, "datatype"),
+    "lit_move": (["xsd:gYear | xsd:date"], 1985, 985, "datatype"),
+    "lit_timespan": (["rdfs:Literal | xsd:gYear"], 300, 1590, "datatype"),
+    "lit_cho": (["rdfs:Literal"], 800, 1610, "datatype"),
+    "lit_coll": (["rdfs:Literal"], 1790, 1590, "datatype"),
+    # resources of other datasets
+    "doi": (["external entity", "DOI"], 400, 300, "entity"),
+    "extvoc": (["external concept", "Getty AAT · Wikidata"], 110, 1030, "entity"),
+    "ich": (["external entity", "UNESCO Intangible Heritage"], 380, 1150, "entity"),
+    "licence": (["external entity", "CC BY-SA 4.0"], 540, 555, "entity"),
+    "oldcity": (["external place", "Old City of Baku"], 1960, 500, "entity"),
+    "whs": (["external entity", "World Heritage Site"], 1960, 340, "entity"),
+    "ext_place": (["external entity", "Wikidata · GeoNames · LC · GND"], 2150, 580, "entity"),
+    "ext_person": (["external entity", "Wikidata · VIAF · LC · GND"], 2500, 560, "entity"),
+    "ext_museum": (["external entity", "Wikidata · VIAF · LC"], 1100, 1335, "entity"),
 }
 
-# edges: (from, to, label, kind, control point(s) or loop name or None, label position t)
-# kind: obj = object property, data = datatype property, sub = rdfs:subClassOf
+# edges: (from, to, label, kind, route, position of the label along the line)
+# kind : obj = object property, data = data property
+# route: None = straight line; number = straight line shifted sideways; list = line through these points;
+#        "left" / "right" / "below" = loop on that side
 EDGES = [
-    ("concept", "extvoc", "skos:exactMatch", "obj", None, .5),
-    ("concept", "scheme", "skos:inScheme\nskos:topConceptOf", "obj", None, .5),
-    ("concept", "concept", "skos:broader\nskos:narrower", "obj", "loop-top", .5),
-    ("scheme", "agent", "dcterms:creator", "obj", None, .5),
-    ("scheme", "concept", "skos:hasTopConcept", "obj", (1500, 290), .5),
-    ("concept", "lit_concept", "skos:prefLabel", "data", None, .75),
+    ("scheme", "concept", "skos:hasTopConcept", "obj", 45, .36),
+    ("concept", "scheme", "skos:inScheme\nskos:topConceptOf", "obj", 45, .36),
+    ("concept", "concept", "skos:broader\nskos:narrower", "obj", "right", .5),
+    ("scheme", "person", "dcterms:creator", "obj", [(230, 110), (2370, 110)], .5),
+    ("concept", "lit_concept", "skos:prefLabel", "data", None, .5),
+    ("concept", "extvoc", "skos:exactMatch", "obj", [(228, 860), (228, 960)], .72),
     ("concept", "ich", "wdt:P3259", "obj", None, .5),
-    ("coll", "lit_coll", "dcterms:title\ndcterms:description", "data", None, .5),
-    ("museum", "lit_museum", "skos:altLabel\ndcterms:description", "data", None, .5),
-    ("formation", "lit_event", "dcterms:date", "data", None, .5),
-    ("move", "lit_event", "dcterms:date", "data", None, .5),
+    ("page", "expr", "cito:cites\ncito:includesQuotationFrom", "obj", None, .5),
+    ("page", "museum", "dcterms:subject\nschema:mentions", "obj", None, .42),
+    ("page", "lit_page", "dcterms:title\nschema:url\nschema:version", "data", None, .5),
+    ("page", "licence", "dcterms:license", "obj", None, .5),
+    ("expr", "scheme", "cito:discusses", "obj", None, .5),
+    ("expr", "cont", "frbr:partOf", "obj", None, .5),
+    ("expr", "museum", "dcterms:subject\ndcterms:publisher", "obj", None, .3),
+    ("expr", "person", "dcterms:creator", "obj", [(930, 190), (2290, 190)], .45),
+    ("expr", "lit_expr", "dcterms:title · dcterms:issued · schema:url\nprism:doi · prism:isbn · prism:volume\nprism:issueIdentifier · prism:pageRange", "data", None, .5),
+    ("expr", "doi", "owl:sameAs", "obj", None, .8),
+    ("formation", "museum", "crm:P95_has_formed", "obj", None, .4),
+    ("formation", "place", "crm:P7_took_place_at", "obj", None, .5),
+    ("formation", "lit_formation", "dcterms:date", "data", None, .5),
+    ("place", "person", "dcterms:creator", "obj", 26, .5),
+    ("person", "place", "schema:birthPlace\nschema:deathPlace", "obj", 26, .5),
+    ("place", "place", "schema:containedInPlace", "obj", "below", .5),
+    ("place", "lit_place", "skos:prefLabel · skos:altLabel\nschema:address · schema:name", "data", None, .62),
+    ("place", "dec", "geo:lat · geo:long", "data", None, .75),
     ("place", "oldcity", "schema:containedInPlace", "obj", None, .5),
     ("oldcity", "whs", "wdt:P1435", "obj", None, .5),
-    ("place", "lit_place", "skos:prefLabel · skos:altLabel\nschema:address · schema:name", "data", None, .75),
-    ("page", "lit_page", "dcterms:title\nschema:version\nschema:url", "data", None, .5),
-    ("page", "licence", "dcterms:license", "obj", None, .5),
-    ("expr", "museum", "dcterms:publisher\ndcterms:subject", "obj", (1350, 1165), .5),
-    ("expr", "scheme", "cito:discusses", "obj", (1980, 1150, 1960, 420), .5),
-    ("cho", "concept", "dcterms:type", "obj", None, .5),
-    ("cho", "lit_cho", "dcterms:title · dcterms:created", "data", None, .5),
-    ("cho", "timespan", "dcterms:temporal", "obj", None, .5),
-    ("timespan", "year", "edm:begin · edm:end", "data", None, .5),
-    ("cho", "coll", "crm:P46i_forms_part_of", "obj", None, .5),
-    ("cho", "museum", "crm:P50_has_current_keeper", "obj", (1250, 420), .5),
-    ("cho", "place", "schema:locationCreated", "obj", (600, 300, 600, 900), .5),
+    ("place", "ext_place", "owl:sameAs", "obj", None, .5),
+    ("person", "museum", "schema:affiliation", "obj", None, .32),
+    ("person", "lit_person", "foaf:name · foaf:gender\nschema:jobTitle\nschema:birthDate · schema:deathDate", "data", None, .5),
+    ("person", "ext_person", "owl:sameAs", "obj", None, .5),
+    ("acq", "museum", "crm:P22_transferred_title_to", "obj", None, .5),
     ("acq", "cho", "crm:P24_transferred_title_of", "obj", None, .5),
-    ("acq", "museum", "crm:P22_transferred_title_to", "obj", None, .56),
-    ("acq", "date_acq", "dcterms:date · dcterms:description", "data", None, .5),
-    ("museum", "coll", "crm:P109i_is_current_or_former_curator_of", "obj", None, .5),
-    ("coll", "agent", "wdt:P138 (named after)", "obj", None, .3),
-    ("museum", "agent", "", "sub", None, .5),
-    ("museum", "place", "schema:location", "obj", None, .5),
-    ("museum", "concept", "dcterms:subject", "obj", (1200, 480), .5),
-    ("move", "coll", "crm:P25_moved", "obj", None, .2),
-    ("move", "place", "crm:P26_moved_to · crm:P27_moved_from", "obj", None, .4),
-    ("formation", "museum", "crm:P95_has_formed", "obj", None, .3),
-    ("move", "agent", "crm:P14_carried_out_by", "obj", (1100, 760), .55),
-    ("formation", "place", "crm:P7_took_place_at", "obj", None, .2),
-    ("agent", "place", "schema:birthPlace · schema:deathPlace", "obj", None, .5),
-    ("agent", "lit_agent", "foaf:name · foaf:gender\nschema:jobTitle\nschema:birthDate · schema:deathDate", "data", None, .5),
-    ("agent", "ext", "owl:sameAs", "obj", None, .5),
-    ("agent", "agent", "schema:affiliation", "obj", "loop-right", .5),
-    ("place", "place", "schema:containedInPlace", "obj", "loop-below", .5),
-    ("place", "dec", "geo:lat · geo:long", "data", None, .5),
-    ("place", "ext", "owl:sameAs", "obj", None, .5),
-    ("page", "expr", "cito:cites · cito:includesQuotationFrom", "obj", None, .5),
-    ("page", "museum", "dcterms:subject · schema:mentions", "obj", None, .33),
-    ("expr", "agent", "dcterms:creator", "obj", None, .5),
-    ("expr", "cont", "frbr:partOf", "obj", None, .5),
-    ("expr", "lit_expr", "dcterms:title · dcterms:issued · schema:url\nprism:doi · prism:isbn · prism:volume\nprism:issueIdentifier · prism:pageRange", "data", None, .5),
+    ("acq", "lit_acq", "dcterms:date\ndcterms:description", "data", None, .5),
+    ("museum", "concept", "dcterms:subject", "obj", None, .7),
+    ("museum", "place", "schema:location", "obj", None, .6),
+    ("museum", "coll", "crm:P109i_is_current_or_\nformer_curator_of", "obj", None, .57),
+    ("coll", "museum", "crm:P50_has_current_keeper", "obj", [(1690, 1122)], .3),
+    ("museum", "lit_museum", "foaf:name\nskos:altLabel · schema:url\ndcterms:description", "data", None, .45),
+    ("museum", "ext_museum", "owl:sameAs", "obj", None, .72),
+    ("move", "museum", "crm:P14_carried_out_by", "obj", None, .35),
+    ("move", "place", "crm:P26_moved_to\ncrm:P27_moved_from", "obj", None, .3),
+    ("move", "coll", "crm:P25_moved", "obj", None, .5),
+    ("move", "lit_move", "dcterms:date", "data", None, .5),
+    ("cho", "museum", "crm:P50_has_current_keeper", "obj", None, .19),
+    ("cho", "coll", "crm:P46i_forms_part_of", "obj", [(1000, 1473), (1600, 1473)], .5),
+    ("cho", "place", "schema:locationCreated", "obj", [(1465, 1447), (1465, 850)], .3),
+    ("cho", "concept", "dcterms:type", "obj", None, .5),
+    ("cho", "timespan", "dcterms:temporal", "obj", None, .5),
+    ("cho", "lit_cho", "dcterms:title · dcterms:created\ndcterms:description", "data", None, .5),
+    ("timespan", "lit_timespan", "skos:prefLabel · edm:begin · edm:end", "data", None, .5),
+    ("coll", "lit_coll", "dcterms:title · dcterms:description", "data", None, .5),
+    ("coll", "person", "wdt:P138", "obj", None, .3),
+]
+
+PREFIXES = [
+    ("crm", "http://www.cidoc-crm.org/cidoc-crm/"), ("edm", "http://www.europeana.eu/schemas/edm/"),
+    ("schema", "https://schema.org/"), ("foaf", "http://xmlns.com/foaf/0.1/"),
+    ("dcterms", "http://purl.org/dc/terms/"), ("skos", "http://www.w3.org/2004/02/skos/core#"),
+    ("fabio", "http://purl.org/spar/fabio/"), ("cito", "http://purl.org/spar/cito/"),
+    ("frbr", "http://purl.org/vocab/frbr/core#"), ("prism", "http://prismstandard.org/namespaces/basic/2.0/"),
+    ("geo", "http://www.w3.org/2003/01/geo/wgs84_pos#"), ("wdt", "http://www.wikidata.org/prop/direct/"),
 ]
 
 STYLE = {
-    "class": dict(fill="#fff2a8", stroke="#2a2320", dash=""),
-    "datatype": dict(fill="#c8ecc9", stroke="#2e7d32", dash=""),
-    "external": dict(fill="#fffbe0", stroke="#2a2320", dash="6 4"),
+    "class": dict(fill="#ffee66", stroke="#2a2320"),
+    "datatype": dict(fill="#ccffcc", stroke="#2a2320"),
+    "entity": dict(fill="#e6e6e6", stroke="#2a2320"),
 }
-EDGE_COLOR = {"obj": "#1f4e9c", "data": "#2e7d32", "sub": "#2a2320"}
+EDGE_COLOR = {"obj": "#000080", "data": "#008000"}
+SKEW = 12  # slant of the datatype parallelograms
 
 
 def node_box(n):
     lines, cx, cy, kind = NODES[n]
-    w = max(text_width(l, 13 if i == 0 else 11.5, False) for i, l in enumerate(lines)) + 30
-    h = 26 + 17 * len(lines)
-    return cx, cy, w, h
+    w = max(text_width(l, *((14, True) if i == 0 and kind == "class" else (12.5, False))) for i, l in enumerate(lines)) + (30 if kind != "datatype" else 30 + 2 * SKEW)
+    return cx, cy, w, 20 + 17 * len(lines)
 
 
-def border_point(n, tx, ty):
+def border_point(n, tx, ty, ox=0, oy=0):
+    """Point where the line from the (shifted) centre of a node towards (tx, ty) leaves its box."""
     cx, cy, w, h = node_box(n)
-    dx, dy = tx - cx, ty - cy
-    if dx == 0 and dy == 0:
-        return cx, cy
-    t = min((w / 2) / abs(dx) if dx else 1e9, (h / 2) / abs(dy) if dy else 1e9)
-    return cx + dx * t, cy + dy * t
+    dx, dy = tx - cx - ox, ty - cy - oy
+    t = min(((w / 2) - ox * (1 if dx > 0 else -1)) / abs(dx) if dx else 1e9,
+            ((h / 2) - oy * (1 if dy > 0 else -1)) / abs(dy) if dy else 1e9)
+    return cx + ox + dx * t, cy + oy + dy * t
+
+
+def shape(x, y, w, h, kind):
+    st = STYLE[kind]
+    style = f'fill="{st["fill"]}" stroke="{st["stroke"]}" stroke-width="1.4"'
+    if kind == "datatype":
+        return (f'<path d="M{x + SKEW:.0f} {y:.0f} H{x + w:.0f} L{x + w - SKEW:.0f} {y + h:.0f} H{x:.0f} z" {style}/>')
+    return f'<rect x="{x:.0f}" y="{y:.0f}" width="{w:.0f}" height="{h:.0f}" rx="{4 if kind == "class" else 0}" {style}/>'
 
 
 def label_size(label):
     rows = label.split("\n")
-    return max(text_width(r, 11) for r in rows) + 14, 5 + 14 * len(rows)
+    return max(text_width(r, 12.5) for r in rows) + 8, 3 + 15 * len(rows)
 
 
 def label_box(x, y, label, color):
+    """The name of a property is written on its line, as in the Graffoo legend."""
     tw, th = label_size(label)
-    return (f'<rect x="{x - tw / 2:.0f}" y="{y - th / 2:.0f}" width="{tw:.0f}" height="{th}" rx="4" fill="#fff" stroke="{color}" stroke-width="1.2"/>'
-            + "".join(f'<text x="{x:.0f}" y="{y - th / 2 + 13.5 + 14 * i:.0f}" text-anchor="middle" font-size="11" fill="{color}" font-weight="600">{escape(l)}</text>'
+    return (f'<rect x="{x - tw / 2:.0f}" y="{y - th / 2:.0f}" width="{tw:.0f}" height="{th}" fill="#fff"/>'
+            + "".join(f'<text x="{x:.0f}" y="{y - th / 2 + 13 + 15 * i:.0f}" text-anchor="middle" font-size="12.5" fill="{color}">{escape(l)}</text>'
                       for i, l in enumerate(label.split("\n"))))
 
 
-def check_overlaps(boxes):
-    """Warn about property labels that overlap each other or a node."""
-    rects = [(f"label {l!r}", x - label_size(l)[0] / 2, y - label_size(l)[1] / 2, *label_size(l)) for l, x, y in boxes]
-    rects += [(f"node {n}", cx - w / 2, cy - h / 2, w, h) for n in NODES for cx, cy, w, h in [node_box(n)]]
-    for i, (na, xa, ya, wa, ha) in enumerate(rects):
-        for nb, xb, yb, wb, hb in rects[i + 1:]:
-            if na.startswith("node") and nb.startswith("node"):
-                continue
-            if xa < xb + wb and xb < xa + wa and ya < yb + hb and yb < ya + ha:
-                print(f"  overlap: {na} / {nb}")
+def edge_points(a, b, route):
+    """Points of the line of a property, from the border of a node to the border of the other."""
+    ax, ay, aw, ah = node_box(a)
+    bx, by, _, _ = node_box(b)
+    if route == "right":
+        return [(ax + aw / 2, ay - 10), (ax + aw / 2 + 55, ay - 10), (ax + aw / 2 + 55, ay + 10), (ax + aw / 2, ay + 10)]
+    if route == "below":
+        x0, y0 = ax + aw / 2 - 50, ay + ah / 2
+        return [(x0, y0), (x0, y0 + 42), (x0 + 35, y0 + 42), (x0 + 35, y0)]
+    if isinstance(route, list):
+        first, last = route[0], route[-1]
+        # leave and enter at right angles when the point lies in front of a side of the box
+        def side(cx, cy, w, h, p):
+            if abs(p[0] - cx) < w / 2:
+                return p[0], cy + math.copysign(h / 2, p[1] - cy)
+            if abs(p[1] - cy) < h / 2 + 1:
+                return cx + math.copysign(w / 2, p[0] - cx), p[1]
+            return None
+        start = side(*node_box(a), first) or border_point(a, *first)
+        end = side(*node_box(b), last) or border_point(b, *last)
+        return [start, *route, end]
+    ox = oy = 0
+    if route:
+        length = math.hypot(bx - ax, by - ay)
+        ox, oy = -(by - ay) / length * route, (bx - ax) / length * route
+    return [border_point(a, bx + ox, by + oy, ox, oy), border_point(b, ax + ox, ay + oy, ox, oy)]
+
+
+def along(pts, t):
+    total = sum(math.dist(p, q) for p, q in zip(pts, pts[1:]))
+    d = total * t
+    for p, q in zip(pts, pts[1:]):
+        s = math.dist(p, q)
+        if d <= s:
+            return p[0] + (q[0] - p[0]) * d / s, p[1] + (q[1] - p[1]) * d / s
+        d -= s
+    return pts[-1]
+
+
+def rounded_path(pts, r=14):
+    d = f"M{pts[0][0]:.1f} {pts[0][1]:.1f}"
+    for p, c, q in zip(pts, pts[1:], pts[2:]):
+        k1, k2 = min(r, math.dist(p, c) / 2), min(r, math.dist(c, q) / 2)
+        a, b = math.dist(p, c), math.dist(c, q)
+        d += (f" L{c[0] + (p[0] - c[0]) * k1 / a:.1f} {c[1] + (p[1] - c[1]) * k1 / a:.1f}"
+              f" Q{c[0]:.1f} {c[1]:.1f} {c[0] + (q[0] - c[0]) * k2 / b:.1f} {c[1] + (q[1] - c[1]) * k2 / b:.1f}")
+    return d + f" L{pts[-1][0]:.1f} {pts[-1][1]:.1f}"
+
+
+def check_overlaps(labels, lines):
+    """Warn about labels that overlap a label or a node, and lines that cross a node or the label of another line."""
+    rect = lambda name, x, y, w, h: (name, x - w / 2, y - h / 2, x + w / 2, y + h / 2)
+    lab = [rect(l, x, y, *label_size(l)) for l, x, y in labels]
+    nod = [rect(n, *node_box(n)) for n in NODES]
+    hit = lambda a, b: a[1] < b[3] and b[1] < a[3] and a[2] < b[4] and b[2] < a[4]
+    for i, a in enumerate(lab):
+        for b in lab[i + 1:] + nod:
+            if hit(a, b):
+                print(f"  overlap: {a[0]!r} / {b[0]!r}")
+    for i, a in enumerate(nod):
+        for b in nod[i + 1:]:
+            if hit(a, b):
+                print(f"  overlap of nodes: {a[0]} / {b[0]}")
+    for i, (a, b, pts) in enumerate(lines):
+        pos = [along(pts, k / 300) for k in range(301)]
+        for r in [r for r in nod if r[0] not in (a, b)] + [r for j, r in enumerate(lab) if j != i]:
+            if any(r[1] < x < r[3] and r[2] < y < r[4] for x, y in pos):
+                print(f"  line {a}-{b} crosses {r[0]!r}")
 
 
 def draw_graffoo():
-    W, H = 1960, 1540
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="{FONT}">',
-           "<defs>"]
-    for k, c in EDGE_COLOR.items():
-        if k == "sub":
-            out.append(f'<marker id="m-{k}" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="14" markerHeight="14" orient="auto-start-reverse">'
-                       f'<path d="M0 0 L12 6 L0 12 z" fill="#fff" stroke="{c}" stroke-width="1.3"/></marker>')
-        else:
-            out.append(f'<marker id="m-{k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">'
-                       f'<path d="M0 0 L10 5 L0 10 z" fill="{c}"/></marker>')
-    out.append("</defs>")
-    out.append(f'<rect width="{W}" height="{H}" fill="#ffffff"/>')
-    edges, labels, boxes = [], [], []
-    for a, b, label, kind, ctrl, t in EDGES:
-        color = EDGE_COLOR[kind]
-        dash = ""
-        width = 2 if kind == "sub" else 1.6
-        if isinstance(ctrl, str):  # self loop
-            cx, cy, w, h = node_box(a)
-            if ctrl == "loop-top":
-                x0, y0 = cx + w / 2 - 30, cy - h / 2
-                d = f"M{x0:.0f} {y0:.0f} C{x0:.0f} {y0 - 70:.0f} {x0 + 80:.0f} {y0 - 50:.0f} {x0 + 40:.0f} {y0:.0f}"
-                lx, ly = x0 + 85, y0 - 48
-            elif ctrl == "loop-right":
-                x0, y0 = cx + w / 2, cy - 14
-                d = f"M{x0:.0f} {y0:.0f} C{x0 + 100:.0f} {y0 - 60:.0f} {x0 + 100:.0f} {y0 + 88:.0f} {x0:.0f} {y0 + 28:.0f}"
-                lx, ly = x0 + 125, y0 + 14
-            else:  # loop-below
-                x0, y0 = cx + 80, cy + h / 2
-                d = f"M{x0:.0f} {y0:.0f} C{x0 + 30:.0f} {y0 + 80:.0f} {x0 + 150:.0f} {y0 + 60:.0f} {x0 + 120:.0f} {y0:.0f}"
-                lx, ly = x0 + 95, y0 + 58
-            edges.append(f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{width}" marker-end="url(#m-{kind})"/>')
-            labels.append(label_box(lx, ly, label, color))
-            boxes.append((label, lx, ly))
-            continue
-        if ctrl and len(ctrl) == 4:  # cubic with two control points
-            c1, c2 = (ctrl[0], ctrl[1]), (ctrl[2], ctrl[3])
-            sx, sy = border_point(a, *c1)
-            ex, ey = border_point(b, *c2)
-            d = f"M{sx:.0f} {sy:.0f} C{c1[0]} {c1[1]} {c2[0]} {c2[1]} {ex:.0f} {ey:.0f}"
-            lx = (1 - t) ** 3 * sx + 3 * (1 - t) ** 2 * t * c1[0] + 3 * (1 - t) * t ** 2 * c2[0] + t ** 3 * ex
-            ly = (1 - t) ** 3 * sy + 3 * (1 - t) ** 2 * t * c1[1] + 3 * (1 - t) * t ** 2 * c2[1] + t ** 3 * ey
-        elif ctrl:  # quadratic
-            sx, sy = border_point(a, *ctrl)
-            ex, ey = border_point(b, *ctrl)
-            d = f"M{sx:.0f} {sy:.0f} Q{ctrl[0]} {ctrl[1]} {ex:.0f} {ey:.0f}"
-            lx, ly = .25 * sx + .5 * ctrl[0] + .25 * ex, .25 * sy + .5 * ctrl[1] + .25 * ey
-        else:
-            bx, by = NODES[b][1], NODES[b][2]
-            ax, ay = NODES[a][1], NODES[a][2]
-            sx, sy = border_point(a, bx, by)
-            ex, ey = border_point(b, ax, ay)
-            d = f"M{sx:.0f} {sy:.0f} L{ex:.0f} {ey:.0f}"
-            lx, ly = sx + (ex - sx) * t, sy + (ey - sy) * t
-        edges.append(f'<path d="{d}" fill="none" stroke="{color}" stroke-width="{width}"{dash} marker-end="url(#m-{kind})"/>')
-        if label:
-            labels.append(label_box(lx, ly, label, color))
-            boxes.append((label, lx, ly))
-    check_overlaps(boxes)
+    W, H = 2660, 1890
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="{FONT}">', "<defs>"]
+    obj, data = EDGE_COLOR["obj"], EDGE_COLOR["data"]
+    # Graffoo: an object property goes from a filled circle to a filled arrow, a data property from an empty circle to an empty arrow
+    for kind, color, fill in (("obj", obj, obj), ("data", data, "#fff")):
+        out.append(f'<marker id="m-{kind}" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="14" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">'
+                   f'<path d="M1 1 L13 6 L1 11 z" fill="{fill}" stroke="{color}" stroke-width="1.2"/></marker>')
+        out.append(f'<marker id="s-{kind}" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse">'
+                   f'<circle cx="5" cy="5" r="3.8" fill="{fill}" stroke="{color}" stroke-width="1.3"/></marker>')
+    out += ["</defs>", f'<rect width="{W}" height="{H}" fill="#ffffff"/>']
+    edges, labels, boxes, lines = [], [], [], []
+    for a, b, label, kind, route, t in EDGES:
+        pts = edge_points(a, b, route)
+        lines.append((a, b, pts))
+        edges.append(f'<path d="{rounded_path(pts)}" fill="none" stroke="{EDGE_COLOR[kind]}" stroke-width="1.5" marker-start="url(#s-{kind})" marker-end="url(#m-{kind})"/>')
+        lx, ly = along(pts, t)
+        if route == "right":
+            lx += label_size(label)[0] / 2 + 4
+        elif route == "below":
+            ly += 12
+        labels.append(label_box(lx, ly, label, EDGE_COLOR[kind]))
+        boxes.append((label, lx, ly))
+    check_overlaps(boxes, lines)
     nodes = []
-    for n, (lines, cx, cy, kind) in NODES.items():
+    for n, (rows, cx, cy, kind) in NODES.items():
         _, _, w, h = node_box(n)
-        st = STYLE[kind]
-        rx = 14 if kind == "datatype" else 3
-        dash = f' stroke-dasharray="{st["dash"]}"' if st["dash"] else ""
-        nodes.append(f'<rect x="{cx - w / 2:.0f}" y="{cy - h / 2:.0f}" width="{w:.0f}" height="{h:.0f}" rx="{rx}" fill="{st["fill"]}" stroke="{st["stroke"]}" stroke-width="1.6"{dash}/>')
-        y0 = cy - h / 2 + 13 + 13
-        for i, l in enumerate(lines):
-            size, weight = (13, 700) if i == 0 else (11.5, 400)
-            nodes.append(f'<text x="{cx}" y="{y0 + i * 17:.0f}" text-anchor="middle" font-size="{size}" font-weight="{weight}" fill="#2a2320">{escape(l)}</text>')
-    legend_x, legend_y = 20, 1330
-    legend = [f'<rect x="{legend_x}" y="{legend_y}" width="400" height="125" rx="6" fill="#fafafa" stroke="#ccc"/>',
-              f'<text x="{legend_x + 14}" y="{legend_y + 22}" font-size="13" font-weight="700">Graffoo legend</text>',
-              f'<rect x="{legend_x + 14}" y="{legend_y + 34}" width="34" height="18" fill="#fff2a8" stroke="#2a2320"/><text x="{legend_x + 56}" y="{legend_y + 48}" font-size="11.5">class</text>',
-              f'<rect x="{legend_x + 120}" y="{legend_y + 34}" width="34" height="18" rx="9" fill="#c8ecc9" stroke="#2e7d32"/><text x="{legend_x + 162}" y="{legend_y + 48}" font-size="11.5">datatype</text>',
-              f'<rect x="{legend_x + 240}" y="{legend_y + 34}" width="34" height="18" fill="#fffbe0" stroke="#2a2320" stroke-dasharray="5 3"/><text x="{legend_x + 282}" y="{legend_y + 48}" font-size="11.5">external resource</text>',
-              f'<line x1="{legend_x + 14}" y1="{legend_y + 76}" x2="{legend_x + 60}" y2="{legend_y + 76}" stroke="#1f4e9c" stroke-width="1.6" marker-end="url(#m-obj)"/><text x="{legend_x + 70}" y="{legend_y + 80}" font-size="11.5">object property</text>',
-              f'<line x1="{legend_x + 200}" y1="{legend_y + 76}" x2="{legend_x + 246}" y2="{legend_y + 76}" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#m-data)"/><text x="{legend_x + 256}" y="{legend_y + 80}" font-size="11.5">datatype property</text>',
-              f'<line x1="{legend_x + 14}" y1="{legend_y + 104}" x2="{legend_x + 60}" y2="{legend_y + 104}" stroke="#2a2320" stroke-width="2" marker-end="url(#m-sub)"/><text x="{legend_x + 70}" y="{legend_y + 108}" font-size="11.5">rdfs:subClassOf</text>',
-              f'<text x="{legend_x + 200}" y="{legend_y + 108}" font-size="11.5">“A | B” = the resource has both types</text>']
-    title = [f'<text x="24" y="34" font-size="20" font-weight="700" fill="#9b2335">Conceptual model – Azerbaijan National Carpet Museum (Graffoo)</text>',
-             f'<text x="24" y="56" font-size="12.5" fill="#555">Prefixes: crm = CIDOC-CRM 7.1 · edm = Europeana · schema = schema.org · foaf · dcterms · skos · fabio, cito = SPAR · prism · wdt = Wikidata properties (P138 named after, P3259 heritage register, P1435 heritage designation) · geo = WGS84. Every resource also has an rdfs:label.</text>']
-    out += ['<g transform="translate(0 50)">'] + edges + nodes + labels + legend + ["</g>"] + title + ["</svg>"]
+        nodes.append(shape(cx - w / 2, cy - h / 2, w, h, kind))
+        for i, l in enumerate(rows):
+            size, weight = (14, 700) if i == 0 and kind == "class" else (12.5, 400)
+            nodes.append(f'<text x="{cx}" y="{cy - h / 2 + 23 + i * 17:.0f}" text-anchor="middle" font-size="{size}" font-weight="{weight}" fill="#2a2320">{escape(l)}</text>')
+    # prefixes and legend
+    t = lambda x, y, s, extra="": f'<text x="{x}" y="{y}" font-size="13" fill="#2a2320" {extra}>{escape(s)}</text>'
+    px, py = 60, 1680
+    key = [f'<rect x="{px}" y="{py}" width="1240" height="146" fill="#e6e6e6" stroke="#2a2320"/>',
+           f'<rect x="{px}" y="{py}" width="1240" height="26" fill="#b8b795" stroke="#2a2320"/>',
+           t(px + 1226, py + 18, "Prefixes", 'text-anchor="end" font-weight="700"')]
+    for i, (p, uri) in enumerate(PREFIXES):
+        x, y = px + 16 + 410 * (i // 4), py + 50 + 25 * (i % 4)
+        key += [t(x, y, p + ":", 'font-weight="700"'), t(x + 66, y, uri)]
+    lx, ly = 1360, 1680
+    key += [f'<rect x="{lx}" y="{ly}" width="1240" height="146" fill="#fff" stroke="#2a2320"/>',
+            t(lx + 16, ly + 24, "Legend", 'font-weight="700"'),
+            shape(lx + 16, ly + 40, 44, 24, "class"), t(lx + 72, ly + 57, "class"),
+            shape(lx + 160, ly + 40, 50, 24, "datatype"), t(lx + 222, ly + 57, "datatype"),
+            shape(lx + 330, ly + 40, 44, 24, "entity"), t(lx + 386, ly + 57, "any entity (here: a resource of another dataset)")]
+    for x, kind, name in ((lx + 720, "obj", "object property"), (lx + 940, "data", "data property")):
+        key += [f'<line x1="{x}" y1="{ly + 52}" x2="{x + 60}" y2="{ly + 52}" stroke="{EDGE_COLOR[kind]}" stroke-width="1.5" marker-start="url(#s-{kind})" marker-end="url(#m-{kind})"/>',
+                t(x + 74, ly + 57, name)]
+    key += [t(lx + 16, ly + 92, "Several names in a box: the resource has all these types. “A | B”: it has one or the other. Every resource also has an rdfs:label."),
+            t(lx + 16, ly + 112, "schema:mentions is drawn once, but it links the article to all the entities annotated in its text."),
+            t(lx + 16, ly + 132, "wdt:P138 = named after · wdt:P3259 = intangible heritage register · wdt:P1435 = heritage designation")]
+    title = [f'<text x="60" y="44" font-size="26" font-weight="700" fill="#9b2335">Conceptual model – Azerbaijan National Carpet Museum (Graffoo)</text>']
+    out += ['<g transform="translate(0 20)">'] + edges + labels + nodes + key + ["</g>"] + title + ["</svg>"]
     (OUT / "conceptual-model-graffoo.svg").write_text("\n".join(out), encoding="utf-8")
 
 

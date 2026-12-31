@@ -75,8 +75,8 @@
           <code>event/</code>, <code>concept/</code>, <code>scheme/</code>, <code>timespan/</code>, <code>work/</code>, <code>bibl/</code>;</li>
         <li><strong>the identifier is the <code>xml:id</code> of the entity in the TEI</strong>, written in lower case with hyphens and without dates or numbers that
           could change (for example <code>person/karimov</code>, <code>place/juma-mosque</code>);</li>
-        <li><strong>resources created by the transformation</strong> take the identifier of the entity they depend on: the acquisition of the Lampa carpet is
-          <code>event/acquisition-lampa</code>, its period of creation <code>timespan/lampa</code>.</li>
+        <li><strong>resources created by the transformation</strong> take the identifier of the entity they depend on: the acquisition of the Ajdahali carpet is
+          <code>event/acquisition-ajdahali</code>, its period of creation <code>timespan/ajdahali</code>.</li>
       </ul>
       <p>The URIs are opaque and stable, and they are linked with <code>owl:sameAs</code> (or <code>skos:exactMatch</code> for concepts) to the URIs of the
         same entities in Wikidata, VIAF, the Library of Congress, GND, GeoNames and Getty AAT.</p>
@@ -121,7 +121,6 @@
 <thead><tr><th>Resource</th><th>Type</th><th>URI</th></tr></thead>
 <tbody>
 <tr><td>Acquisition of the Ajdahali (Dragon) carpet</td><td>Acquisition (crm:E8)</td><td><a href="resource/event/acquisition-ajdahali/"><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-ajdahali</code></a></td></tr>
-<tr><td>Acquisition of the Lampa carpet</td><td>Acquisition (crm:E8)</td><td><a href="resource/event/acquisition-lampa/"><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-lampa</code></a></td></tr>
 <tr><td>Classification of Azerbaijani carpets by regional schools, elaborated by Latif Karimov</td><td>Concept scheme (skos:ConceptScheme)</td><td><a href="resource/scheme/karimov-classification/"><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/karimov-classification</code></a></td></tr>
 <tr><td>Other subjects and concepts</td><td>Concept scheme (skos:ConceptScheme)</td><td><a href="resource/scheme/subjects/"><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/scheme/subjects</code></a></td></tr>
 <tr><td>late 17th century</td><td>Time-span (edm:TimeSpan)</td><td><a href="resource/timespan/ajdahali/"><code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/ajdahali</code></a></td></tr>
@@ -387,6 +386,7 @@
 <tr><td>res:object/lampa</td><td>crm:P46i_forms_part_of</td><td><a href="resource/object/ancm-collection/">res:object/ancm-collection</a></td></tr>
 <tr><td>res:object/lampa</td><td>crm:P50_has_current_keeper</td><td><a href="resource/organization/ancm/">res:organization/ancm</a></td></tr>
 <tr><td>res:object/lampa</td><td>dcterms:created</td><td>&quot;1930s&quot;@en</td></tr>
+<tr><td>res:object/lampa</td><td>dcterms:description</td><td>&quot;Presented by the museum as its newest exhibit in July 2022. The page does not say when the museum acquired it.&quot;@en</td></tr>
 <tr><td>res:object/lampa</td><td>dcterms:temporal</td><td><a href="resource/timespan/lampa/">res:timespan/lampa</a></td></tr>
 <tr><td>res:object/lampa</td><td>dcterms:title</td><td>&quot;Lampa carpet&quot;@en</td></tr>
 <tr><td>res:object/lampa</td><td>dcterms:type</td><td><a href="resource/concept/azerbaijani-carpet/">res:concept/azerbaijani-carpet</a></td></tr>
@@ -521,14 +521,14 @@
         whole set of entities and relations of the ontology:</p>
       <ul>
         <li>each entity of the <code>&lt;standOff&gt;</code> gets a URI <code>https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/{type}/{xml:id}</code> and its classes;</li>
-        <li>names, dates (typed as <code>xsd:date</code>, <code>xsd:gYearMonth</code>, <code>xsd:gYear</code>), coordinates and descriptions become literals;</li>
+        <li>names, dates (typed as <code>xsd:date</code> or <code>xsd:gYear</code>), coordinates and descriptions become literals;</li>
         <li><code>&lt;idno&gt;</code>s become <code>owl:sameAs</code> / <code>skos:exactMatch</code> links (23 links to external datasets);</li>
         <li>each <code>&lt;relation&gt;</code> becomes one triple for every active–passive pair, with the property expanded from the TEI prefix declarations;</li>
-        <li>the acquisitions of the carpets become <code>crm:E8_Acquisition</code> events; the article cites all its sources and mentions all annotated entities.</li>
+        <li>the acquisition of a carpet becomes a <code>crm:E8_Acquisition</code> event; the article cites all its sources and mentions all annotated entities.</li>
       </ul>
       <div class="stats">
-        <div class="stat"><b>710</b><span>triples</span></div>
-        <div class="stat"><b>117</b><span>resources with a URI</span></div>
+        <div class="stat"><b>704</b><span>triples</span></div>
+        <div class="stat"><b>116</b><span>resources with a URI</span></div>
         <div class="stat"><b>23</b><span>external links</span></div>
         <div class="stat"><b>20</b><span>core entities</span></div>
       </div>
@@ -580,7 +580,7 @@
               <thead><tr><th>Carpet</th><th>Made</th><th>In</th><th>Type</th><th>Acquired</th></tr></thead>
               <tbody>
                 <tr><td>Ajdahali (Dragon) carpet</td><td>1675–1699</td><td>Karabakh</td><td>Karabakh group</td><td>2013</td></tr>
-                <tr><td>Lampa carpet</td><td>1930–1939</td><td>Shusha</td><td>Azerbaijani carpet</td><td>2022-07</td></tr>
+                <tr><td>Lampa carpet</td><td>1930–1939</td><td>Shusha</td><td>Azerbaijani carpet</td><td>not stated</td></tr>
               </tbody>
             </table>
           </div>

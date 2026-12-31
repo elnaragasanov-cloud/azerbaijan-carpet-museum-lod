@@ -179,8 +179,8 @@
         <objectIdentifier><objectName>Lampa carpet</objectName></objectIdentifier>
         <history>
           <origin><origDate notBefore="1930" notAfter="1939">1930s</origDate>, <origPlace><placeName ref="#shusha">Shusha</placeName></origPlace></origin>
-          <acquisition when="2022-07">Presented as the newest exhibit in July 2022.</acquisition>
         </history>
+        <note>Presented by the museum as its newest exhibit in <date when="2022-07">July 2022</date>. The page does not say when the museum acquired it.</note>
       </object>
     </listObject>
 

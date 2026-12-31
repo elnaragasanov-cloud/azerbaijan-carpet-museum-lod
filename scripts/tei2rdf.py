@@ -275,6 +275,9 @@ class TeiToRdf:
                 self.g.add((a, DCTERMS.description, Literal(text(acq), lang="en")))
                 if acq.get("when"):
                     self.g.add((a, DCTERMS.date, date_literal(acq.get("when"))))
+            note = ob.find("t:note", NS)
+            if note is not None:
+                self.g.add((n, DCTERMS.description, Literal(text(note), lang="en")))
 
     def acquisition(self, object_id):
         """CIDOC-CRM acquisition event of an object: it transfers the title to the museum."""

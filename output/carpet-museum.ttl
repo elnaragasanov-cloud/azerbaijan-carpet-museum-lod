@@ -23,14 +23,6 @@
     crm:P22_transferred_title_to <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
     crm:P24_transferred_title_of <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ajdahali> .
 
-<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/event/acquisition-lampa> a crm:E8_Acquisition,
-        edm:Event ;
-    rdfs:label "Acquisition of the Lampa carpet"@en ;
-    dcterms:date "2022-07"^^xsd:gYearMonth ;
-    dcterms:description "Presented as the newest exhibit in July 2022."@en ;
-    crm:P22_transferred_title_to <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
-    crm:P24_transferred_title_of <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa> .
-
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/work/wikipedia-page> a fabio:WebPage,
         fabio:Work,
         schema:WebPage ;
@@ -596,6 +588,18 @@ wd:Q9259 rdfs:label "World Heritage Site"@en .
     crm:P26_moved_to <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/baku> ;
     crm:P27_moved_from <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha> .
 
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa> a crm:E22_Human-Made_Object,
+        edm:ProvidedCHO ;
+    rdfs:label "Lampa carpet"@en ;
+    dcterms:created "1930s"@en ;
+    dcterms:description "Presented by the museum as its newest exhibit in July 2022. The page does not say when the museum acquired it."@en ;
+    dcterms:temporal <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa> ;
+    dcterms:title "Lampa carpet"@en ;
+    dcterms:type <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet> ;
+    crm:P46i_forms_part_of <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection> ;
+    crm:P50_has_current_keeper <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
+    schema:locationCreated <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha> .
+
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/ali-mozaffari> a foaf:Person ;
     rdfs:label "Ali Mozaffari"@en ;
     foaf:name "Ali Mozaffari" .
@@ -674,17 +678,6 @@ wd:Q9259 rdfs:label "World Heritage Site"@en .
     crm:P50_has_current_keeper <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
     schema:locationCreated [ a schema:Place ;
             schema:name "Karabakh"@en ] .
-
-<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/lampa> a crm:E22_Human-Made_Object,
-        edm:ProvidedCHO ;
-    rdfs:label "Lampa carpet"@en ;
-    dcterms:created "1930s"@en ;
-    dcterms:temporal <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/timespan/lampa> ;
-    dcterms:title "Lampa carpet"@en ;
-    dcterms:type <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/concept/azerbaijani-carpet> ;
-    crm:P46i_forms_part_of <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/object/ancm-collection> ;
-    crm:P50_has_current_keeper <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> ;
-    schema:locationCreated <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/shusha> .
 
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/shusha-museum> a crm:E74_Group,
         edm:Agent,
@@ -819,10 +812,6 @@ wd:Q9259 rdfs:label "World Heritage Site"@en .
     geo:long 49.8352 ;
     skos:prefLabel "Baku"@en .
 
-<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova> a foaf:Person ;
-    rdfs:label "Laman Ismayilova"@en ;
-    foaf:name "Laman Ismayilova" .
-
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/organization/ancm> a crm:E74_Group,
         edm:Agent,
         foaf:Organization,
@@ -840,6 +829,10 @@ wd:Q9259 rdfs:label "World Heritage Site"@en .
     foaf:name "Azerbaijan National Carpet Museum" ;
     schema:location <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/place/new-building> ;
     schema:url "https://azcarpetmuseum.az/"^^xsd:anyURI .
+
+<https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/person/laman-ismayilova> a foaf:Person ;
+    rdfs:label "Laman Ismayilova"@en ;
+    foaf:name "Laman Ismayilova" .
 
 <https://elnaragasanov-cloud.github.io/azerbaijan-carpet-museum-lod/resource/bibl/website-azernews> a fabio:WebSite ;
     rdfs:label "AzerNews.az" .

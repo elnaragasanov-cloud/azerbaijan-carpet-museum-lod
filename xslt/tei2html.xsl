@@ -354,6 +354,7 @@
               <xsl:value-of select="normalize-space(tei:history/tei:acquisition)"/>
             </p>
           </xsl:if>
+          <xsl:if test="self::tei:object/tei:note"><p><xsl:value-of select="normalize-space(tei:note)"/></p></xsl:if>
           <xsl:if test="self::tei:category[parent::tei:category]">
             <p>broader: <xsl:value-of select="../tei:catDesc/tei:term"/></p>
           </xsl:if>
